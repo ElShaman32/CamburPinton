@@ -1,76 +1,76 @@
 {
-  "actualizado": "28/11/2026, 06:00 a. m.",
+  "actualizado": "29/11/2026, 06:00 a. m.",
   "motivacional": {
-    "texto": "Acuérdate, mi pana, que el que nace pa' martillo, del cielo le caen los clavos, pero el que nace con fe, hasta el café le sale dulce. ¡Pa' lante es pa' allá!",
+    "texto": "Acuérdate, mi pana, que el que madruga Dios lo ayuda, pero el que tiene fe y le echa pichón, ¡no hay cerro que lo detenga ni arepa que le falte!",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡Duelo de titanes! El Táchira y el Carabobo se ven las caras en la gran final",
-      "resumen": "¡Epa, mi gente! Se viene un juegazo entre el Táchira y el Carabobo. El cuadro granate ha sido puro aguante estos años, metiéndose en todas las finales, pero le falta ese centavo pa' completar el bolív",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/Tachira-Carabobo-300x290.jpg",
+      "titulo": "¡La Tribu se puso las pilas! Caribes remontó y dejó a las Águilas en el terreno",
+      "resumen": "En el 'Chico' Carrasquel, los Caribes de Anzoátegui sacaron la casta y le dieron la vuelta al marcador para ganarle 9-7 a las Águilas del Zulia. Con sendos cuadrangulares de Leonel Valera y Robert Pér",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/01/Herlis-Rodriguez-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/opinion/gerardo_blanco/sueno-granate-contra-el-poderio-aurinegro/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/caribes-reacciono-a-tiempo-para-vencer-a-las-aguilas/"
     },
     {
-      "titulo": "¡Se la comieron! Atlanta bajó de la nube a Boston en la Copa NBA",
-      "resumen": "Los Hawks de Atlanta le aguaron la fiesta a los Celtics ganándoles 87-86 en un final de película. Jalen Johnson se mandó 24 puntos y Alexander-Walker cerró el grifo con los últimos tantos. Con esta vi",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/Diseno-sin-titulo_20261128_004208_0000-300x225.png",
+      "titulo": "¡Pájaros Rojos mandaron en el Monumental! Cardenales frenó en seco a los Leones",
+      "resumen": "Los Cardenales de Lara llegaron al Monumental de Caracas con todo y le metieron 10-5 a los Leones, cortándoles la racha. Con un Luisangel Acuña encendido bateando de 5-3 y el apoyo de Carlos Pérez y J",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/10/Carlos-Colmenarez-300x200.jpeg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/basketball/nba/atlanta-cerro-la-fase-de-grupos-de-la-nba-cup-con-una-victoria-sobre-boston/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/cardenales-corto-la-mini-racha-de-leones/"
     },
     {
-      "titulo": "¡Palo y más palo! Los Tiburones barrieron a las Águilas en la capital",
-      "resumen": "Los Salados no tuvieron compasión y le dieron una felpa de 11 a 4 a los rapaces en el Universitario. Simón Muzziotti sacó la clase con un jonronazo que puso a gozar a la samba desde temprano. Con este",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/20261127_235544_0000-1-300x225.png",
+      "titulo": "¡Rugieron los Tigres! Aragua remontó ante los Tiburones y sigue mandando",
+      "resumen": "Los Tigres de Aragua sacaron las garras en el octavo inning para darle la vuelta al juego y vencer 9-6 a los Tiburones de La Guaira en Maracay. Gorkys Hernández fue el héroe de la jornada con su sexto",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/Tigres-de-Aragua-3-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/tiburones-barrio-a-las-aguilas-con-felpa-incluida/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/los-tigres-se-reponen-venciendo-a-tiburones/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡Qué talento! Enrique Hernández se alzó con el premio nacional de fotografía",
-      "resumen": "Con más de 37 años dándole al clic, el fotógrafo Enrique Hernández ganó el concurso 'El don de ser venezolano'. Su obra 'Vergüenza inocente', captada en un sobrio blanco y negro, se llevó los aplausos",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-10-at-3.07.16-PM-300x200.jpeg",
+      "titulo": "¡Buenas noticias para los lectores! Editores celebran apoyo al libro venezolano",
+      "resumen": "La Cámara Venezolana de Editores (Cave) anda contenta con las nuevas medidas para el sector, como la exoneración del IVA y nuevos financiamientos. La idea es que hacer libros en el país sea más barato",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/11/IMG_5516-300x225.png",
       "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/cultura/enrique-hernandez-sabe-captar-la-ternura/"
+      "link": "https://ultimasnoticias.com.ve/cultura/camara-venezolana-de-editores-valora-y-apoya-medidas-oficiales-para-impulsar-el-libro/"
     },
     {
-      "titulo": "¡Valencia se viste de gala! El Salón Michelena abrió sus puertas con todo",
-      "resumen": "El Museo de la Cultura de Valencia está que no cabe de la emoción con el 68° Salón Arturo Michelena. Son 363 obras de artistas de toda Venezuela que están en exhibición para el disfrute del pueblo. El",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/11/4-1-300x225.jpg",
+      "titulo": "¡A dar una vuelta por el arte! Reabren las salas del Museo de Bellas Artes",
+      "resumen": "El Museo de Bellas Artes de Caracas abrió sus puertas de par en par para que toda la familia disfrute de sus exposiciones. Con entrada libre en la Plaza de los Museos, ya puedes ver la muestra “UNTXS:",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/11/secundaria-4-300x164.jpg",
       "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/carabobo/salon-arturo-michelena-exhibe-mas-de-360-piezas-en-valencia/"
+      "link": "https://ultimasnoticias.com.ve/cultura/museo-de-bellas-artes-de-caracas-reabrio-sus-salas-de-exposicion/"
     },
     {
-      "titulo": "Recordando al maestro: Rómulo Gallegos brilló en el Celarg",
-      "resumen": "En el Celarg se echaron un cuento bien bueno sobre nuestro Rómulo Gallegos. El escritor Benito Yrady nos paseó por la vida íntima e intelectual de este gigante de las letras. Recordamos que Gallegos n",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/11/Ponencia-Benito-Yrady-Foto-MIB-03-300x243.jpg",
+      "titulo": "¡Caracas va por el Guinness! 14.500 músicos retumbarán en Los Próceres",
+      "resumen": "Venezuela se prepara para hacer historia otra vez buscando un récord Guinness con más de 14.500 músicos y bailarines de 336 bandas de marcha. El Paseo Los Próceres será el escenario donde todo el país",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/11/IMG-20261128-WA0091-300x199.jpg",
       "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/cultura/una-mirada-intima-e-intelectual-sobre-romulo-gallegos-fue-ensenada-en-el-celarg/"
+      "link": "https://ultimasnoticias.com.ve/actualidad/caracas-busca-record-guinness-con-14-500-musicos-en-los-proceres/"
     }
   ],
   "tecnologia": [
     {
-      "titulo": "¡Mosca con las claves! Científico advierte que la IA podría romper el internet",
-      "resumen": "El profesor Scott Aaronson soltó una bomba: dice que es casi seguro que los laboratorios de Inteligencia Artificial ya tienen resultados que podrían romper el cifrado que protege nuestras claves y pag",
-      "imagen": "https://www.infobae.com/resizer/v2/EABWK5TQUVKUVRFWSM46UP3UBI.jpg?auth=7461ac5bd97c1f5f61169497ad7da6396b1d447d8bb4896f633bb3dfc6b4a6e9&smart=true&width=800&height=533",
+      "titulo": "¡Pura tecnología! Ahora puedes llevar la nómina de tu negocio por WhatsApp",
+      "resumen": "Los dueños de pymes ahora la tienen más fácil con Alegra AI, una inteligencia artificial que permite cobrar, revisar deudas y hasta ver la nómina directamente por WhatsApp. Esta herramienta busca quit",
+      "imagen": "https://www.infobae.com/resizer/v2/B7FI2ZTUNZBTRFVPYT5LB3VUZY.JPG?auth=f807f79034b9372b183397b3dd0887c14ec95495648fc56d511c42a1574ff08a&smart=true&width=5572&height=3640",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/11/28/cientifico-cree-casi-seguro-que-laboratorios-de-ia-guardan-hallazgos-que-afectarian-el-cifrado-de-internet/"
+      "link": "https://www.infobae.com/tecno/2026/11/29/como-facturar-y-revisar-nominas-por-whatsapp-aplica-desde-pymes/"
     },
     {
-      "titulo": "¡Mujeres echadas pa' lante! Cabify es el motor económico de las colombianas",
-      "resumen": "Aunque el mundo del volante sigue lleno de caballeros, las mujeres en Colombia están sacando la cara. Una encuesta reveló que el 79% de las damas que conducen con Cabify lo tienen como su entrada de p",
-      "imagen": "https://www.infobae.com/resizer/v2/VVHS3PUVZNFGBLCSSTOVBWCN2A.png?auth=9d507983f148b03c0ad2d004956165bfd5be31b7fa8f3f8baea1b29a757adf1d&smart=true&width=1920&height=1080",
+      "titulo": "¡Mosca con la RAM! ASUS advierte que computadoras básicas podrían bajar a 8GB",
+      "resumen": "La gente de ASUS soltó una advertencia para los que andan buscando compu nueva: debido a que los chips de memoria están por las nubes, algunos modelos básicos y de gama media podrían venir ahora con s",
+      "imagen": "https://www.infobae.com/resizer/v2/FZHGJR67LVGSNLEHPV7XVVMAPE.jpg?auth=e3c41873565def9f48e9905846008e5b06fee270d294b0a8ba7359f186b0403b&smart=true&width=1920&height=1280",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/11/28/el-79-de-mujeres-colombianas-en-cabify-tiene-a-la-plataforma-como-fuente-principal-de-ingresos/"
+      "link": "https://www.infobae.com/tecno/2026/11/29/asus-advierte-que-las-computadoras-basicas-podrian-pasar-a-tener-8-gb-de-ram/"
     },
     {
-      "titulo": "¡No más celular full! El truquito de Google Fotos para liberar espacio",
-      "resumen": "¿Tienes el teléfono que no le cabe ni un mensaje? Google Fotos te salva la vida. El truco es borrar del equipo las fotos y videos que ya tienen respaldo en la nube. Así liberas espacio sin perder tus ",
-      "imagen": "https://www.infobae.com/resizer/v2/Y7AH5PLTZJHT7CK7C3R4DF6OWY.JPG?auth=8eb27a6ece73179df191923c1e1af1d686a4807bb83e9e144d3d18df671121d7&smart=true&width=3969&height=2646",
+      "titulo": "¡A jugar se ha dicho! Infinity Nikki estrena actualización 3.0 en PS5",
+      "resumen": "Ya aterrizó la actualización 3.0 de Infinity Nikki para los panas que juegan en PS5. Esta versión trae dos ciudades nuevas, Cicia y Ceremius, con un montón de misiones, ropa gratis por el aniversario ",
+      "imagen": "https://www.infobae.com/resizer/v2/6D6RTCNVGNGHXE43WV6V43D6CI.png?auth=afdedea6e3f0aff05e6ef69669bcb6c5c613ba88793193590ce1ef627d1fd858&smart=true&width=1088&height=612",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/11/28/como-liberar-espacio-en-un-celular-android-el-truco-de-google-fotos/"
+      "link": "https://www.infobae.com/tecno/2026/11/29/actualizacion-30-de-infinity-nikki-ya-disponible-en-ps5/"
     }
   ]
 }
