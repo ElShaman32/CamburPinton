@@ -1,76 +1,76 @@
 {
-  "actualizado": "29/11/2026, 06:00 a. m.",
+  "actualizado": "29/11/2026, 05:00 p. m.",
   "motivacional": {
-    "texto": "Acuérdate, mi pana, que el que madruga Dios lo ayuda, pero el que tiene fe y le echa pichón, ¡no hay cerro que lo detenga ni arepa que le falte!",
+    "texto": "¡Epa, mi gente! Recuerden que el que se apura se cansa, pero el que persevera se come las maduras. ¡Pa' lante es pa' allá y que nada les quite el brillo hoy!",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡La Tribu se puso las pilas! Caribes remontó y dejó a las Águilas en el terreno",
-      "resumen": "En el 'Chico' Carrasquel, los Caribes de Anzoátegui sacaron la casta y le dieron la vuelta al marcador para ganarle 9-7 a las Águilas del Zulia. Con sendos cuadrangulares de Leonel Valera y Robert Pér",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/01/Herlis-Rodriguez-300x225.png",
+      "titulo": "¡Se retira una leyenda! Manuel Neuer cuelga los guantes al final de la temporada",
+      "resumen": "El gran Manuel Neuer, ese portero que cambió la forma de tapar, soltó la sopa y dijo que al terminar esta temporada se retira. A sus 40 años, el guardameta del Bayern de Múnich asomó que no se queda m",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/05/Manuel-Neuer-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/caribes-reacciono-a-tiempo-para-vencer-a-las-aguilas/"
+      "link": "https://www.liderendeportes.com/futbol/futbol-europeo/manuel-neuer-anuncio-la-fecha-de-su-retiro/"
     },
     {
-      "titulo": "¡Pájaros Rojos mandaron en el Monumental! Cardenales frenó en seco a los Leones",
-      "resumen": "Los Cardenales de Lara llegaron al Monumental de Caracas con todo y le metieron 10-5 a los Leones, cortándoles la racha. Con un Luisangel Acuña encendido bateando de 5-3 y el apoyo de Carlos Pérez y J",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/10/Carlos-Colmenarez-300x200.jpeg",
+      "titulo": "¡Alcaraz se echa el equipo al hombro! España busca la gloria en la Copa Davis",
+      "resumen": "El chamo Carlos Alcaraz está dándolo todo en la Copa Davis. Después de ganarle a Flavio Cobolli y empatar la serie contra Italia, ahora le toca fajarse en el partido de dobles para ver si se trae el t",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/Diseno-sin-titulo-16-1-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/cardenales-corto-la-mini-racha-de-leones/"
+      "link": "https://www.liderendeportes.com/mas-deportes/tenis/carlos-alcaraz-jugara-el-dobles-de-copa-davis/"
     },
     {
-      "titulo": "¡Rugieron los Tigres! Aragua remontó ante los Tiburones y sigue mandando",
-      "resumen": "Los Tigres de Aragua sacaron las garras en el octavo inning para darle la vuelta al juego y vencer 9-6 a los Tiburones de La Guaira en Maracay. Gorkys Hernández fue el héroe de la jornada con su sexto",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/Tigres-de-Aragua-3-300x225.png",
+      "titulo": "¡Kimi Antonelli voló en Catar! El campeón cerró la temporada con broche de oro",
+      "resumen": "Kimi Antonelli se llevó su décima victoria en el Gran Premio de Catar, demostrando por qué es el nuevo mandamás de la F1. El chamo hasta se ofreció a dejar pasar a su compañero George Russell, que tuv",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/08/Kimi-Antonelli-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/los-tigres-se-reponen-venciendo-a-tiburones/"
+      "link": "https://www.liderendeportes.com/mas-deportes/motor/kimi-antonelli-se-llevo-el-gp-de-catar/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡Buenas noticias para los lectores! Editores celebran apoyo al libro venezolano",
-      "resumen": "La Cámara Venezolana de Editores (Cave) anda contenta con las nuevas medidas para el sector, como la exoneración del IVA y nuevos financiamientos. La idea es que hacer libros en el país sea más barato",
+      "titulo": "¡Pura música y tradición! Yaracuy vibró con el concierto navideño de las orquestas",
+      "resumen": "El Teatro Jacobo Ramírez de San Felipe se llenó de alegría con el concierto «Venezuela Esperanza que Renace». Fue una mezcla bien fina de nuestras tradiciones ancestrales con el talento del Sistema de",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-29-at-11.27.31-AM-300x225.jpeg",
+      "fuente": "Ultimas Noticias",
+      "link": "https://ultimasnoticias.com.ve/cultura/tarek-william-saab-informa-de-exitoso-concierto-navideno-en-yaracuy/"
+    },
+    {
+      "titulo": "¡A por el Guinness! 16 mil jóvenes venezolanos buscan hacer historia musical",
+      "resumen": "¡Epa! Venezuela se prepara para romper un récord Guinness con la banda de marcha más grande del mundo. Son más de 16 mil muchachos que van a tocar piezas como 'Caballo Viejo' y 'Parranda Navideña' par",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/11/28_NOVIEMBRE_RECORD_GUINNES-v2_192-300x168.jpg",
+      "fuente": "Ultimas Noticias",
+      "link": "https://ultimasnoticias.com.ve/cultura/delcy-rodriguez-respalda-a-16-000-jovenes-en-desafio-de-record-guinness/"
+    },
+    {
+      "titulo": "¡Buenas noticias para los lectores! Editores apoyan medidas para impulsar el libro",
+      "resumen": "La Cámara Venezolana de Editores está saltando en un pie con las nuevas medidas para el sector. Con la exoneración del IVA, financiamientos y menos trabas para importar, prometen sacar libros de calid",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/11/IMG_5516-300x225.png",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/camara-venezolana-de-editores-valora-y-apoya-medidas-oficiales-para-impulsar-el-libro/"
-    },
-    {
-      "titulo": "¡A dar una vuelta por el arte! Reabren las salas del Museo de Bellas Artes",
-      "resumen": "El Museo de Bellas Artes de Caracas abrió sus puertas de par en par para que toda la familia disfrute de sus exposiciones. Con entrada libre en la Plaza de los Museos, ya puedes ver la muestra “UNTXS:",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/11/secundaria-4-300x164.jpg",
-      "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/cultura/museo-de-bellas-artes-de-caracas-reabrio-sus-salas-de-exposicion/"
-    },
-    {
-      "titulo": "¡Caracas va por el Guinness! 14.500 músicos retumbarán en Los Próceres",
-      "resumen": "Venezuela se prepara para hacer historia otra vez buscando un récord Guinness con más de 14.500 músicos y bailarines de 336 bandas de marcha. El Paseo Los Próceres será el escenario donde todo el país",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/11/IMG-20261128-WA0091-300x199.jpg",
-      "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/actualidad/caracas-busca-record-guinness-con-14-500-musicos-en-los-proceres/"
     }
   ],
   "tecnologia": [
     {
-      "titulo": "¡Pura tecnología! Ahora puedes llevar la nómina de tu negocio por WhatsApp",
-      "resumen": "Los dueños de pymes ahora la tienen más fácil con Alegra AI, una inteligencia artificial que permite cobrar, revisar deudas y hasta ver la nómina directamente por WhatsApp. Esta herramienta busca quit",
-      "imagen": "https://www.infobae.com/resizer/v2/B7FI2ZTUNZBTRFVPYT5LB3VUZY.JPG?auth=f807f79034b9372b183397b3dd0887c14ec95495648fc56d511c42a1574ff08a&smart=true&width=5572&height=3640",
+      "titulo": "¡El futuro ya está aquí! Los bombazos tecnológicos que marcaron el 2026",
+      "resumen": "El 2026 fue un año de locura: OpenAI sacó una inteligencia de otro planeta, la NASA volvió a la Luna y por fin salió el GTA VI después de una espera eterna. También vimos el primer iPhone que se dobla",
+      "imagen": "https://www.infobae.com/resizer/v2/FMYYQXVJLFAAFAQRTT5I5DSLAE.png?auth=34ef0fe1c472368af1d6a5daae241f4612e5e7b05a257fcd5ab07fe36dd837cf&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/11/29/como-facturar-y-revisar-nominas-por-whatsapp-aplica-desde-pymes/"
+      "link": "https://www.infobae.com/tecno/2026/11/29/hitos-tecnologicos-2026-de-la-superinteligencia-y-el-regreso-a-la-luna-al-salto-de-gta-6/"
     },
     {
-      "titulo": "¡Mosca con la RAM! ASUS advierte que computadoras básicas podrían bajar a 8GB",
-      "resumen": "La gente de ASUS soltó una advertencia para los que andan buscando compu nueva: debido a que los chips de memoria están por las nubes, algunos modelos básicos y de gama media podrían venir ahora con s",
-      "imagen": "https://www.infobae.com/resizer/v2/FZHGJR67LVGSNLEHPV7XVVMAPE.jpg?auth=e3c41873565def9f48e9905846008e5b06fee270d294b0a8ba7359f186b0403b&smart=true&width=1920&height=1280",
+      "titulo": "¡Ojo pelao con las gafas de Meta! Piden más claridad al momento de grabar",
+      "resumen": "En los Países Bajos le pusieron el ojo a las gafas inteligentes de Meta porque la gente está preocupada por la privacidad. Organizaciones piden que las luces que avisan cuando grabas sean más claras p",
+      "imagen": "https://www.infobae.com/resizer/v2/MYIF5NEX2ZD5FCQDNQRHZLTXRI.png?auth=6d680743b6377461812612bce72080f94cc25ae8a21dad7133c404a43c6ed691&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/11/29/asus-advierte-que-las-computadoras-basicas-podrian-pasar-a-tener-8-gb-de-ram/"
+      "link": "https://www.infobae.com/tecno/2026/11/29/las-gafas-inteligentes-de-meta-bajo-revision-judicial-organizaciones-exigen-alertas-de-grabacion-mas-claras/"
     },
     {
-      "titulo": "¡A jugar se ha dicho! Infinity Nikki estrena actualización 3.0 en PS5",
-      "resumen": "Ya aterrizó la actualización 3.0 de Infinity Nikki para los panas que juegan en PS5. Esta versión trae dos ciudades nuevas, Cicia y Ceremius, con un montón de misiones, ropa gratis por el aniversario ",
-      "imagen": "https://www.infobae.com/resizer/v2/6D6RTCNVGNGHXE43WV6V43D6CI.png?auth=afdedea6e3f0aff05e6ef69669bcb6c5c613ba88793193590ce1ef627d1fd858&smart=true&width=1088&height=612",
+      "titulo": "¡No caigas por inocente! Mosca con las estafas en anuncios de internet",
+      "resumen": "¡Ponte las pilas al comprar por internet! Resulta que los estafadores pagan anuncios en buscadores para aparecer de primeritos y robarte los datos o la plata con tiendas falsas. Sobre todo en estas fe",
+      "imagen": "https://www.infobae.com/resizer/v2/5YCF24SMRNEBLOPGBXSSUISY4M.jpg?auth=21d2d4b7157a479fd088096271d810d5ae6dd6943f41c5fa19608556f63f6b39&smart=true&width=1456&height=816",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/11/29/actualizacion-30-de-infinity-nikki-ya-disponible-en-ps5/"
+      "link": "https://www.infobae.com/tecno/2026/11/29/los-anuncios-pagados-pueden-llevarte-a-una-estafa-como-comprar-seguro-en-internet/"
     }
   ]
 }
