@@ -1,76 +1,76 @@
 {
-  "actualizado": "29/11/2026, 05:00 p. m.",
+  "actualizado": "30/11/2026, 06:00 a. m.",
   "motivacional": {
-    "texto": "¡Epa, mi gente! Recuerden que el que se apura se cansa, pero el que persevera se come las maduras. ¡Pa' lante es pa' allá y que nada les quite el brillo hoy!",
+    "texto": "Acuérdate, mi llave: el que madruga, Dios lo ayuda, pero el que tiene fe y le echa pichón, ¡no hay cerro que lo detenga ni arepa que le falte!",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡Se retira una leyenda! Manuel Neuer cuelga los guantes al final de la temporada",
-      "resumen": "El gran Manuel Neuer, ese portero que cambió la forma de tapar, soltó la sopa y dijo que al terminar esta temporada se retira. A sus 40 años, el guardameta del Bayern de Múnich asomó que no se queda m",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/05/Manuel-Neuer-300x225.png",
+      "titulo": "¡Pájaros Rojos mandando! Cardenales dejó en blanco a los Tigres",
+      "resumen": "¡Epa, mi gente! Los Cardenales de Lara andan volando alto en Barquisimeto. Con un pitcheo que no dejó pasar ni el aire, blanquearon 2-0 a los Tigres de Aragua. Luisangel Acuña se la botó y Danry Vásqu",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/Ildemaro-Vargas-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/futbol/futbol-europeo/manuel-neuer-anuncio-la-fecha-de-su-retiro/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/cardenales-blanqueo-a-los-tigres/"
     },
     {
-      "titulo": "¡Alcaraz se echa el equipo al hombro! España busca la gloria en la Copa Davis",
-      "resumen": "El chamo Carlos Alcaraz está dándolo todo en la Copa Davis. Después de ganarle a Flavio Cobolli y empatar la serie contra Italia, ahora le toca fajarse en el partido de dobles para ver si se trae el t",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/Diseno-sin-titulo-16-1-300x225.png",
+      "titulo": "¡El Carrusel Aurinegro es el rey! Táchira campeón del Clausura",
+      "resumen": "¡Pueblo Nuevo fue una fiesta, vale! El Deportivo Táchira se alzó con el Torneo Clausura tras ganarle 2-1 al Carabobo FC. Aunque los granates apretaron al principio, los goles de Rodrigo Pollero y Carl",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/10/Deportivo-Tachira-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/mas-deportes/tenis/carlos-alcaraz-jugara-el-dobles-de-copa-davis/"
+      "link": "https://www.liderendeportes.com/futbol/futve/deportivo-tachira-es-campeon-del-clausura-del-futve/"
     },
     {
-      "titulo": "¡Kimi Antonelli voló en Catar! El campeón cerró la temporada con broche de oro",
-      "resumen": "Kimi Antonelli se llevó su décima victoria en el Gran Premio de Catar, demostrando por qué es el nuevo mandamás de la F1. El chamo hasta se ofreció a dejar pasar a su compañero George Russell, que tuv",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/08/Kimi-Antonelli-300x225.png",
+      "titulo": "¡Paliza aguilucha! El Zulia le dio hasta con el tobo a la Tribu",
+      "resumen": "¡A la carga! Las Águilas del Zulia no tuvieron compasión y se desquitaron de Caribes con una soberana paliza de 15-6 en Puerto La Cruz. Osleivis Basabe andaba encendido remolcando siete carreras, mien",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/01/Andres-Chaparro-2-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/mas-deportes/motor/kimi-antonelli-se-llevo-el-gp-de-catar/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/las-aguilas-no-tuvieron-contemplacion-con-caribes/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡Pura música y tradición! Yaracuy vibró con el concierto navideño de las orquestas",
-      "resumen": "El Teatro Jacobo Ramírez de San Felipe se llenó de alegría con el concierto «Venezuela Esperanza que Renace». Fue una mezcla bien fina de nuestras tradiciones ancestrales con el talento del Sistema de",
+      "titulo": "¡Orgullo nacional! Venezuela tiene la banda de marcha más grande del mundo",
+      "resumen": "¡Qué molleja de talento! En Los Próceres se armó el parrandón con 13.919 músicos y bailarines que lograron el Récord Guinness para Venezuela. Fue una fila de casi dos kilómetros llena de puros chamos ",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/11/foto-1-1-300x200.jpg",
+      "fuente": "Ultimas Noticias",
+      "link": "https://ultimasnoticias.com.ve/cultura/la-banda-de-marcha-mas-grande-del-mundo-es-de-venezuela/"
+    },
+    {
+      "titulo": "¡Yaracuy se vistió de gala con un concierto navideño de lujo!",
+      "resumen": "En San Felipe la cosa estuvo bien bonita con el concierto Venezuela Esperanza que Renace. El Teatro Jacobo Ramírez se llenó de pura buena vibra con el Sistema de Orquestas y Coros, mezclando nuestras ",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-29-at-11.27.31-AM-300x225.jpeg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/tarek-william-saab-informa-de-exitoso-concierto-navideno-en-yaracuy/"
     },
     {
-      "titulo": "¡A por el Guinness! 16 mil jóvenes venezolanos buscan hacer historia musical",
-      "resumen": "¡Epa! Venezuela se prepara para romper un récord Guinness con la banda de marcha más grande del mundo. Son más de 16 mil muchachos que van a tocar piezas como 'Caballo Viejo' y 'Parranda Navideña' par",
+      "titulo": "¡A ganar el Guinness! 16 mil jóvenes listos para hacer historia",
+      "resumen": "La vicepresidenta Delcy Rodríguez le echó un camión de ganas apoyando a los más de 16.000 jóvenes que se lanzaron por el Récord Guinness. Con temas como Caballo Viejo y parrandas navideñas, nuestros m",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/11/28_NOVIEMBRE_RECORD_GUINNES-v2_192-300x168.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/delcy-rodriguez-respalda-a-16-000-jovenes-en-desafio-de-record-guinness/"
-    },
-    {
-      "titulo": "¡Buenas noticias para los lectores! Editores apoyan medidas para impulsar el libro",
-      "resumen": "La Cámara Venezolana de Editores está saltando en un pie con las nuevas medidas para el sector. Con la exoneración del IVA, financiamientos y menos trabas para importar, prometen sacar libros de calid",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/11/IMG_5516-300x225.png",
-      "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/cultura/camara-venezolana-de-editores-valora-y-apoya-medidas-oficiales-para-impulsar-el-libro/"
     }
   ],
   "tecnologia": [
     {
-      "titulo": "¡El futuro ya está aquí! Los bombazos tecnológicos que marcaron el 2026",
-      "resumen": "El 2026 fue un año de locura: OpenAI sacó una inteligencia de otro planeta, la NASA volvió a la Luna y por fin salió el GTA VI después de una espera eterna. También vimos el primer iPhone que se dobla",
-      "imagen": "https://www.infobae.com/resizer/v2/FMYYQXVJLFAAFAQRTT5I5DSLAE.png?auth=34ef0fe1c472368af1d6a5daae241f4612e5e7b05a257fcd5ab07fe36dd837cf&smart=true&width=1920&height=1080",
+      "titulo": "¡Mosca con la batería! Estas 5 apps te dejan el celular seco",
+      "resumen": "¡Cuidado ahí! Resulta que Facebook, TikTok, Instagram, WhatsApp y Google Maps son unos vampiros de energía. Aunque creas que las cerraste, siguen trabajando calladitas en segundo plano usando el GPS y",
+      "imagen": "https://www.infobae.com/resizer/v2/ZE6JXGSKBVBHTDJ7T3GHOMPCQI.JPG?auth=a6c1997cdefaa458ab4141d7a3f00eaa840f763178f40d1343a19600f95b38e8&smart=true&width=2809&height=1873",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/11/29/hitos-tecnologicos-2026-de-la-superinteligencia-y-el-regreso-a-la-luna-al-salto-de-gta-6/"
+      "link": "https://www.infobae.com/tecno/2026/11/30/las-5-aplicaciones-que-descargan-el-celular-aunque-esten-cerradas/"
     },
     {
-      "titulo": "¡Ojo pelao con las gafas de Meta! Piden más claridad al momento de grabar",
-      "resumen": "En los Países Bajos le pusieron el ojo a las gafas inteligentes de Meta porque la gente está preocupada por la privacidad. Organizaciones piden que las luces que avisan cuando grabas sean más claras p",
-      "imagen": "https://www.infobae.com/resizer/v2/MYIF5NEX2ZD5FCQDNQRHZLTXRI.png?auth=6d680743b6377461812612bce72080f94cc25ae8a21dad7133c404a43c6ed691&smart=true&width=1920&height=1080",
+      "titulo": "¡Mario Bros vuelve repotenciado para PC y Android!",
+      "resumen": "Para los que extrañaban el Super Mario Bros 35, les cuento que un desarrollador se lanzó la misión de revivirlo. Ahora se puede jugar en 4K y hasta en la Steam Deck con mejoras gráficas que están de l",
+      "imagen": "https://www.infobae.com/resizer/v2/C5KI2B653JBXLEPEDZMMOYHNWU.jpg?auth=a5ac22f29e2733145071ffe4ddb099a20737cec55eb3b42c7ec4f36d17baa424&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/11/29/las-gafas-inteligentes-de-meta-bajo-revision-judicial-organizaciones-exigen-alertas-de-grabacion-mas-claras/"
+      "link": "https://www.infobae.com/tecno/2026/11/30/super-mario-bros-35-reaparece-con-graficos-en-4k-y-soporte-para-steam-deck/"
     },
     {
-      "titulo": "¡No caigas por inocente! Mosca con las estafas en anuncios de internet",
-      "resumen": "¡Ponte las pilas al comprar por internet! Resulta que los estafadores pagan anuncios en buscadores para aparecer de primeritos y robarte los datos o la plata con tiendas falsas. Sobre todo en estas fe",
-      "imagen": "https://www.infobae.com/resizer/v2/5YCF24SMRNEBLOPGBXSSUISY4M.jpg?auth=21d2d4b7157a479fd088096271d810d5ae6dd6943f41c5fa19608556f63f6b39&smart=true&width=1456&height=816",
+      "titulo": "¡Ponte las pilas! Protege tu cuenta de Mercado Libre de los pillos",
+      "resumen": "¡No te dejes madrugar! Hay delincuentes que usan cuentas ajenas como mulas para mover plata sucia sin que el dueño se dé cuenta. Hacen ventas chiquitas y al final te dejan la cuenta en cero. La recome",
+      "imagen": "https://www.infobae.com/resizer/v2/VB6RI2XA7JAYHJJUC7HIS6YVUI.png?auth=8cb1c7032dc774344c43e1e9eb45776078b90b40260192eda741f55602e98d44&smart=true&width=1536&height=1024",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/11/29/los-anuncios-pagados-pueden-llevarte-a-una-estafa-como-comprar-seguro-en-internet/"
+      "link": "https://www.infobae.com/tecno/2026/11/30/como-proteger-tu-cuenta-de-mercado-libre-para-que-no-la-usen-en-estafas-ni-como-cuenta-mula/"
     }
   ]
 }
