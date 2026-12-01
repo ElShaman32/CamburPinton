@@ -1,50 +1,50 @@
 {
-  "actualizado": "01/12/2026, 06:00 a. m.",
+  "actualizado": "01/12/2026, 12:00 p. m.",
   "motivacional": {
-    "texto": "Acuérdate, mi pana, que el que nace para martillo, del cielo le caen los clavos, pero el que tiene guáramo venezolano, ¡hasta de un limón hace una limonada bien fría! Pa' lante es pa' allá con todo el",
+    "texto": "Acuérdate que el que madruga, Dios lo ayuda, pero el que tiene un buen café y una sonrisa, ¡llega más lejos que un carrito por puesto en bajada!",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡Jackson Chourio mandó para la calle 16 pelotas y es el nuevo rey del jonrón!",
-      "resumen": "¡Epa, mi gente! El chamo Jackson Chourio se alzó como el mero macho en el Festival del Jonrón Pepsi 2026. En el Universitario de Caracas, el muchacho sacó 16 cuadrangulares para dejar en el terreno a ",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/Jackson-Chourio-6-300x225.png",
+      "titulo": "¡Mosca con el depósito! No pierdas tu bono por pichirre en el casino",
+      "resumen": "Epa, mi gente, si andan probando suerte en casinos mexicanos, no se me duerman. Meter apenas 20 pesitos para probar puede salirles caro, porque capaz no llegan al mínimo del bono y después se quedan s",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/image-300x127.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/jackson-chourio-conquista-el-festival-del-jonron-pepsi-2026/"
+      "link": "https://www.liderendeportes.com/negocios/casinos-mexico-deposito-20-pesos-bonos/"
     },
     {
-      "titulo": "¡Mister Bonaire voló en La Rinconada y Mauro Naranjo celebró su primera selectiva!",
-      "resumen": "¡Qué clase de carrera, vale! El ejemplar Mister Bonaire se llevó el Clásico Cañonero en La Rinconada con una monta de lujo del 'General' Jaime Lugo. Lo más fino es que esta victoria es la primera sele",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/Diseno-sin-titulo_20261130_205813_0000-300x225.png",
+      "titulo": "¡De vuelta a casa! José Caballero regresa a los Marineros de Seattle",
+      "resumen": "El panameño José Caballero agarra sus corotos y se va de Nueva York. Los Yankees lo mandaron de vuelta a Seattle en un cambio por los lanzadores Michael Rucker y Nathan Taylor. Con 30 años, el infield",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/10/Diseno-sin-titulo-2026-10-05T152110.657-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/hipismo/mauro-naranjo-obtuvo-su-primera-selectiva-con-mister-bonaire/"
+      "link": "https://www.liderendeportes.com/baseball/baseball-grandes-ligas/jose-caballero-regresa-a-seattle-tras-cambio-con-yankees/"
     },
     {
-      "titulo": "Nico Paz la está rompiendo en Italia y tiene a todos con el ojo puesto en su futuro",
-      "resumen": "El argentino Nico Paz anda encendido en la Serie A con el Como. El chamo de 22 años se mandó un gol y una asistencia para darle una paliza 3-0 a la Juventus. Con una valoración de 7,8, el pana está en",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/Nico-Paz-300x225.png",
+      "titulo": "¡La Tribu se refuerza! Caribes firma a dos lanzadores para la postemporada",
+      "resumen": "Caribes de Anzoátegui no quiere cuentos y ya se está armando hasta los dientes para meterse en la pelea. El equipo oriental contrató a los pitchers Félix Paulino y Henry Omaña para la zafra 2026-2027.",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Felix-Paulino-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/futbol/futbol-europeo/nico-paz-consolida-su-presente-en-el-como-y-despierta-interes-por-su-futuro/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/caribes-firmo-a-los-pitchers-felix-paulino-y-henry-omana/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡Puro sabor ancestral! Los Valles del Tuy celebraron a nuestros pueblos originarios",
-      "resumen": "En el municipio Tomás Lander se armó el parrandón para cerrar la feria de identidad indígena. Los muchachitos de las escuelas de los Valles del Tuy se lucieron con bailes, cantos y una comida que olía",
+      "titulo": "¡Puro sabor ancestral! Los Valles del Tuy celebraron a nuestros indígenas",
+      "resumen": "¡Qué belleza, vale! Los chamos de los Valles del Tuy cerraron por todo lo alto la feria de los pueblos originarios en Tomás Lander. Hubo de todo: cantos, bailes y hasta el olorcito a ocumo en las rece",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/11/IMG_20261130_143918_879-300x225.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/miranda/escuelas-tuyeras-cierran-feria-sobre-pueblos-originarios/"
     },
     {
-      "titulo": "La Sinfónica de Venezuela se puso 'ochentera' y nos puso a recordar en Los Galpones",
-      "resumen": "Siete músicos de nuestra Orquesta Sinfónica Venezuela se lanzaron un conciertazo llamado 'Ochenterísimo' en Los Galpones. Con violines, chelo y hasta batería, tocaron puros clásicos del pop y rock de ",
+      "titulo": "¡A bailar con la Sinfónica! Los 80 sonaron durísimo en Los Galpones",
+      "resumen": "La Orquesta Sinfónica Venezuela se botó con un concierto 'Ochenterísimo' que puso a vibrar a Los Galpones. Siete músicos de lujo cambiaron lo clásico por el pop y el rock de la época de oro. Con violi",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-1.49.55-PM-300x200.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/la-sinfonica-venezuela-desperto-la-nostalgia/"
     },
     {
-      "titulo": "¡El Cascanueces cumple 30 años y vuelve a engalanar el Teatro Teresa Carreño!",
-      "resumen": "¡Ya huele a Navidad en Caracas! El Teatro Teresa Carreño celebra tres décadas de la versión de Vicente Nebrada de El Cascanueces. Las funciones arrancan el 5 y 6 de diciembre con doble tanda, y siguen",
+      "titulo": "¡30 años de magia! El Cascanueces vuelve a brillar en el Teresa Carreño",
+      "resumen": "¡Llegó la Navidad al Teresa Carreño! El Cascanueces de Vicente Nebrada cumple 30 años y lo celebra con una temporada de lujo. Desde el 5 de diciembre, Caracas podrá disfrutar de esta tradición que ya ",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/11/MG_9408-scaled-1-300x200.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/el-cascanueces-vuelve-al-teresa-carreno-para-celebrar-sus-30-anos/"
@@ -52,25 +52,25 @@
   ],
   "tecnologia": [
     {
-      "titulo": "¡Una cabina japonesa que te quita el calorón en un dos por tres!",
-      "resumen": "Imagínate una caja de acero con ruedas que te lanza aire a 5 graditos. Se llama Do Hiemon Box y la inventaron en Japón para salvar a la gente del golpe de calor. Es ideal para esos sitios donde no hay",
-      "imagen": "https://www.infobae.com/resizer/v2/G3QYPOOH5VEXPPKANDB54PFCS4.jpg?auth=72c832e20889e092d2ceb41914361e37f8c3d0aec16f11ca3aa73059d817f2e3&smart=true&width=8123&height=5415",
+      "titulo": "¡Tremendo dato! Prende tus luces de Navidad usando el puerto USB del televisor",
+      "resumen": "Si ya no tienes dónde enchufar ni un cargador por culpa del arbolito, ¡tranquilo, que aquí te damos la solución! Resulta que los puertos USB de tu televisor no son solo para ver pelis, también sirven ",
+      "imagen": "https://www.infobae.com/resizer/v2/H2SSZUSVSZDKDHNZ3V4JJDZNBA.jpg?auth=e3d7957f6f7d10ac41588c136211ef9b8e8fabdb79e70033233c8b1c6ec4e9b0&smart=true&width=1456&height=816",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/america/mundo/2026/12/01/acero-inoxidable-aire-a-5-grados-y-solo-un-enchufe-asi-es-la-cabina-japonesa-que-enfria-a-las-personas-en-minutos/"
+      "link": "https://www.infobae.com/tecno/2026/12/01/como-conectar-las-luces-de-navidad-al-televisor-y-no-usar-otro-enchufe-en-casa/"
     },
     {
-      "titulo": "¡Ojo con la batería! Entérate por qué tu celular ya no carga igual que antes",
-      "resumen": "No todo es culpa del cargador, familia. Resulta que las baterías de litio tienen sus ciclos y, con el tiempo, van perdiendo la fuerza. Aunque uses carga rápida, los cambios internos en la celda hacen ",
-      "imagen": "https://www.infobae.com/resizer/v2/ME5H2UZ6ANDLHLYQAUO5S7R6BE.png?auth=0df8aebe7d4e565db027281c7bcba9af71397bba7a747bbd03d746989d34a3e2&smart=true&width=2752&height=1536",
+      "titulo": "¡Vienen repotenciados! El iPhone 18 y 18e compartirán el mismo motor",
+      "resumen": "Apple se trae algo entre manos para el 2027. Dicen por ahí que el iPhone 18 y el modelo más económico, el 18e, van a compartir el mismo chip A20. Aunque el 'e' sea más barato, tendrá la misma fuerza d",
+      "imagen": "https://www.infobae.com/resizer/v2/CT7RHGRFXNCJJMYNKBMGEGU3UI.png?auth=4ed0a184fd68bee6d1311893cf9efbb67055e297faae9f015add5aac84dd666a&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/01/que-son-los-ciclos-de-uso-y-como-reducen-la-capacidad-de-las-baterias-de-litio/"
+      "link": "https://www.infobae.com/tecno/2026/12/01/iphone-18-y-iphone-18e-ambos-compartirian-el-mismo-chip-en-2027/"
     },
     {
-      "titulo": "GTA 6 se pone más bonito pero le ponen freno a los panas que juegan en Xbox",
-      "resumen": "Rockstar Games soltó un nuevo parche para el GTA 6 para arreglar fallas y poner los gráficos bien elegantes. Lo malo es que a los que juegan en Xbox les quitaron la posibilidad de superar los 30 FPS e",
-      "imagen": "https://www.infobae.com/resizer/v2/KELC2ZMCZ5BBFP4EWZMKPYFSWE.png?auth=4d88097536615b075404271ea203892ef6b480932f2acacc734e3cd503de7f90&smart=true&width=1920&height=1080",
+      "titulo": "¡Shakira soltó el yoyo! Reveló que se la pasa viendo a MrBeast en YouTube",
+      "resumen": "Nuestra Shakira compartió su resumen de YouTube del 2026 y nos dejó locos. Resulta que la barranquillera empieza sus mañanas viendo videos de 'actos de bondad' y es fanática de MrBeast. Entre risas, m",
+      "imagen": "https://www.infobae.com/resizer/v2/O7WAJ6PJPVB3XAECUZ7R6HCAEE.png?auth=b821c7704a5134d31f6a723faf0e86d76d4bfed8f5f37cd75be4205987b3f3a5&smart=true&width=1320&height=835",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/01/gta-6-se-actualiza-mejores-graficos-pero-adios-a-los-fps-desbloqueados-en-xbox/"
+      "link": "https://www.infobae.com/tecno/2026/12/01/shakira-revela-su-recap-de-youtube-2026-mrbeast-fue-una-de-las-sorpresas/"
     }
   ]
 }
