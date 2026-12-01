@@ -1,76 +1,76 @@
 {
-  "actualizado": "01/12/2026, 12:00 p. m.",
+  "actualizado": "01/12/2026, 05:00 p. m.",
   "motivacional": {
-    "texto": "Acuérdate que el que madruga, Dios lo ayuda, pero el que tiene un buen café y una sonrisa, ¡llega más lejos que un carrito por puesto en bajada!",
+    "texto": "Acuérdate, mi llave: el que nace pa' martillo, del cielo le caen los clavos, pero el que nace pa' triunfar, ¡ni que le pongan la pista de jabón se resbala! ¡Échele pichón hoy!",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡Mosca con el depósito! No pierdas tu bono por pichirre en el casino",
-      "resumen": "Epa, mi gente, si andan probando suerte en casinos mexicanos, no se me duerman. Meter apenas 20 pesitos para probar puede salirles caro, porque capaz no llegan al mínimo del bono y después se quedan s",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/image-300x127.png",
+      "titulo": "¡Nuestros chamos ya tienen rival! La Sub-17 se verá las caras con Malí",
+      "resumen": "¡Epa, mi gente! La Vinotinto Sub-17 selló su pase a los octavos de final en el Mundial de Catar tras ganarle a Argelia. Ahora les toca medirse contra la selección de Malí. Los dirigidos por Fernando A",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo-22-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/negocios/casinos-mexico-deposito-20-pesos-bonos/"
+      "link": "https://www.liderendeportes.com/vinotinto/la-vinotinto-sub17-ya-conoce-su-rival-en-octavos/"
     },
     {
-      "titulo": "¡De vuelta a casa! José Caballero regresa a los Marineros de Seattle",
-      "resumen": "El panameño José Caballero agarra sus corotos y se va de Nueva York. Los Yankees lo mandaron de vuelta a Seattle en un cambio por los lanzadores Michael Rucker y Nathan Taylor. Con 30 años, el infield",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/10/Diseno-sin-titulo-2026-10-05T152110.657-300x225.png",
+      "titulo": "¡A levantarse, muchachas! La Vinotinto femenina no pudo con Marruecos",
+      "resumen": "Nuestras guerreras de la Vinotinto femenina absoluta cayeron 3-1 ante Marruecos en un amistoso allá en París. Aunque Bárbara Olivieri nos puso a soñar con un gol tempranero, las marroquíes remontaron ",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo-21-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/baseball-grandes-ligas/jose-caballero-regresa-a-seattle-tras-cambio-con-yankees/"
+      "link": "https://www.liderendeportes.com/vinotinto/la-vinotinto-femenina-perdio-contra-marruecos/"
     },
     {
-      "titulo": "¡La Tribu se refuerza! Caribes firma a dos lanzadores para la postemporada",
-      "resumen": "Caribes de Anzoátegui no quiere cuentos y ya se está armando hasta los dientes para meterse en la pelea. El equipo oriental contrató a los pitchers Félix Paulino y Henry Omaña para la zafra 2026-2027.",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Felix-Paulino-300x225.jpg",
+      "titulo": "¡Tremendo contrato! El zurdo Matthew Boyd se muda a Tampa Bay",
+      "resumen": "El mercado de las Grandes Ligas está que arde y el lanzador zurdo Matthew Boyd ya tiene nueva casa. El veterano firmó por una temporada y 13 milloncitos de dólares con los Rays de Tampa Bay. Boyd vien",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/05/Matthew-Boyd-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/caribes-firmo-a-los-pitchers-felix-paulino-y-henry-omana/"
+      "link": "https://www.liderendeportes.com/baseball/baseball-grandes-ligas/matthew-boyd-rumbo-a-tampa-bay/"
     }
   ],
   "espectaculos": [
     {
+      "titulo": "¡Vuelve el virtuoso! Félix Martin trae sus guitarras locas a Caracas",
+      "resumen": "Después de ocho años rodando por el mundo, el increíble guitarrista venezolano Félix Martin regresa a su tierra. Se presentará este 19 de diciembre en el Pepsi Music Hall del CC Concresa junto a Sibel",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/FELIX-MARTIN-FM-GUITARS2-1-300x217.jpg",
+      "fuente": "Ultimas Noticias",
+      "link": "https://ultimasnoticias.com.ve/cultura/el-virtuosismo-de-felix-martin-vuelve-a-los-escenarios-venezolanos/"
+    },
+    {
       "titulo": "¡Puro sabor ancestral! Los Valles del Tuy celebraron a nuestros indígenas",
-      "resumen": "¡Qué belleza, vale! Los chamos de los Valles del Tuy cerraron por todo lo alto la feria de los pueblos originarios en Tomás Lander. Hubo de todo: cantos, bailes y hasta el olorcito a ocumo en las rece",
+      "resumen": "Con el olorcito a ocumo y el ritmo de los cantos tradicionales, los chamos de los Valles del Tuy cerraron por todo lo alto la feria de los pueblos originarios. Estudiantes de seis municipios mirandino",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/11/IMG_20261130_143918_879-300x225.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/miranda/escuelas-tuyeras-cierran-feria-sobre-pueblos-originarios/"
     },
     {
-      "titulo": "¡A bailar con la Sinfónica! Los 80 sonaron durísimo en Los Galpones",
-      "resumen": "La Orquesta Sinfónica Venezuela se botó con un concierto 'Ochenterísimo' que puso a vibrar a Los Galpones. Siete músicos de lujo cambiaron lo clásico por el pop y el rock de la época de oro. Con violi",
+      "titulo": "¡Pura nostalgia! La Sinfónica de Venezuela se puso \"Ochenterísima\"",
+      "resumen": "La Orquesta Sinfónica de Venezuela nos puso a viajar en el tiempo en Los Galpones. Con un show llamado “Ochenterísimo”, siete músicos de lujo cambiaron lo clásico por el pop y rock de la época de oro.",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-1.49.55-PM-300x200.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/la-sinfonica-venezuela-desperto-la-nostalgia/"
-    },
-    {
-      "titulo": "¡30 años de magia! El Cascanueces vuelve a brillar en el Teresa Carreño",
-      "resumen": "¡Llegó la Navidad al Teresa Carreño! El Cascanueces de Vicente Nebrada cumple 30 años y lo celebra con una temporada de lujo. Desde el 5 de diciembre, Caracas podrá disfrutar de esta tradición que ya ",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/11/MG_9408-scaled-1-300x200.jpg",
-      "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/cultura/el-cascanueces-vuelve-al-teresa-carreno-para-celebrar-sus-30-anos/"
     }
   ],
   "tecnologia": [
     {
-      "titulo": "¡Tremendo dato! Prende tus luces de Navidad usando el puerto USB del televisor",
-      "resumen": "Si ya no tienes dónde enchufar ni un cargador por culpa del arbolito, ¡tranquilo, que aquí te damos la solución! Resulta que los puertos USB de tu televisor no son solo para ver pelis, también sirven ",
-      "imagen": "https://www.infobae.com/resizer/v2/H2SSZUSVSZDKDHNZ3V4JJDZNBA.jpg?auth=e3d7957f6f7d10ac41588c136211ef9b8e8fabdb79e70033233c8b1c6ec4e9b0&smart=true&width=1456&height=816",
+      "titulo": "¡Atención gamers! Kirby ya tiene fecha para la Nintendo Switch 2",
+      "resumen": "¡Agárrense! Nintendo soltó la bomba y ya sabemos que \"Kirby and the World Beyond\" llegará el 4 de marzo de 2027 para la nueva Switch 2. El tráiler muestra una aventura en 3D que promete ser una maravi",
+      "imagen": "https://www.infobae.com/resizer/v2/VG3OEHIF7RBA3L7R6F5Z5NLUME.webp?auth=ba0add220b9a972f252a8c3c5c780108b8f77a7fa2c9ed747d4f4bb81d3dbb7c&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/01/como-conectar-las-luces-de-navidad-al-televisor-y-no-usar-otro-enchufe-en-casa/"
+      "link": "https://www.infobae.com/tecno/2026/12/01/kirby-and-the-world-beyond-nuevo-trailer-y-fecha-de-lanzamiento-confirmada-para-nintendo-switch-2/"
     },
     {
-      "titulo": "¡Vienen repotenciados! El iPhone 18 y 18e compartirán el mismo motor",
-      "resumen": "Apple se trae algo entre manos para el 2027. Dicen por ahí que el iPhone 18 y el modelo más económico, el 18e, van a compartir el mismo chip A20. Aunque el 'e' sea más barato, tendrá la misma fuerza d",
-      "imagen": "https://www.infobae.com/resizer/v2/CT7RHGRFXNCJJMYNKBMGEGU3UI.png?auth=4ed0a184fd68bee6d1311893cf9efbb67055e297faae9f015add5aac84dd666a&smart=true&width=1920&height=1080",
+      "titulo": "¡Póngale candado a su iPhone! Así evitas que te roben la cuenta",
+      "resumen": "Si te preocupa que un amigo de lo ajeno te quite el iPhone y te cambie la clave, ¡mosca con esto! Apple tiene una función llamada \"Protección de dispositivo robado\". Al activarla, el teléfono pedirá F",
+      "imagen": "https://www.infobae.com/resizer/v2/Z3AIP7NIYRECHOSOPXIYAFK3CY.JPG?auth=bed3de9ee9f9d7a888a148c30abf4913b6571d378a38c3dfd263f2b2252b65e6&smart=true&width=6000&height=4000",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/01/iphone-18-y-iphone-18e-ambos-compartirian-el-mismo-chip-en-2027/"
+      "link": "https://www.infobae.com/tecno/2026/12/01/como-activar-en-el-iphone-la-proteccion-que-impide-a-un-ladron-cambiar-tu-contrasena-de-apple/"
     },
     {
-      "titulo": "¡Shakira soltó el yoyo! Reveló que se la pasa viendo a MrBeast en YouTube",
-      "resumen": "Nuestra Shakira compartió su resumen de YouTube del 2026 y nos dejó locos. Resulta que la barranquillera empieza sus mañanas viendo videos de 'actos de bondad' y es fanática de MrBeast. Entre risas, m",
-      "imagen": "https://www.infobae.com/resizer/v2/O7WAJ6PJPVB3XAECUZ7R6HCAEE.png?auth=b821c7704a5134d31f6a723faf0e86d76d4bfed8f5f37cd75be4205987b3f3a5&smart=true&width=1320&height=835",
+      "titulo": "¡Menos pantalla y más vida! Los \"teléfonos tontos\" se ponen de moda",
+      "resumen": "¿Cansado de vivir pegado al celular? Los \"dumbphones\" están ganando terreno. Son esos telefonitos básicos que solo sirven para llamar, mandar mensajes, tienen radio y linterna. La batería les dura una",
+      "imagen": "https://www.infobae.com/resizer/v2/2EBF4VNI5ZEILLFGTRXQX4DZA4.png?auth=191539cb2e765ad7843c4625cb23eafca11357664b6a157b86f51c70f330665d&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/01/shakira-revela-su-recap-de-youtube-2026-mrbeast-fue-una-de-las-sorpresas/"
+      "link": "https://www.infobae.com/tecno/2026/12/01/como-funcionan-los-dumbphones-y-que-modelos-conviene-elegir-hoy/"
     }
   ]
 }
