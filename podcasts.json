@@ -2,11 +2,11 @@
   "podcasts": [
     {
       "id": "ep-001",
-      "titulo": "Próximamente — Cambur Pintón",
-      "descripcion": "Cambur Pintón: El Alma Afinada del Cuatro Venezolano.",
-      "duracion": "--:--",
-      "fecha": "2026-10-24",
-      "audio": "",
+      "titulo": "Billo's Caracas Boys: la orquesta que le puso música a nuestra Navidad",
+      "descripcion": "Sin Billo's no arranca diciembre. Hoy contamos quién fue Billo Frómeta.",
+      "duracion": "10:58",
+      "fecha": "2026-12-01",
+      "audio": "https://open.spotify.com/episode/7a1xHybcWOEhZYBLvo9toE?si=f6TYBXweSCSRgBdsrgqMdg",
       "cover": ""
     }
   ]
