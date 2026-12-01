@@ -1,50 +1,50 @@
 {
-  "actualizado": "30/11/2026, 09:59 p. m.",
+  "actualizado": "01/12/2026, 06:00 a. m.",
   "motivacional": {
-    "texto": "Acuérdate, pariente, que el que nace para martillo, del cielo le caen los clavos, pero el que tiene fe y echa pa' lante, ¡no hay tormenta que lo detenga! ¡Dale con todo hoy!",
+    "texto": "Acuérdate, mi pana, que el que nace para martillo, del cielo le caen los clavos, pero el que tiene guáramo venezolano, ¡hasta de un limón hace una limonada bien fría! Pa' lante es pa' allá con todo el",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡Mauro Naranjo se lució! Mister Bonaire voló en La Rinconada",
-      "resumen": "El preparador Mauro Naranjo está saltando en un pie tras lograr su primera victoria selectiva gracias al ejemplar Mister Bonaire. Con la magistral conducción del 'General' Jaime Lugo, el caballo mantu",
+      "titulo": "¡Jackson Chourio mandó para la calle 16 pelotas y es el nuevo rey del jonrón!",
+      "resumen": "¡Epa, mi gente! El chamo Jackson Chourio se alzó como el mero macho en el Festival del Jonrón Pepsi 2026. En el Universitario de Caracas, el muchacho sacó 16 cuadrangulares para dejar en el terreno a ",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/Jackson-Chourio-6-300x225.png",
+      "fuente": "Lider",
+      "link": "https://www.liderendeportes.com/baseball/jackson-chourio-conquista-el-festival-del-jonron-pepsi-2026/"
+    },
+    {
+      "titulo": "¡Mister Bonaire voló en La Rinconada y Mauro Naranjo celebró su primera selectiva!",
+      "resumen": "¡Qué clase de carrera, vale! El ejemplar Mister Bonaire se llevó el Clásico Cañonero en La Rinconada con una monta de lujo del 'General' Jaime Lugo. Lo más fino es que esta victoria es la primera sele",
       "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/Diseno-sin-titulo_20261130_205813_0000-300x225.png",
       "fuente": "Lider",
       "link": "https://www.liderendeportes.com/hipismo/mauro-naranjo-obtuvo-su-primera-selectiva-con-mister-bonaire/"
     },
     {
-      "titulo": "Nico Paz la está rompiendo en Italia y tiene a todos con el ojo puesto",
-      "resumen": "El chamo Nico Paz anda encendido en la Serie A con el Como. El argentino se mandó un gol y una asistencia contra la Juventus, dejando claro que es una de las piezas duras del torneo. Con una valoració",
+      "titulo": "Nico Paz la está rompiendo en Italia y tiene a todos con el ojo puesto en su futuro",
+      "resumen": "El argentino Nico Paz anda encendido en la Serie A con el Como. El chamo de 22 años se mandó un gol y una asistencia para darle una paliza 3-0 a la Juventus. Con una valoración de 7,8, el pana está en",
       "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/Nico-Paz-300x225.png",
       "fuente": "Lider",
       "link": "https://www.liderendeportes.com/futbol/futbol-europeo/nico-paz-consolida-su-presente-en-el-como-y-despierta-interes-por-su-futuro/"
-    },
-    {
-      "titulo": "¡Mala racha para los Bucks! Myles Turner estará fuera por lesión",
-      "resumen": "Tremendo bajón para los Milwaukee Bucks, pues su pívot Myles Turner se lesionó la rodilla derecha y estará fuera de combate por lo menos seis semanas. El diagnóstico es un esguince de ligamento tras u",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2025/10/Myles-Turner-300x225.png",
-      "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/basketball/nba/myles-turner-estara-de-baja-al-menos-seis-semanas/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡Puro talento tuyero! Chamos cerraron feria de pueblos originarios",
-      "resumen": "En los Valles del Tuy la cosa se puso buena con el cierre de la feria dedicada a nuestros ancestros. Estudiantes de seis municipios se lanzaron sus bailes, cantos y hasta chozas en Tomás Lander. No fa",
+      "titulo": "¡Puro sabor ancestral! Los Valles del Tuy celebraron a nuestros pueblos originarios",
+      "resumen": "En el municipio Tomás Lander se armó el parrandón para cerrar la feria de identidad indígena. Los muchachitos de las escuelas de los Valles del Tuy se lucieron con bailes, cantos y una comida que olía",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/11/IMG_20261130_143918_879-300x225.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/miranda/escuelas-tuyeras-cierran-feria-sobre-pueblos-originarios/"
     },
     {
-      "titulo": "¡Qué nota! La Sinfónica Venezuela se puso ochentera en Los Galpones",
-      "resumen": "La Orquesta Sinfónica Venezuela nos puso a viajar en el tiempo con el concierto “Ochenterísimo”. Siete músicos de lujo se juntaron en Los Galpones para tocar puros clásicos del pop y rock de los 80. C",
+      "titulo": "La Sinfónica de Venezuela se puso 'ochentera' y nos puso a recordar en Los Galpones",
+      "resumen": "Siete músicos de nuestra Orquesta Sinfónica Venezuela se lanzaron un conciertazo llamado 'Ochenterísimo' en Los Galpones. Con violines, chelo y hasta batería, tocaron puros clásicos del pop y rock de ",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-1.49.55-PM-300x200.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/la-sinfonica-venezuela-desperto-la-nostalgia/"
     },
     {
-      "titulo": "¡Vuelve el Cascanueces! 30 años de magia en el Teresa Carreño",
-      "resumen": "¡Ya huele a Navidad en Caracas! El Teatro Teresa Carreño celebra tres décadas de la versión de Vicente Nebrada de 'El Cascanueces'. Las funciones arrancan el 5 de diciembre con doble tanda para que na",
+      "titulo": "¡El Cascanueces cumple 30 años y vuelve a engalanar el Teatro Teresa Carreño!",
+      "resumen": "¡Ya huele a Navidad en Caracas! El Teatro Teresa Carreño celebra tres décadas de la versión de Vicente Nebrada de El Cascanueces. Las funciones arrancan el 5 y 6 de diciembre con doble tanda, y siguen",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/11/MG_9408-scaled-1-300x200.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/el-cascanueces-vuelve-al-teresa-carreno-para-celebrar-sus-30-anos/"
@@ -52,25 +52,25 @@
   ],
   "tecnologia": [
     {
-      "titulo": "¿Datos en el espacio? Elon Musk le da la razón a Larry Page",
-      "resumen": "Elon Musk soltó un comentario que dejó a más de uno loco al apoyar una predicción de Larry Page. Resulta que el cofundador de Google dice que casi todo el procesamiento informático del mundo terminará",
-      "imagen": "https://www.infobae.com/resizer/v2/SZ32WHX65BFYDAAW4OEWBU64DE.png?auth=00d4a37ef716bb77c770c1721a04b83f2aa4b7b22e97f6d3e532edc5ae6b3c8e&smart=true&width=1920&height=1080",
+      "titulo": "¡Una cabina japonesa que te quita el calorón en un dos por tres!",
+      "resumen": "Imagínate una caja de acero con ruedas que te lanza aire a 5 graditos. Se llama Do Hiemon Box y la inventaron en Japón para salvar a la gente del golpe de calor. Es ideal para esos sitios donde no hay",
+      "imagen": "https://www.infobae.com/resizer/v2/G3QYPOOH5VEXPPKANDB54PFCS4.jpg?auth=72c832e20889e092d2ceb41914361e37f8c3d0aec16f11ca3aa73059d817f2e3&smart=true&width=8123&height=5415",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/01/elon-musk-elogia-una-prediccion-de-larry-page-sobre-centros-de-datos-de-ia-en-el-espacio/"
+      "link": "https://www.infobae.com/america/mundo/2026/12/01/acero-inoxidable-aire-a-5-grados-y-solo-un-enchufe-asi-es-la-cabina-japonesa-que-enfria-a-las-personas-en-minutos/"
     },
     {
-      "titulo": "¡Tranquilos todos! Anthropic aclara dudas sobre seguridad digital",
-      "resumen": "La gente de Anthropic salió al paso para calmar los ánimos sobre un supuesto fallo en el cifrado poscuántico. Explicaron que, aunque encontraron unos detalles matemáticos interesantes, esto no represe",
-      "imagen": "https://www.infobae.com/resizer/v2/P6YD5AB47RGLHLZOUW7BDSF2OE.JPG?auth=fe3b3e476de5485d672a86bd0fc3a89deb10f3cc8811e581b70a025313d5d0aa&smart=true&width=6000&height=4000",
+      "titulo": "¡Ojo con la batería! Entérate por qué tu celular ya no carga igual que antes",
+      "resumen": "No todo es culpa del cargador, familia. Resulta que las baterías de litio tienen sus ciclos y, con el tiempo, van perdiendo la fuerza. Aunque uses carga rápida, los cambios internos en la celda hacen ",
+      "imagen": "https://www.infobae.com/resizer/v2/ME5H2UZ6ANDLHLYQAUO5S7R6BE.png?auth=0df8aebe7d4e565db027281c7bcba9af71397bba7a747bbd03d746989d34a3e2&smart=true&width=2752&height=1536",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/11/30/anthropic-confirma-que-su-hallazgo-sobre-cifrado-poscuantico-no-representa-consecuencias-para-los-sistemas-de-seguridad/"
+      "link": "https://www.infobae.com/tecno/2026/12/01/que-son-los-ciclos-de-uso-y-como-reducen-la-capacidad-de-las-baterias-de-litio/"
     },
     {
-      "titulo": "Sam Altman pide ponerle frenos a la superinteligencia artificial",
-      "resumen": "El mandamás de OpenAI, Sam Altman, anda diciendo que hay que ponerle límites a la inteligencia artificial para que no se nos escape de las manos. Su idea es que los humanos siempre tengamos el control",
-      "imagen": "https://www.infobae.com/resizer/v2/J4ZUKRZO6NCOLLOAWAVBOB3JFA.JPG?auth=61190eac14e9cfa5722a4951a09448e0caf54e806fb5da36b8e939ee5d406093&smart=true&width=3280&height=2192",
+      "titulo": "GTA 6 se pone más bonito pero le ponen freno a los panas que juegan en Xbox",
+      "resumen": "Rockstar Games soltó un nuevo parche para el GTA 6 para arreglar fallas y poner los gráficos bien elegantes. Lo malo es que a los que juegan en Xbox les quitaron la posibilidad de superar los 30 FPS e",
+      "imagen": "https://www.infobae.com/resizer/v2/KELC2ZMCZ5BBFP4EWZMKPYFSWE.png?auth=4d88097536615b075404271ea203892ef6b480932f2acacc734e3cd503de7f90&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/11/30/debemos-garantizar-que-las-personas-sigan-teniendo-el-control-sam-altman-explico-por-que-pide-limites-a-la-superinteligencia/"
+      "link": "https://www.infobae.com/tecno/2026/12/01/gta-6-se-actualiza-mejores-graficos-pero-adios-a-los-fps-desbloqueados-en-xbox/"
     }
   ]
 }
