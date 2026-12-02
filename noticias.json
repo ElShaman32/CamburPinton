@@ -1,50 +1,50 @@
 {
-  "actualizado": "01/12/2026, 05:00 p. m.",
+  "actualizado": "02/12/2026, 06:00 a. m.",
   "motivacional": {
-    "texto": "Acuérdate, mi llave: el que nace pa' martillo, del cielo le caen los clavos, pero el que nace pa' triunfar, ¡ni que le pongan la pista de jabón se resbala! ¡Échele pichón hoy!",
+    "texto": "Mire, mi pariente, no se me achicopale que el que nace para martillo del cielo le caen los clavos, pero el que tiene fe y echa pa' lante, ¡siempre encuentra su arepa bien rellena! ¡A echarle pichón co",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡Nuestros chamos ya tienen rival! La Sub-17 se verá las caras con Malí",
-      "resumen": "¡Epa, mi gente! La Vinotinto Sub-17 selló su pase a los octavos de final en el Mundial de Catar tras ganarle a Argelia. Ahora les toca medirse contra la selección de Malí. Los dirigidos por Fernando A",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo-22-300x225.png",
+      "titulo": "¡Sacudón en la LVBP! Leones y Tigres arman tremendo cambalache",
+      "resumen": "¡Epa, mi gente! Los Leones del Caracas soltaron a José Rondón y Aldrem Corredor pa' mandarlos a Maracay con los Tigres. A cambio, los melenudos reciben a los lanzadores José Guédez y Franklin Gómez, m",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2025/12/Leones-del-Caracas-1-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/vinotinto/la-vinotinto-sub17-ya-conoce-su-rival-en-octavos/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/leones-envia-a-jose-rondon-y-aldrem-corredor-a-los-tigres-de-aragua/"
     },
     {
-      "titulo": "¡A levantarse, muchachas! La Vinotinto femenina no pudo con Marruecos",
-      "resumen": "Nuestras guerreras de la Vinotinto femenina absoluta cayeron 3-1 ante Marruecos en un amistoso allá en París. Aunque Bárbara Olivieri nos puso a soñar con un gol tempranero, las marroquíes remontaron ",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo-21-300x225.png",
+      "titulo": "Jarren Durán se muda a San Diego: ¡Los Padres están armados hasta los dientes!",
+      "resumen": "Los Padres de San Diego no andan con juegos y se trajeron al jardinero Jarren Durán desde Boston por tres prospectos. El equipo de los «Frailes» anda con todo, porque ya amarraron a Mason Miller y Mic",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2025/07/Jarren-Duran-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/vinotinto/la-vinotinto-femenina-perdio-contra-marruecos/"
+      "link": "https://www.liderendeportes.com/baseball/baseball-grandes-ligas/padres-adquieren-al-jardinero-jarren-duran-en-cambio-con-boston/"
     },
     {
-      "titulo": "¡Tremendo contrato! El zurdo Matthew Boyd se muda a Tampa Bay",
-      "resumen": "El mercado de las Grandes Ligas está que arde y el lanzador zurdo Matthew Boyd ya tiene nueva casa. El veterano firmó por una temporada y 13 milloncitos de dólares con los Rays de Tampa Bay. Boyd vien",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/05/Matthew-Boyd-300x225.png",
+      "titulo": "¡Se trancó el serrucho! Rob Manfred anuncia cierre patronal en las Grandes Ligas",
+      "resumen": "Malas noticias para los fanáticos del Big Show. El comisionado Rob Manfred soltó que hay cierre patronal porque no hubo acuerdo con el sindicato de peloteros. La idea es forzar un pacto rápido antes d",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/06/Rob-Manfred-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/baseball-grandes-ligas/matthew-boyd-rumbo-a-tampa-bay/"
+      "link": "https://www.liderendeportes.com/baseball/baseball-grandes-ligas/rob-manfred-anuncia-cierre-patronal-en-la-mlb-ante-vencimiento-del-convenio-colectivo/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡Vuelve el virtuoso! Félix Martin trae sus guitarras locas a Caracas",
-      "resumen": "Después de ocho años rodando por el mundo, el increíble guitarrista venezolano Félix Martin regresa a su tierra. Se presentará este 19 de diciembre en el Pepsi Music Hall del CC Concresa junto a Sibel",
+      "titulo": "¡Vuelve el virtuoso! Félix Martin regresa a casa para poner a vibrar a Caracas",
+      "resumen": "Después de ocho años dando vueltas por el mundo, el maestro Félix Martin regresa a Venezuela. El hombre de las guitarras de 12, 14 y 16 cuerdas se presentará en el Pepsi Music Hall del CC Concresa est",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/FELIX-MARTIN-FM-GUITARS2-1-300x217.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/el-virtuosismo-de-felix-martin-vuelve-a-los-escenarios-venezolanos/"
     },
     {
-      "titulo": "¡Puro sabor ancestral! Los Valles del Tuy celebraron a nuestros indígenas",
-      "resumen": "Con el olorcito a ocumo y el ritmo de los cantos tradicionales, los chamos de los Valles del Tuy cerraron por todo lo alto la feria de los pueblos originarios. Estudiantes de seis municipios mirandino",
+      "titulo": "¡Puro sabor ancestral! Los Valles del Tuy celebraron por todo lo alto sus raíces",
+      "resumen": "Con olor a ocumo y cantos tradicionales, los chamos de los Valles del Tuy cerraron su feria de pueblos originarios en Tomás Lander. Estudiantes de seis municipios se lucieron con bailes, chozas y comi",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/11/IMG_20261130_143918_879-300x225.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/miranda/escuelas-tuyeras-cierran-feria-sobre-pueblos-originarios/"
     },
     {
-      "titulo": "¡Pura nostalgia! La Sinfónica de Venezuela se puso \"Ochenterísima\"",
-      "resumen": "La Orquesta Sinfónica de Venezuela nos puso a viajar en el tiempo en Los Galpones. Con un show llamado “Ochenterísimo”, siete músicos de lujo cambiaron lo clásico por el pop y rock de la época de oro.",
+      "titulo": "¡Qué nota! La Sinfónica de Venezuela se lanzó un viaje ochentero en Los Galpones",
+      "resumen": "La Orquesta Sinfónica de Venezuela se puso «chévere» y presentó su show «Ochenterísimo» en el Centro Cultural Los Galpones. Siete músicos de la orquesta, con violines y cellos, se unieron a una banda ",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-1.49.55-PM-300x200.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/la-sinfonica-venezuela-desperto-la-nostalgia/"
@@ -52,25 +52,25 @@
   ],
   "tecnologia": [
     {
-      "titulo": "¡Atención gamers! Kirby ya tiene fecha para la Nintendo Switch 2",
-      "resumen": "¡Agárrense! Nintendo soltó la bomba y ya sabemos que \"Kirby and the World Beyond\" llegará el 4 de marzo de 2027 para la nueva Switch 2. El tráiler muestra una aventura en 3D que promete ser una maravi",
-      "imagen": "https://www.infobae.com/resizer/v2/VG3OEHIF7RBA3L7R6F5Z5NLUME.webp?auth=ba0add220b9a972f252a8c3c5c780108b8f77a7fa2c9ed747d4f4bb81d3dbb7c&smart=true&width=1920&height=1080",
+      "titulo": "¡Habla sin decir ni pío! El sensor dental que se comunica con la IA",
+      "resumen": "Científicos en Suiza se inventaron el InvisiSpeech, un sensor que se pega a un diente y entiende lo que dices sin que muevas los labios ni hagas ruido. La idea es que puedas darle órdenes a la intelig",
+      "imagen": "https://www.infobae.com/resizer/v2/N5O5VDGZTBHGFHXIYA54FWBFXI.jpg?auth=4b8d66e674b5aa524826f703d1e74272e2e9007e9943b8f46966e579ed0de642&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/01/kirby-and-the-world-beyond-nuevo-trailer-y-fecha-de-lanzamiento-confirmada-para-nintendo-switch-2/"
+      "link": "https://www.infobae.com/tecno/2026/12/02/sin-mover-los-labios-o-emitir-sonidos-asi-es-el-innovador-sensor-que-transmite-ordenes-a-la-inteligencia-artificial/"
     },
     {
-      "titulo": "¡Póngale candado a su iPhone! Así evitas que te roben la cuenta",
-      "resumen": "Si te preocupa que un amigo de lo ajeno te quite el iPhone y te cambie la clave, ¡mosca con esto! Apple tiene una función llamada \"Protección de dispositivo robado\". Al activarla, el teléfono pedirá F",
-      "imagen": "https://www.infobae.com/resizer/v2/Z3AIP7NIYRECHOSOPXIYAFK3CY.JPG?auth=bed3de9ee9f9d7a888a148c30abf4913b6571d378a38c3dfd263f2b2252b65e6&smart=true&width=6000&height=4000",
+      "titulo": "¡Gafas inteligentes y Mercedes-Benz! La nueva alianza para manejar con estilo",
+      "resumen": "Ahora las gafas de Meta se conectan directo con los carros Mercedes-Benz. Podrás recibir llamadas, mensajes y hasta ver la navegación sin despegar la vista del camino, mientras la música sigue sonando",
+      "imagen": "https://www.infobae.com/resizer/v2/73NE42OEIVC5LBMFUJUM34XQX4.png?auth=b2a54da4b5b18bca610b4ad1e75b691fc7d949ea56e4f8947509c148a1a81d81&smart=true&width=750&height=495",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/01/como-activar-en-el-iphone-la-proteccion-que-impide-a-un-ladron-cambiar-tu-contrasena-de-apple/"
+      "link": "https://www.infobae.com/tecno/2026/12/02/las-gafas-inteligentes-de-meta-ahora-se-conectan-a-los-carros-mercedes-benz-reciben-llamadas-y-mensajes/"
     },
     {
-      "titulo": "¡Menos pantalla y más vida! Los \"teléfonos tontos\" se ponen de moda",
-      "resumen": "¿Cansado de vivir pegado al celular? Los \"dumbphones\" están ganando terreno. Son esos telefonitos básicos que solo sirven para llamar, mandar mensajes, tienen radio y linterna. La batería les dura una",
-      "imagen": "https://www.infobae.com/resizer/v2/2EBF4VNI5ZEILLFGTRXQX4DZA4.png?auth=191539cb2e765ad7843c4625cb23eafca11357664b6a157b86f51c70f330665d&smart=true&width=1920&height=1080",
+      "titulo": "Ergo: La nueva IA de Amazon que te hace la tarea y hasta programa solita",
+      "resumen": "Amazon soltó a Ergo, una inteligencia artificial que es un hacha programando y organizando correos sin que tú muevas un dedo. Puede crearte hasta un juego de ajedrez con una sola instrucción. Lo mejor",
+      "imagen": "https://www.infobae.com/resizer/v2/IONLNT5W2JDNRLH5MUGOS5MJUQ.jpg?auth=7b9ea72a19c89c826bef2ebaef4fb78f6c42c0cc0696123a45ab779ad230faa5&smart=true&width=2814&height=1876",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/01/como-funcionan-los-dumbphones-y-que-modelos-conviene-elegir-hoy/"
+      "link": "https://www.infobae.com/tecno/2026/12/02/ergo-la-nueva-ia-de-amazon-que-programa-software-y-ordena-correos-sin-intervencion-humana/"
     }
   ]
 }
