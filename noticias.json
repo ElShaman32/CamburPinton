@@ -1,50 +1,50 @@
 {
-  "actualizado": "03/12/2026, 12:00 p. m.",
+  "actualizado": "03/12/2026, 05:00 p. m.",
   "motivacional": {
-    "texto": "¡Epa, mi pana! Acuérdate que el que madruga, Dios lo ayuda, pero el que le echa pichón con una sonrisa, ¡llega a donde sea! ¡Dale que tú puedes!",
+    "texto": "Mire, mi gente, el que nace para martillo, del cielo le caen los clavos, pero el que nace con buena vibra, ¡hasta el café le sale espumoso! Así que póngale corazón a este día, que pa' lante es pa' all",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡Qué salación! Lamine Yamal se queda fuera del Barsa hasta el 2027",
-      "resumen": "El chamo estrella del Barcelona, Lamine Yamal, nos dio un susto y tendrá que reposar hasta después de Navidad. El club confirmó que tiene una lesión en la pierna derecha tras brillar contra el Atlétic",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/10/Diseno-sin-titulo-18-300x225.png",
+      "titulo": "¡Volaron alto! Las Águilas picotearon a las Estrellas en un juegazo",
+      "resumen": "¡Qué clase de juego, mi gente! Las Águilas Cibaeñas sacaron la casta y vencieron 4-3 a las Estrellas Orientales. El héroe de la jornada fue Leody Taveras, quien se mandó un soberbio cuadrangular en el",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo_20261203_162559_0000-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/futbol/futbol-europeo/fc-barcelona-pierde-a-lamine-yamal-hasta-2027/"
+      "link": "https://www.liderendeportes.com/baseball/las-aguilas-superaron-a-las-estrellas-en-cerrado-encuentro/"
     },
     {
-      "titulo": "Lenyn Sosa se pone la capa de héroe con los Leones del Caracas",
-      "resumen": "En una ofensiva llena de bates calientes, el grandeliga Lenyn Sosa sacó la casta en el Monumental. El de Puerto Ordaz no se anduvo con cuentos y remolcó la primera rayita con un doblete clave para que",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Lenyn-Sosa-300x225.png",
+      "titulo": "¡Pilas, chamos! La Vinotinto sub-17 se mide contra la velocidad de Malí",
+      "resumen": "Nuestra Vinotinto sub-17, de la mano de Fernando Aristeguieta, se juega la vida este viernes en Catar buscando el pase a cuartos. Tras ganarle a Argelia con goles de Santiago Sánchez y Daniel Chirinos",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Santiago-Sanchez-Vinotinto-sub-17-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/lenyn-sosa-tambien-asume-rol-protagonico-con-leones/"
+      "link": "https://www.liderendeportes.com/vinotinto/vinotinto-sub-17-necesita-cuidarse-de-la-veloz-mali/"
     },
     {
-      "titulo": "¡Imbatible! Srta Carora se llevó el Clásico Senegal en La Rinconada",
-      "resumen": "La yegua Srta Carora sigue mandando en la pista y mantuvo su invicto tras ganar el Clásico Senegal. Fue una tarde de gloria para el jinete Jaime Lugo y los criadores del Z.M., quienes se cansaron de g",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Mister-Bonaire-1-300x225.jpg",
+      "titulo": "¡Gracias, Profe! Leo González se despide por todo lo alto del Portuguesa FC",
+      "resumen": "El profesor Leo González cerró su ciclo con el 'Penta' dejando la vara bien alta. Tras una campaña tremenda donde devolvió la alegría a la fanaticada de Araure, el trujillano se despide asegurando el ",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2025/10/Leonardo-Gonzalez-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/opinion/jose_luis_dangelo/mister-bonaire-de-2-2/"
+      "link": "https://www.liderendeportes.com/futbol/futve/portuguesa-fc-se-despidio-de-leo-gonzalez/"
     }
   ],
   "espectaculos": [
     {
       "titulo": "¡Llegó la Navidad a Maracay! Inauguran bellas exposiciones de pesebres",
-      "resumen": "La Casa de la Cultura de Maracay se vistió de gala con las muestras «En El Pesebre Nos Encontramos» y «Entre pesebres y juguetes». Son 26 nacimientos hechos con puro amor por docentes aragüeños de tod",
+      "resumen": "En la Ciudad Jardín ya huele a hallaca y tradición. La Casa de la Cultura de Maracay abrió las muestras «En El Pesebre Nos Encontramos» y «Entre pesebres y juguetes». Son 26 nacimientos hechos con pur",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/824221-300x169.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/aragua/inauguran-exposiciones-decembrinas-en-la-casa-de-la-cultura-de-maracay/"
     },
     {
-      "titulo": "Portuguesa se llena de tablas con el Festival de Teatro de Occidente",
-      "resumen": "Del 8 al 12 de diciembre, el estado Portuguesa se convierte en el epicentro del arte con la edición 42 de su festival de teatro. Más de 180 artistas se montarán en las tablas para ofrecer 15 funciones",
+      "titulo": "¡Puro talento! Portuguesa se prepara para el Festival de Teatro de Occidente",
+      "resumen": "Del 8 al 12 de diciembre, el estado Portuguesa se convierte en el epicentro de las tablas con la edición 42 de este festival. Más de 180 artistas y 15 funciones pondrán a vibrar a 7 municipios. Con ag",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/IMG_912e5543-a4ac-4e41-b962-9528ed1482b9-300x169.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/portuguesa/portuguesa-subira-el-telon-al-festival-de-teatro-de-occidente/"
     },
     {
-      "titulo": "La obra “Lex serpentis” vuelve a Caracas para ponerle picante al teatro",
-      "resumen": "La pieza teatral de Rafael Ortiz regresa con todo al Centro Comercial Líder. Es una historia que habla de la integridad de la mujer y la lucha por la justicia, con un elenco de primera que te hará ref",
+      "titulo": "¡A las tablas! La obra “Lex serpentis” vuelve con todo a Caracas",
+      "resumen": "La pieza del escritor Rafael Ortiz regresa para su segunda temporada en el Teatro Líder. Es una historia potente que resalta la valentía y la integridad de la mujer latina. Con un elenco de primera, l",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-7.58.58-AM-300x203.jpeg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/la-obra-teatral-lex-serpentis-regresa-con-su-segunda-temporada-en-caracas/"
@@ -52,25 +52,25 @@
   ],
   "tecnologia": [
     {
-      "titulo": "¡Tremendo hueco! Caída de Outlook le costó una millonada a Microsoft",
-      "resumen": "La caída del servicio de correos en noviembre no fue cualquier cosa; Microsoft calcula que perdió unos 500 millones de dólares en ingresos. El gentío se quedó sin Outlook casi un día entero y eso le p",
-      "imagen": "https://www.infobae.com/resizer/v2/EPBQEKRXCFDT3HMAIEAPLMGQYQ.JPG?auth=241fca816aa129675dbce1b34afa8b57be830f2896582ea134f6a21251018c2b&smart=true&width=4000&height=2667",
+      "titulo": "¡Ojo con esto! La IA de Anthropic descubre un detalle en el cifrado del futuro",
+      "resumen": "La gente de Anthropic soltó una noticia que pone a pensar a los expertos. Su inteligencia artificial encontró un 'atajo' matemático que podría afectar la seguridad contra computadoras cuánticas en el ",
+      "imagen": "https://www.infobae.com/resizer/v2/LSCJ6JX5FNA2DEY7PASB7RPBZQ.png?auth=5affe20159a7e5e65d05ff67cfb7a2690af058eb58a5e4f8e691e0983067e336&smart=true&width=2752&height=1536",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/03/microsoft-estimo-que-la-caida-de-outlook-le-costara-cerca-de-500-millones-de-dolares/"
+      "link": "https://www.infobae.com/estados-unidos/2026/12/01/que-encontro-la-ia-de-anthropic-en-el-cifrado-del-futuro-explicado-facil/"
     },
     {
-      "titulo": "Instagram se pone serio con las fotos hechas con Inteligencia Artificial",
-      "resumen": "Si andas usando IA para tus fotos y videos, mosca con esto: Instagram ya no recomendará contenido realista que no tenga su etiqueta de identificación. Meta quiere que la gente sepa qué es real y qué n",
-      "imagen": "https://www.infobae.com/resizer/v2/EIQ46WFJGJGUNH3JAHICEL6HMI.JPG?auth=ac729b8063a1a554474cc8da9aa6fb6dce9de0303bc0ab1b4b79f3fbb0d265bf&smart=true&width=3000&height=2001",
+      "titulo": "¡Tremendo sacudón! Skydance proyecta miles de despidos tras unirse a Warner",
+      "resumen": "La cosa está color de hormiga en Hollywood. Tras la fusión con Warner Bros., Skydance estima que podría recortar hasta 8.000 puestos de trabajo para ahorrar unos cuantos millones de dólares. Aunque lo",
+      "imagen": "https://www.infobae.com/resizer/v2/4O6NADFUOJEIJHJIE4TO5V6NAQ.JPG?auth=7efa0ba3fecd712e4359317857627283b31173b0d3552016947374081ce02ece&smart=true&width=3429&height=2286",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/03/instagram-no-recomendara-fotos-ni-videos-realistas-hechos-con-ia-si-no-llevan-etiqueta/"
+      "link": "https://www.infobae.com/tecno/2026/12/03/hasta-8000-despidos-proyecta-skydance-tras-su-fusion-con-warner-bros/"
     },
     {
-      "titulo": "¡Ahora hablas con el reloj! Claude llega al Apple Watch",
-      "resumen": "La inteligencia artificial Claude ya se puede llevar en la muñeca. Anthropic lanzó su app para el Apple Watch y ahora puedes hablarle directamente al reloj sin tener que sacar el celular. Lo mejor es ",
-      "imagen": "https://www.infobae.com/resizer/v2/ZL2GWAFLNRHYNADW7722KY2T4E.JPG?auth=3316b7177635981506ee046dee09664dbd2fd842037d9e1fb274474743d51365&smart=true&width=4000&height=2667",
+      "titulo": "¡En la mira! La Unión Europea le jala las orejas a Meta por estafas",
+      "resumen": "A Mark Zuckerberg le salió competencia con la justicia europea. La Comisión acusó a Meta de no hacer la tarea completa para frenar a los estafadores en Facebook e Instagram. Según las investigaciones,",
+      "imagen": "https://www.infobae.com/resizer/v2/7F4QEHXRQ22SMLXWLPZAQJIAFI.jpg?auth=37193f35a2dcbe3abf1964c7164c25caef3866265a59962078cf6645f287190c&smart=true&width=5100&height=3400",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/03/claude-ya-tiene-aplicacion-para-apple-watch-y-esto-permite-hacer-con-la-voz/"
+      "link": "https://www.infobae.com/tecno/2026/12/03/estafas-en-facebook-e-instagram-ponen-a-meta-en-la-mira-de-la-union-europea/"
     }
   ]
 }
