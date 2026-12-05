@@ -1,50 +1,50 @@
 {
-  "actualizado": "05/12/2026, 12:00 p. m.",
+  "actualizado": "05/12/2026, 05:00 p. m.",
   "motivacional": {
-    "texto": "Acuérdate, mi llave: el que madruga, Dios lo ayuda, pero el que tiene fe y le echa pichón, ¡no hay cerro que lo detenga ni arepa que le falte! ¡Dale con todo hoy!",
+    "texto": "Acuérdate que el que madruga, Dios lo ayuda, pero el que le echa pichón con alegría, ¡se gana el cielo y la arepa! Pa' lante es que para allá es donde vamos, familia.",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡El francés Wilfried Nancy se monta en el autobús del LAFC!",
-      "resumen": "¡Epa, mi gente! El LAFC soltó la bomba: el francés Wilfried Nancy es el nuevo mandamás del equipo para la próxima temporada de la MLS. El hombre ya conoce el patio porque viene de brillar con el Colum",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Facundo-Medina-1-300x225.jpg",
+      "titulo": "¡Taj Bradley se queda con los Mellizos por cinco años!",
+      "resumen": "El lanzador Taj Bradley amarró un contrato de cinco años garantizados con los Mellizos de Minnesota. Según los reportes, el acuerdo no tiene cláusulas de opción y lo asegura con el equipo hasta el 203",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Facundo-Medina-5-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/futbol/internacional-football/wilfried-nancy-toma-las-riendas-del-lafc/"
+      "link": "https://www.liderendeportes.com/baseball/baseball-grandes-ligas/minnesota-amarra-por-cinco-anos-al-lanzador-taj-bradley/"
     },
     {
-      "titulo": "¡Nuestro Omar López ahora mandará desde la oficina de los Astros!",
-      "resumen": "¡Orgullo nacional! El criollo Omar López, que nos dio la alegría en el Clásico Mundial, deja el terreno de juego para ponerse el paltó. Los Astros de Houston anunciaron que ahora será consultor de ope",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2022/12/Omar-Lopez-300x225.png",
+      "titulo": "¡Isack Hadjar vuela y se lleva su primera pole en la F1!",
+      "resumen": "El chamo Isack Hadjar, de Red Bull, dejó a todo el mundo con la boca abierta al conseguir su primera pole position en el Gran Premio de Abu Dabi. El piloto aguantó la presión del campeón Kimi Antonell",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Facundo-Medina-4-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/venezolanos-mlb/omar-lopez-asume-un-nuevo-rol-con-astros-houston/"
+      "link": "https://www.liderendeportes.com/mas-deportes/isack-hadjar-logra-su-primera-pole-de-la-f1/"
     },
     {
-      "titulo": "¡Los Hawks de Atlanta dejaron en el sitio a Filadelfia!",
-      "resumen": "¡Tremenda tunda, vale! Los Hawks de Atlanta se metieron en las semifinales de la Copa NBA tras ganarle 107-98 a los 76ers. El protagonista fue Aaron Wiggins, que se volvió loco anotando 18 puntos solo",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2025/01/Jalen-Johnson--300x225.jpg",
+      "titulo": "¡Mala racha! Quenton Jackson fuera de las canchas por lesión",
+      "resumen": "Los Indiana Pacers recibieron un balde de agua fría con la noticia de que Quenton Jackson estará fuera de acción por unas 12 semanas. El escolta sufrió una fractura de Jones en su pie izquierdo, según",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Facundo-Medina-3-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/basketball/nba/hawks-de-atlanta-sin-piedad-aplasta-a-philadelphia/"
+      "link": "https://www.liderendeportes.com/basketball/nba/pacers-pierden-a-quenton-jackson-por-dura-lesion/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡Puro diseño del bueno en Caracas con la expo Revue Faire!",
-      "resumen": "Si te gusta el arte, llégate a la Galería GBG Arts en Prados del Este. Hasta febrero de 2027 estará la exposición “Revue Faire”, una muestra de diseño contemporáneo que trae 55 piezas monográficas des",
+      "titulo": "El diseño contemporáneo se adueña de Caracas en la Galería GBG Arts",
+      "resumen": "Hasta febrero de 2027 tienes chance de vacilarte la exposición “Revue Faire” en Prados del Este. Gracias a una alianza con la Embajada de Francia, trajeron 55 piezas que exploran cómo el diseño influy",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/DSC0476Baja-300x200.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/exposicion-revue-faire-revisar-el-diseno-contemporaneo-estara-abierta-en-caracas-hasta-febrero-de-2027/"
     },
     {
-      "titulo": "¡Qué belleza! Los chamos margariteños cantaron aguinaldos con todo",
-      "resumen": "¡La Navidad se siente en la isla! Unos 130 niños de 11 escuelas de Nueva Esparta se reunieron en el Complejo Cultural Francisco Lárez Granados para el Primer Encuentro de Aguinaldos Margariteños. La i",
+      "titulo": "¡Puro talento! Niños margariteños celebran sus aguinaldos",
+      "resumen": "En la Perla del Caribe, unos 130 niños de 11 escuelas se reunieron para el Primer Encuentro de Aguinaldos Margariteños. La actividad se hizo en el Complejo Cultural Francisco Lárez Granados para mante",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/IMG_5537-300x225.jpeg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/nueva-esparta/ninos-neoespartanos-celebran-encuentro-de-aguinaldos-margaritenos/"
     },
     {
-      "titulo": "El niño: Una película de Netflix que te llega al corazón",
-      "resumen": "La nueva peli de Mariano Barroso, basada en la novela de Fernando Aramburu, nos recuerda que aunque alguien se vaya, el amor nunca muere. El niño nos habla del duelo y de esos hilos invisibles que nos",
+      "titulo": "El niño: Una historia conmovedora sobre el duelo llega a Netflix",
+      "resumen": "La nueva película de Mariano Barroso, basada en la novela de Fernando Aramburu, nos invita a reflexionar sobre la pérdida y ese hilo invisible que nos une a los que ya no están. La cinta explora que e",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/El-nino-300x200.webp",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/inmortales/"
@@ -52,25 +52,25 @@
   ],
   "tecnologia": [
     {
-      "titulo": "¡Ponte las pilas! Activa a Gemini en Chrome para que no te estafen",
-      "resumen": "¡Guerra avisada no mata soldado! Google avisó que ahora puedes usar la inteligencia artificial de Gemini en Chrome para detectar páginas tramposas. Solo tienes que activar la “Protección mejorada” en ",
-      "imagen": "https://www.infobae.com/resizer/v2/ESTQEFE3GVDAVGIFDEZ5ZBFCDE.png?auth=e28bc11b83bf3381e21f56065a06c6c91ecf58f3b7650736527e9a4d49856883&smart=true&width=2752&height=1536",
+      "titulo": "¡Mosca con los estafadores! Usan WhatsApp para engañar a comensales",
+      "resumen": "En Europa andan unos pillos pidiendo hasta 200 euros por WhatsApp para confirmar reservas de restaurantes. Los estafadores hackearon los datos de la plataforma Superb en Dinamarca, Noruega e Italia. L",
+      "imagen": "https://www.infobae.com/resizer/v2/YZJV6HFPIJFD5LQJRCACA5FMYM.jpg?auth=46582a3890cc4d38af1bf6a9913c2655666df0a997948e7370e17f39d3de95e3&smart=true&width=5000&height=3157",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/05/como-activar-en-chrome-la-proteccion-con-gemini-contra-estafas-en-internet/"
+      "link": "https://www.infobae.com/tecno/2026/12/05/estafadores-usan-filtracion-de-datos-para-pedir-dinero-por-whatsapp-a-clientes-de-restaurantes-europeos/"
     },
     {
-      "titulo": "Qualcomm viene con un chip chiquitico pero poderoso para la IA",
-      "resumen": "¡La tecnología no para! En marzo, Qualcomm presentará en Barcelona un nuevo chip dedicado exclusivamente a la inteligencia artificial para celulares y tabletas. El jefe de la empresa dice que es tan p",
-      "imagen": "https://www.infobae.com/resizer/v2/P2FTSSATYVDERKGU6VWWH5PO4Q.jpg?auth=d9a841ca6e94ef54c81403ff000b326c1db84adc6b8e88ee0c4db6f42fb35f84&smart=true&width=1920&height=1280",
+      "titulo": "Mercado Libre le pone los ganchos a la Inteligencia Artificial",
+      "resumen": "Mercado Libre decidió bloquear el paso a los bots de ChatGPT, Claude y Perplexity. La idea es evitar que estas inteligencias artificiales anden navegando por el sitio para comparar precios o comprar e",
+      "imagen": "https://www.infobae.com/resizer/v2/4L56G2A5LZG4JOW7GAUCZBUCAE.jpg?auth=92677e946cc7a3f5759f67da105832d6f4467ee960f6d5f7625d88d05f05a6d4&smart=true&width=1920&height=1665",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/05/qualcomm-presentara-en-marzo-un-chip-dedicado-a-la-ia-para-celulares-y-tabletas/"
+      "link": "https://www.infobae.com/tecno/2026/12/05/mercado-libre-prohibe-a-chatgpt-claude-y-perplexity-entrar-a-su-sitio-para-comprar-por-los-usuarios/"
     },
     {
-      "titulo": "¡Magia pura! Apple muestra cómo el iPhone ayuda a padres con discapacidad",
-      "resumen": "Apple lanzó un video conmovedor llamado “All Day Long”, donde se ve cómo la tecnología le echa una mano a padres con discapacidad visual o física. Usando solo la voz o la cámara, el iPhone les ayuda a",
-      "imagen": "https://www.infobae.com/resizer/v2/MOABBAZPFVEATCV2Z4LQUJF64I.png?auth=dced16ad9cea90706cbd783cd0b00eed2e9f265864cd3cde7a47bf6b2c6317ec&smart=true&width=1252&height=712",
+      "titulo": "¡A Marte con energía nuclear! La NASA ya tiene el diseño de su nueva nave",
+      "resumen": "La NASA ya le dio el visto bueno al diseño de la SR-1 Freedom, su primera nave con un reactor nuclear de fisión. El plan es lanzarla en 2028 rumbo al planeta rojo llevando tres helicópteros a bordo. E",
+      "imagen": "https://www.infobae.com/resizer/v2/IV2TQR7CHNBA5MKRSINFQIUYHI.jpg?auth=2327e56b489a72e051ee5d8a43900abd03a0077a8af4fd86e7debd9edfe99755&smart=true&width=6000&height=3375",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/05/como-usar-el-iphone-si-hay-alguna-discapacidad-visual-y-fisica-la-voz-hace-magia/"
+      "link": "https://www.infobae.com/tecno/2026/12/05/la-nasa-definio-el-diseno-de-su-primera-nave-nuclear-que-llevara-tres-helicopteros-a-marte-en-2028/"
     }
   ]
 }
