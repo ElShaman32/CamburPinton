@@ -1,76 +1,76 @@
 {
-  "actualizado": "03/12/2026, 05:00 p. m.",
+  "actualizado": "05/12/2026, 06:00 a. m.",
   "motivacional": {
-    "texto": "Mire, mi gente, el que nace para martillo, del cielo le caen los clavos, pero el que nace con buena vibra, ¡hasta el café le sale espumoso! Así que póngale corazón a este día, que pa' lante es pa' all",
+    "texto": "Acuérdate que el que madruga coge agua clara, pero el que lo hace con una sonrisa y un cafecito en mano, ¡no hay quien le quite lo bailao! Pa' lante es pa' allá, mi gente.",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡Volaron alto! Las Águilas picotearon a las Estrellas en un juegazo",
-      "resumen": "¡Qué clase de juego, mi gente! Las Águilas Cibaeñas sacaron la casta y vencieron 4-3 a las Estrellas Orientales. El héroe de la jornada fue Leody Taveras, quien se mandó un soberbio cuadrangular en el",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo_20261203_162559_0000-300x225.png",
+      "titulo": "¡El Colorado puso orden! La Sub-17 se despidió con la frente en alto",
+      "resumen": "Aunque los chamos cayeron ante Malí en octavos, el trabajo de Fernando Aristeguieta fue una guará. Pasaron de ser un equipo sin brújula en el Suramericano a mostrar una identidad clarita en el Mundial",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/Fernando-Aristeguieta-300x188.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/las-aguilas-superaron-a-las-estrellas-en-cerrado-encuentro/"
+      "link": "https://www.liderendeportes.com/opinion/gerardo_blanco/aristeguieta-mostro-el-camino-a-seguir/"
     },
     {
-      "titulo": "¡Pilas, chamos! La Vinotinto sub-17 se mide contra la velocidad de Malí",
-      "resumen": "Nuestra Vinotinto sub-17, de la mano de Fernando Aristeguieta, se juega la vida este viernes en Catar buscando el pase a cuartos. Tras ganarle a Argelia con goles de Santiago Sánchez y Daniel Chirinos",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Santiago-Sanchez-Vinotinto-sub-17-300x225.jpg",
+      "titulo": "¡A paso de vencedores! El Depor Lara busca sellar su regreso a Primera",
+      "resumen": "Este domingo el Metropolitano de Cabudare se va a poner candela con la final de la Liga Futve 2. El Deportivo Lara llega con la ventaja mínima tras ganarle 1-0 al Barquisimeto SC con un gol agónico de",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Charlis-Ortiz-Jr.-Deportivo-Lara-300x194.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/vinotinto/vinotinto-sub-17-necesita-cuidarse-de-la-veloz-mali/"
+      "link": "https://www.liderendeportes.com/futbol/futve/deportivo-lara-a-cerrar-su-regreso-a-primera-division/"
     },
     {
-      "titulo": "¡Gracias, Profe! Leo González se despide por todo lo alto del Portuguesa FC",
-      "resumen": "El profesor Leo González cerró su ciclo con el 'Penta' dejando la vara bien alta. Tras una campaña tremenda donde devolvió la alegría a la fanaticada de Araure, el trujillano se despide asegurando el ",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2025/10/Leonardo-Gonzalez-300x225.jpg",
+      "titulo": "¡Cardenales voló alto! Remontada de lujo contra la Tribu en Barquisimeto",
+      "resumen": "Los pájaros rojos le dieron la vuelta a la tortilla y vencieron 11-5 a Caribes de Anzoátegui. Aunque los orientales soltaron más hits, los errores les pasaron factura y Lara aprovechó para castigar en",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Cardenales-de-Lara--300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/futbol/futve/portuguesa-fc-se-despidio-de-leo-gonzalez/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/cardenales-remonto-y-propino-un-duro-reves-a-caribes/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡Llegó la Navidad a Maracay! Inauguran bellas exposiciones de pesebres",
-      "resumen": "En la Ciudad Jardín ya huele a hallaca y tradición. La Casa de la Cultura de Maracay abrió las muestras «En El Pesebre Nos Encontramos» y «Entre pesebres y juguetes». Son 26 nacimientos hechos con pur",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/824221-300x169.jpg",
+      "titulo": "¡Puro arte del bueno! El diseño contemporáneo se adueña de Caracas",
+      "resumen": "Si te gusta el diseño, no te puedes perder la expo “Revue Faire” en la Galería GBG Arts de Prados del Este. Gracias a una alianza con la Embajada de Francia, traen 55 piezas que exploran lo social y l",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/DSC0476Baja-300x200.jpg",
       "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/aragua/inauguran-exposiciones-decembrinas-en-la-casa-de-la-cultura-de-maracay/"
+      "link": "https://ultimasnoticias.com.ve/cultura/exposicion-revue-faire-revisar-el-diseno-contemporaneo-estara-abierta-en-caracas-hasta-febrero-de-2027/"
     },
     {
-      "titulo": "¡Puro talento! Portuguesa se prepara para el Festival de Teatro de Occidente",
-      "resumen": "Del 8 al 12 de diciembre, el estado Portuguesa se convierte en el epicentro de las tablas con la edición 42 de este festival. Más de 180 artistas y 15 funciones pondrán a vibrar a 7 municipios. Con ag",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/IMG_912e5543-a4ac-4e41-b962-9528ed1482b9-300x169.jpg",
+      "titulo": "¡Qué parrandón! Los chamos margariteños celebraron sus aguinaldos",
+      "resumen": "En la Perla del Caribe la cosa se puso buena con el Primer Encuentro de Aguinaldos Margariteños. Unos 130 niños de 11 escuelas se reunieron en el Complejo Cultural Francisco Lárez Granados para cantar",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/IMG_5537-300x225.jpeg",
       "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/portuguesa/portuguesa-subira-el-telon-al-festival-de-teatro-de-occidente/"
+      "link": "https://ultimasnoticias.com.ve/nueva-esparta/ninos-neoespartanos-celebran-encuentro-de-aguinaldos-margaritenos/"
     },
     {
-      "titulo": "¡A las tablas! La obra “Lex serpentis” vuelve con todo a Caracas",
-      "resumen": "La pieza del escritor Rafael Ortiz regresa para su segunda temporada en el Teatro Líder. Es una historia potente que resalta la valentía y la integridad de la mujer latina. Con un elenco de primera, l",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-7.58.58-AM-300x203.jpeg",
+      "titulo": "Inmortales en el recuerdo: Una historia de amor y duelo llega a la pantalla",
+      "resumen": "La nueva peli de Netflix, “El niño”, nos recuerda que la gente que amamos nunca se va del todo. Basada en la novela de Fernando Aramburu, la cinta explora ese hilo invisible que nos une a los que ya p",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/El-nino-300x200.webp",
       "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/cultura/la-obra-teatral-lex-serpentis-regresa-con-su-segunda-temporada-en-caracas/"
+      "link": "https://ultimasnoticias.com.ve/cultura/inmortales/"
     }
   ],
   "tecnologia": [
     {
-      "titulo": "¡Ojo con esto! La IA de Anthropic descubre un detalle en el cifrado del futuro",
-      "resumen": "La gente de Anthropic soltó una noticia que pone a pensar a los expertos. Su inteligencia artificial encontró un 'atajo' matemático que podría afectar la seguridad contra computadoras cuánticas en el ",
-      "imagen": "https://www.infobae.com/resizer/v2/LSCJ6JX5FNA2DEY7PASB7RPBZQ.png?auth=5affe20159a7e5e65d05ff67cfb7a2690af058eb58a5e4f8e691e0983067e336&smart=true&width=2752&height=1536",
+      "titulo": "¡Mosca con las estafas! Booking frenó millones de fraudes este año",
+      "resumen": "La gente de Booking.com se puso las pilas y bloqueó más de 14 millones de intentos de estafa en 2025, un 22% más que el año pasado. La jefa de seguridad dice que la Inteligencia Artificial ha sido cla",
+      "imagen": "https://www.infobae.com/resizer/v2/GGCJS7K4ZJFMTDEJ3UA64OF76Y.JPG?auth=07017d8472ee618aa5b651470cf81920d1b2b224ea2f159881bee581e1d209be&smart=true&width=3000&height=2000",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/estados-unidos/2026/12/01/que-encontro-la-ia-de-anthropic-en-el-cifrado-del-futuro-explicado-facil/"
+      "link": "https://www.infobae.com/tecno/2026/12/05/bookingcom-bloqueo-14-millones-de-intentos-de-fraude-en-2025-un-22-mas-que-el-ano-anterior/"
     },
     {
-      "titulo": "¡Tremendo sacudón! Skydance proyecta miles de despidos tras unirse a Warner",
-      "resumen": "La cosa está color de hormiga en Hollywood. Tras la fusión con Warner Bros., Skydance estima que podría recortar hasta 8.000 puestos de trabajo para ahorrar unos cuantos millones de dólares. Aunque lo",
-      "imagen": "https://www.infobae.com/resizer/v2/4O6NADFUOJEIJHJIE4TO5V6NAQ.JPG?auth=7efa0ba3fecd712e4359317857627283b31173b0d3552016947374081ce02ece&smart=true&width=3429&height=2286",
+      "titulo": "¡Cero cobres para la IA! YouTube le cierra el grifo a la música artificial",
+      "resumen": "YouTube anunció que ya no pagará regalías por canciones hechas puritico con inteligencia artificial. Los creadores de estos temas se quedarán sin ver luz del fondo de suscriptores Premium. Ahora, si q",
+      "imagen": "https://www.infobae.com/resizer/v2/7SREUWWTDZH4NNS3YYKRRLUD4E.jpg?auth=565f2bed479a6d2ce430602c54bf668ce7a4b521929c39d812c3a4b5165b2d18&smart=true&width=1920&height=1280",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/03/hasta-8000-despidos-proyecta-skydance-tras-su-fusion-con-warner-bros/"
+      "link": "https://www.infobae.com/tecno/2026/12/05/musica-generada-con-ia-ya-no-generara-ingresos-en-youtube-ni-youtube-music/"
     },
     {
-      "titulo": "¡En la mira! La Unión Europea le jala las orejas a Meta por estafas",
-      "resumen": "A Mark Zuckerberg le salió competencia con la justicia europea. La Comisión acusó a Meta de no hacer la tarea completa para frenar a los estafadores en Facebook e Instagram. Según las investigaciones,",
-      "imagen": "https://www.infobae.com/resizer/v2/7F4QEHXRQ22SMLXWLPZAQJIAFI.jpg?auth=37193f35a2dcbe3abf1964c7164c25caef3866265a59962078cf6645f287190c&smart=true&width=5100&height=3400",
+      "titulo": "¡Ojo pelao! La IA es la verdadera amenaza para la seguridad en internet",
+      "resumen": "El mero mero de Cloudflare, Matthew Prince, soltó una advertencia que pone a pensar: la inteligencia artificial podría romper la seguridad digital más rápido que la computación cuántica. Según Prince,",
+      "imagen": "https://www.infobae.com/resizer/v2/ZR6VDXEIHVFURP6OEFIGVVI6CA.JPG?auth=319ed3b82ba2c0ea1e7f0a2a26bc0f7f4ab71056e3a4b53159bd9d5b8f672820&smart=true&width=3000&height=2000",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/03/estafas-en-facebook-e-instagram-ponen-a-meta-en-la-mira-de-la-union-europea/"
+      "link": "https://www.infobae.com/tecno/2026/12/05/ceo-de-cloudflare-advierte-que-la-inteligencia-artificial-y-no-la-computacion-cuantica-es-la-mayor-amenaza-para-la-seguridad/"
     }
   ]
 }
