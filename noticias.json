@@ -1,50 +1,50 @@
 {
-  "actualizado": "06/12/2026, 12:00 p. m.",
+  "actualizado": "06/12/2026, 05:00 p. m.",
   "motivacional": {
-    "texto": "Acuérdate, mi pana, que el que madruga Dios lo ayuda, pero el que tiene fe y le echa pichón, ¡llega a donde sea con su arepa bajo el brazo y una sonrisa de oreja a oreja!",
+    "texto": "Acuérdate que el que madruga, Dios lo ayuda, pero el que tiene fe y le echa pichón, ¡llega a donde sea con su arepa bajo el brazo!",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡Los Grizzlies están encendidos! A semis de la Copa NBA tras ganarle a Portland",
-      "resumen": "¡Epa, mi gente! Los Grizzlies de Memphis se lucieron y sacaron de la pista a los Trail Blazers 102-88. Cam Spencer estuvo intratable con 24 puntos y cinco triples. Ahora les toca medirse contra los Sp",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Grizzlies-Portland-300x225.png",
+      "titulo": "¡Se les mojó la pólvora! El Madrid no pasó del empate en Bilbao",
+      "resumen": "El Real Madrid se quedó con las ganas y apenas sacó un empate 1-1 contra el Athletic. Mbappé entró tarde porque andaba medio aporreado de una pierna y no pudo hacer el milagro. Laporte puso a sufrir a",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/02/Dean-Huijsen-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/basketball/nba/grizzlies-vencen-trail-blazers-en-la-copa-nba-y-jugaran-semifinal/"
+      "link": "https://www.liderendeportes.com/futbol/futbol-europeo/real-madrid-no-pasa-del-empate-y-se-aleja-de-la-punta/"
     },
     {
-      "titulo": "¡Celtics imparables! Tatum y Pritchard mandan a Boston a las semifinales",
-      "resumen": "Los Celtics de Boston no andan con juegos y despacharon a los Pistons 117-103. Jayson Tatum se mandó 27 puntos y Peyton Pritchard otros 23 para sellar el triunfo. Aunque Detroit dio pelea con un tripl",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Celtics-Pistons-300x225.png",
+      "titulo": "¡Nuestros chamos son unos tiburones! Venezuela brilló en Guayaquil",
+      "resumen": "¡Qué orgullo, vale! La delegación criolla de natación se bañó en oro en los Juegos Suramericanos Escolares. Se trajeron 20 medallas para la casa, con Angelo D’Avanzo y Estefanía Sequera sacando la cas",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Natacion-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/basketball/nba/tatum-y-pritchard-guian-a-celtics-a-semifinales-de-nba-cup/"
+      "link": "https://www.liderendeportes.com/sin-categoria/venezuela-se-titulo-en-la-piscina-de-guayaquil/"
     },
     {
-      "titulo": "¡Orgullo criollo! Yohanner Sifontes se mete en la Gran Final Sudamericana",
-      "resumen": "¡Qué clase, vale! Nuestro Yohanner Sifontes y su equipo Nacional de Montevideo le ganaron un juegazo al Flamengo 92-91 en pleno Río de Janeiro. El quinteto uruguayo remontó un inicio rudo en el Maraca",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Yohanner-Sifontes-300x225.png",
+      "titulo": "El Carabobo FC silenció Pueblo Nuevo y sueña con la gloria",
+      "resumen": "El Granate dio un golpe de mesa en San Cristóbal ganándole por la mínima al Táchira en su propia casa. Los dirigidos por Daniel Farías jugaron un partidazo táctico, pero andan con los pies en la tierr",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/04/Carabobo-FC-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/basketball/venezolanos-en-el-exterior/yohanner-sifontes-avanzo-con-nacional-a-la-gran-final-de-la-liga-sudamericana/"
+      "link": "https://www.liderendeportes.com/futbol/futve/declaraciones-granates-mesura-y-concentracion-hacia-la-vuelta/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡Puro arte en Caracas! La expo “Revue Faire” se queda en Prados del Este",
-      "resumen": "Si te gusta el diseño, llégate a la Galería GBG Arts en Prados del Este. Trajeron por primera vez al país 55 monografías de 'Revue Faire' gracias a una alianza con la Embajada de Francia y el Archivo ",
+      "titulo": "¡Puro arte del bueno! El diseño contemporáneo se instala en Caracas",
+      "resumen": "Si te gusta el diseño, llégate a la Galería GBG Arts en Prados del Este. La exposición Revue Faire trae 55 piezas monográficas gracias a una alianza con la Embajada de Francia. Tienes chance hasta feb",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/DSC0476Baja-300x200.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/exposicion-revue-faire-revisar-el-diseno-contemporaneo-estara-abierta-en-caracas-hasta-febrero-de-2027/"
     },
     {
-      "titulo": "¡Pura ternura! Niños margariteños celebran sus tradiciones con aguinaldos",
-      "resumen": "En nuestra hermosa Nueva Esparta, unos 130 chamos de 11 escuelas se reunieron para el Primer Encuentro de Aguinaldos Margariteños. El evento fue en el Complejo Cultural Francisco Lárez Granados y estu",
+      "titulo": "¡Pura ternura! Los aguinaldos margariteños sonaron fuerte en la isla",
+      "resumen": "En Nueva Esparta se armó el parrandón con el Primer Encuentro de Aguinaldos Margariteños. Más de 130 niños de 11 escuelas se lucieron cantando nuestras tradiciones en el Complejo Cultural Francisco Lá",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/IMG_5537-300x225.jpeg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/nueva-esparta/ninos-neoespartanos-celebran-encuentro-de-aguinaldos-margaritenos/"
     },
     {
-      "titulo": "“El niño”: Una historia conmovedora sobre el duelo llega a Netflix",
-      "resumen": "La nueva peli de Mariano Barroso, basada en la novela de Fernando Aramburu, nos pone a reflexionar sobre la pérdida y ese hilo invisible que nos une a los que ya no están. 'El niño' nos recuerda que e",
+      "titulo": "El niño: Una película para entender que el amor nunca muere",
+      "resumen": "Netflix nos trae El niño, una historia basada en la novela de Fernando Aramburu que te va a arrugar el corazón. La peli nos recuerda que aunque alguien se vaya al cielo, el vínculo se queda con nosotr",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/El-nino-300x200.webp",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/inmortales/"
@@ -52,25 +52,25 @@
   ],
   "tecnologia": [
     {
-      "titulo": "¡Mosca con lo pirata! Ver pelis gratis te puede salir bien caro",
-      "resumen": "¡Ojo pelao, familia! Meterse en páginas como Cuevana o Pelisplus es un riesgo total. No es solo la publicidad fastidiosa, sino que te pueden robar tus contraseñas y datos del banco. El Incibe advierte",
-      "imagen": "https://www.infobae.com/resizer/v2/Y5522YAGMBHSVK7GBI3BDLR67Q.png?auth=178a8a6aa53cc857ef0473609e9f4eedfd4a76aad716530130f02ec71b74d4fa&smart=true&width=1920&height=1080",
+      "titulo": "¡Guerra avisada no mata soldado! Controla lo que juegan tus chamos",
+      "resumen": "Si tus hijos no sueltan el PlayStation o el Switch, mosca con el control parental. Estas herramientas gratuitas te dejan ponerle límite al tiempo de juego y, lo más importante, a los gastos para que n",
+      "imagen": "https://www.infobae.com/resizer/v2/2GHRBOGCI5AXVMURJCUFZNDJOI.png?auth=f00a2911ea319bb06db03c4d3c330cae276530a882b9c935d2cee9ee5e5364df&smart=true&width=1456&height=816",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/06/xuper-tv-cuevana-y-pelisplus-lista-de-paginas-piratas-para-ver-peliculas-gratis-que-roban-contrasenas/"
+      "link": "https://www.infobae.com/tecno/2026/12/06/que-es-el-control-parental-en-playstation-y-como-lo-uso-para-evitar-compras-de-mis-hijos/"
     },
     {
-      "titulo": "¡No le eches tanto jabón! El error que está manchando tu ropa favorita",
-      "resumen": "¿Sabías que echarle demasiado detergente a la lavadora es un error garrafal? Marcas como Samsung y LG dicen que el exceso de espuma mancha la ropa, deja malos olores y hasta puede dañar el equipo. Lo ",
-      "imagen": "https://www.infobae.com/resizer/v2/FNGYDTWBCJAHJDCB3GFZL4EDCQ.png?auth=5dfe90fcaf69e30c7e7eb4361744fab522c2fe72847bbf33e8cfe5ee17d31695&smart=true&width=1200&height=700",
+      "titulo": "¡Pon tus fotos en pantalla gigante! Así conectas el cel al televisor",
+      "resumen": "¿Quieres mostrar las fotos del viaje o los videos del cumple en la TV? Es facilito. Puedes usar un cable con adaptador, el Chromecast de Google o el AirPlay si eres del equipo iPhone. No te compliques",
+      "imagen": "https://www.infobae.com/resizer/v2/Q33GRLZISRFEZEQ6L23YL2FZXM.png?auth=23e394c619f0c003f0c2027dc4e4f65697b096173d8ce85395f2e7f609b940c4&smart=true&width=1408&height=768",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/06/este-es-el-error-mas-comun-en-lavadoras-con-el-detergente-que-deja-manchas-segun-fabricantes/"
+      "link": "https://www.infobae.com/tecno/2026/12/06/como-ver-las-fotos-y-videos-de-tu-celular-en-la-tv-con-un-cable-chromecast-o-airplay/"
     },
     {
-      "titulo": "¡Atención gamers! Sony le dice adiós a la app de PlayStation Plus en PC",
-      "resumen": "Sony soltó la bomba: el 10 de diciembre cierran la aplicación de PlayStation Plus para Windows. Los suscriptores del nivel Premium ya no podrán jugar vía streaming desde la computadora. El anuncio sal",
-      "imagen": "https://www.infobae.com/resizer/v2/BSORQTZYXBCHXBMRLOHECG6CX4.jpg?auth=4b721be8381b901252f72d6de690b709222180bcea713ec77fa09d92067db979&smart=true&width=1920&height=1071",
+      "titulo": "¿Pegado al juego? Conoce los trucos que usan para que no lo sueltes",
+      "resumen": "¿Te has fijado que los juegos de ahora te dan premios por entrar todos los días? Eso no es casualidad, son mecánicas diseñadas para que te quedes pegado. Entre temporadas con fecha de cierre y compras",
+      "imagen": "https://www.infobae.com/resizer/v2/LQPCXHROCZDL5LMDD6QRAEODAM.png?auth=9c4aca6181857816a658a9c9c6c0d6ed6aea805a4f2208668749b2ca23edb10b&smart=true&width=2752&height=1536",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/06/sony-cerrara-una-app-de-playstation-plus-antes-de-terminar-2026/"
+      "link": "https://www.infobae.com/tecno/2026/12/06/como-funcionan-las-mecanicas-que-buscan-prolongar-el-tiempo-de-juego/"
     }
   ]
 }
