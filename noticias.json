@@ -1,76 +1,76 @@
 {
-  "actualizado": "07/12/2026, 06:00 a. m.",
+  "actualizado": "07/12/2026, 05:00 p. m.",
   "motivacional": {
-    "texto": "Acuérdate, mi pana: el que madruga, Dios lo ayuda, pero el que tiene fe y le echa pichón, ¡no hay cerro que lo detenga ni arepa que le falte!",
+    "texto": "Acuérdate, mi pana: el que nace para martillo, del cielo le caen los clavos, pero el que tiene fe y echa pa' lante, ¡siempre encuentra su cambur pintón!",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡Se abrieron los aparatos! Resultados calienticos de La Rinconada",
-      "resumen": "¡Epa, mi gente hípica! Zascandil se llevó la primera en 1.100 metros con la monta de A. Briceño, pagando un dividendo de 209,78. En la segunda carrera, Brother Will no se dejó y cruzó la meta de prime",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2025/08/La-Rinconada-1-300x225.jpg",
+      "titulo": "¡Melenudos mandando! Los Leones son los reyes de la semana en la LVBP",
+      "resumen": "¡Epa, mi gente! Los Leones del Caracas andan alzados y se montaron en el primer lugar de la tabla. Con un registro de cuatro victorias y apenas una derrota, los melenudos fabricaron 49 carreras y solo",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/10/Leones-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/hipismo/resultados-de-la-rinconada-203/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/los-leones-vuelven-a-ser-el-equipo-de-la-semana/"
     },
     {
-      "titulo": "¡Leones indomables! El Caracas volvió a vapulear a Caribes",
-      "resumen": "¡Caraquista soy! Los melenudos le repitieron la dosis a la tribu oriental con una paliza de 14 a 3 en el Monumental. Con este triunfo, los dirigidos por Lipso Navas se afianzan en la punta de la LVBP ",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/Freddy-Fermin-300x225.png",
+      "titulo": "¿Fútbol en la casa de los inventores? Inglaterra busca sede de la Nations League",
+      "resumen": "¡Ojo al dato, futboleros! Inglaterra podría ser la sede de la Final Four de la Liga de Naciones en junio si logran despachar a Noruega en marzo. Los estadios del Everton y el Manchester United están e",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2025/03/Diseno-sin-titulo-21-1-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/leones-le-repite-la-dosis-a-caribes-en-el-monumental/"
+      "link": "https://www.liderendeportes.com/futbol/futbol-europeo/inglaterra-puede-ser-sede-de-la-semifinal-de-la-nations-league/"
     },
     {
-      "titulo": "Wyatt Mills se va a las menores con los D-Backs de Arizona",
-      "resumen": "El lanzador derecho Wyatt Mills amarró un contrato de ligas menores con los Cascabeles de Arizona. El serpentinero fue enviado de una vez a la sucursal Triple-A en Reno. Lo curioso es que, a pesar del",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Facundo-Medina-10-300x225.jpg",
+      "titulo": "¡Quieto todo el mundo! MLB y peloteros suspenden pruebas antidopaje",
+      "resumen": "Les cuento que las Grandes Ligas y el sindicato de jugadores pararon las pruebas antidopaje por segunda vez en cinco años. El acuerdo se venció el primero de diciembre, justo cuando arrancó el cierre ",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/06/Rob-Manfred-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/baseball-grandes-ligas/wyatt-mills-firmo-contrato-de-ligas-menores-con-los-d-backs/"
+      "link": "https://www.liderendeportes.com/baseball/la-mlb-y-el-sindicato-suspendieron-las-pruebas-antidopaje/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡Pura música de la nuestra! Estrenan 'El renacer de la patria'",
-      "resumen": "La Gran Misión Viva Venezuela y El Sistema se unieron para regalarnos un temazo navideño. Con la pluma de Iván Pérez Rossi y el talento de nuestras orquestas y coros, grabaron esta pieza que es puro s",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/e113ee36-bf45-40c9-9e99-8ca2bd999727-2-300x200.jpeg",
+      "titulo": "Talento nacional en París: Eliana Barreto estrena joya de pop electrónico",
+      "resumen": "Nuestra Eliana Barreto Llorca se botó con su nuevo disco titulado “Le voyage extraordinaire de Coline Bernard”. Desde París, esta venezolana nos trae ocho temas en francés que mezclan jazz, electrónic",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/principal-300x237.jpg",
       "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/cultura/gran-mision-viva-venezuela-y-el-sistema-graban-tema-musical-navideno/"
+      "link": "https://ultimasnoticias.com.ve/cultura/eliana-mezcla-electronica-y-concepto-en-le-voyage-extraordinaire-de-coline-bernard/"
     },
     {
-      "titulo": "El diseño contemporáneo se instala en Caracas con 'Revue Faire'",
-      "resumen": "Si te gusta el arte, llégate a la Galería GBG Arts en Prados del Este. La exposición 'Revue Faire' trae 55 entregas monográficas que mezclan lo estético con lo social y político. Es una alianza con la",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/DSC0476Baja-300x200.jpg",
+      "titulo": "¡Pura fiesta en Yaracuy! San Javier celebró sus 316 años por todo lo alto",
+      "resumen": "¡Qué bueno es lo bueno! En el municipio San Felipe se lanzaron tremenda rumba religiosa para celebrar los 316 años de San Javier. Hubo misas, procesiones y hasta entregaron la iglesia rehabilitada con",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/2-El-pueblo-salio-a-las-calles-a-honrar-a-su-santo-patrono-300x225.jpg",
       "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/cultura/exposicion-revue-faire-revisar-el-diseno-contemporaneo-estara-abierta-en-caracas-hasta-febrero-de-2027/"
+      "link": "https://ultimasnoticias.com.ve/yaracuy/san-javier-en-yaracuy-celebro-316-anos-con-misas-procesiones-y-retreta/"
     },
     {
-      "titulo": "¡Qué talento! Niños margariteños cantaron aguinaldos de los buenos",
-      "resumen": "En Nueva Esparta se armó el parrandón con el Primer Encuentro de Aguinaldos Margariteños. Unos 130 chamos de 11 escuelas se lucieron en el Complejo Cultural Francisco Lárez Granados. La idea es que nu",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/IMG_5537-300x225.jpeg",
+      "titulo": "¡Medio siglo de puro sabor! El Sonero Clásico del Caribe cumple 50 años",
+      "resumen": "¡A gozar que esto es son del bueno! El Sonero Clásico del Caribe llegó a sus 50 años manteniendo esa mística que nos dejó el maestro José Rosario Soto. Lo que empezó en 1976 en la Facultad de Arquitec",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/images-3-3-300x209.jpg",
       "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/nueva-esparta/ninos-neoespartanos-celebran-encuentro-de-aguinaldos-margaritenos/"
+      "link": "https://ultimasnoticias.com.ve/cultura/el-sonero-clasico-del-caribe-50-anos-y-sigue/"
     }
   ],
   "tecnologia": [
     {
-      "titulo": "¡Mosca! La nueva app de Salud de Apple no es para todo el mundo",
-      "resumen": "Apple soltó la bomba: la versión repotenciada de su app de Salud solo correrá en los iPhone 15 Pro para arriba. Aunque actualices a iOS 27.3, si no tienes un equipo con Apple Intelligence, te quedarás",
-      "imagen": "https://www.infobae.com/resizer/v2/44CN444WKVFWFJY46TE6DYRT3A.jpg?auth=2fffe73e53a3c407f4759b6590751200115cae8da003f9e6a613ee8a5ef8c747&smart=true&width=800&height=533",
+      "titulo": "¡Llegó el Niño Jesús adelantado! Epic Games regala juegos hasta enero",
+      "resumen": "¡Atención, gamers! Epic Games ya soltó su promoción navideña y va a estar regalando juegos hasta la primera semana de enero de 2027. La cosa arrancó con el título Strange Antiquities y la dinámica es ",
+      "imagen": "https://www.infobae.com/resizer/v2/C3ATLFIL3JAFFNPO3HEW7ACBQA.png?auth=3399b48caa118b952625452613cff453af55f0974bbbeec4f591e60e0cf47e74&smart=true&width=2752&height=1536",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/07/la-nueva-app-salud-de-apple-no-funcionara-en-iphone-anteriores-al-15-pro/"
+      "link": "https://www.infobae.com/tecno/2026/12/07/calendario-de-juegos-gratis-de-epic-games-para-diciembre-y-enero-2027/"
     },
     {
-      "titulo": "¿Una tienda de robots? Apple cocina una App Store para agentes de IA",
-      "resumen": "Se corre el rumor de que en Apple están pensando seriamente en lanzar una tienda exclusiva para agentes de inteligencia artificial. Según el periodista Mark Gurman, la cosa se ha discutido internament",
-      "imagen": "https://www.infobae.com/resizer/v2/WTGDVPOZNBEWXC3ZSUTQU4DKJA.jpg?auth=2b080a02cc41eff875ae9090f94516e87252fc77dc3293628c12c227180cc17e&smart=true&width=6910&height=4606",
+      "titulo": "¡Tremendo lío en Nvidia! Demandan a la junta por el regreso de Jensen Huang",
+      "resumen": "Se prendió el avispero en el mundo tecnológico. Un accionista demandó a la directiva de Nvidia por poner otra vez a Jensen Huang como CEO. El cuento está feo: el hombre admitió en el Congreso que sus ",
+      "imagen": "https://www.infobae.com/resizer/v2/6UL4SAOD3RB47KQPYXG3QQSO3U.JPG?auth=3ad8e3b8e87ba9bef9f3902d53c422252703cb8b8f774e6bc2cfb046fa706aee&smart=true&width=9644&height=6439",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/07/apple-habria-debatido-internamente-crear-una-app-store-para-agentes-de-ia/"
+      "link": "https://www.infobae.com/tecno/2026/12/07/demandan-a-la-junta-de-nvidia-por-restituir-a-jensen-huang-como-ceo/"
     },
     {
-      "titulo": "¡Cuidado con el correo! ChatGPT Sites tuvo un pequeño resbalón",
-      "resumen": "La gente de OpenAI tuvo que correr para arreglar una falla en ChatGPT Sites que dejaba ver nombres derivados de los correos de los usuarios. El problema afectó a los que entraban con cuentas de Google",
-      "imagen": "https://www.infobae.com/resizer/v2/3L3UMWC425CYHKP5YS2F3BPB6M.JPG?auth=93a2c8a204ca0000097b4c2c9166fa6663a3d0431541bc17f989806cf9739301&smart=true&width=5579&height=3720",
+      "titulo": "¡A prender la velita! WhatsApp se llena de luz este 7 de diciembre",
+      "resumen": "Nuestros hermanos colombianos celebran hoy el Día de las Velitas y la gente anda activa por WhatsApp mandando sus mejores deseos. Es la tradición que abre la Navidad y une a las familias alrededor de ",
+      "imagen": "https://www.infobae.com/resizer/v2/XZ4TZYR2GRBKHM7YDBKUJNC4SU.JPG?auth=79b1c997b4c92d8ee652bc470baaf22711f920c7157fbf882744773e484556c7&smart=true&width=3500&height=2334",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/07/una-falla-en-chatgpt-sites-dejo-a-la-vista-nombres-derivados-del-correo-de-algunos-usuarios/"
+      "link": "https://www.infobae.com/tecno/2026/12/07/100-frases-cortas-para-enviar-por-whatsapp-en-el-dia-de-velitas/"
     }
   ]
 }
