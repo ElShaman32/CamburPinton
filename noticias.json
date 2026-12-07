@@ -1,76 +1,76 @@
 {
-  "actualizado": "06/12/2026, 05:00 p. m.",
+  "actualizado": "07/12/2026, 06:00 a. m.",
   "motivacional": {
-    "texto": "Acuérdate que el que madruga, Dios lo ayuda, pero el que tiene fe y le echa pichón, ¡llega a donde sea con su arepa bajo el brazo!",
+    "texto": "Acuérdate, mi pana: el que madruga, Dios lo ayuda, pero el que tiene fe y le echa pichón, ¡no hay cerro que lo detenga ni arepa que le falte!",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡Se les mojó la pólvora! El Madrid no pasó del empate en Bilbao",
-      "resumen": "El Real Madrid se quedó con las ganas y apenas sacó un empate 1-1 contra el Athletic. Mbappé entró tarde porque andaba medio aporreado de una pierna y no pudo hacer el milagro. Laporte puso a sufrir a",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/02/Dean-Huijsen-300x225.jpg",
+      "titulo": "¡Se abrieron los aparatos! Resultados calienticos de La Rinconada",
+      "resumen": "¡Epa, mi gente hípica! Zascandil se llevó la primera en 1.100 metros con la monta de A. Briceño, pagando un dividendo de 209,78. En la segunda carrera, Brother Will no se dejó y cruzó la meta de prime",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2025/08/La-Rinconada-1-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/futbol/futbol-europeo/real-madrid-no-pasa-del-empate-y-se-aleja-de-la-punta/"
+      "link": "https://www.liderendeportes.com/hipismo/resultados-de-la-rinconada-203/"
     },
     {
-      "titulo": "¡Nuestros chamos son unos tiburones! Venezuela brilló en Guayaquil",
-      "resumen": "¡Qué orgullo, vale! La delegación criolla de natación se bañó en oro en los Juegos Suramericanos Escolares. Se trajeron 20 medallas para la casa, con Angelo D’Avanzo y Estefanía Sequera sacando la cas",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Natacion-300x225.jpg",
+      "titulo": "¡Leones indomables! El Caracas volvió a vapulear a Caribes",
+      "resumen": "¡Caraquista soy! Los melenudos le repitieron la dosis a la tribu oriental con una paliza de 14 a 3 en el Monumental. Con este triunfo, los dirigidos por Lipso Navas se afianzan en la punta de la LVBP ",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/Freddy-Fermin-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/sin-categoria/venezuela-se-titulo-en-la-piscina-de-guayaquil/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/leones-le-repite-la-dosis-a-caribes-en-el-monumental/"
     },
     {
-      "titulo": "El Carabobo FC silenció Pueblo Nuevo y sueña con la gloria",
-      "resumen": "El Granate dio un golpe de mesa en San Cristóbal ganándole por la mínima al Táchira en su propia casa. Los dirigidos por Daniel Farías jugaron un partidazo táctico, pero andan con los pies en la tierr",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/04/Carabobo-FC-300x225.png",
+      "titulo": "Wyatt Mills se va a las menores con los D-Backs de Arizona",
+      "resumen": "El lanzador derecho Wyatt Mills amarró un contrato de ligas menores con los Cascabeles de Arizona. El serpentinero fue enviado de una vez a la sucursal Triple-A en Reno. Lo curioso es que, a pesar del",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Facundo-Medina-10-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/futbol/futve/declaraciones-granates-mesura-y-concentracion-hacia-la-vuelta/"
+      "link": "https://www.liderendeportes.com/baseball/baseball-grandes-ligas/wyatt-mills-firmo-contrato-de-ligas-menores-con-los-d-backs/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡Puro arte del bueno! El diseño contemporáneo se instala en Caracas",
-      "resumen": "Si te gusta el diseño, llégate a la Galería GBG Arts en Prados del Este. La exposición Revue Faire trae 55 piezas monográficas gracias a una alianza con la Embajada de Francia. Tienes chance hasta feb",
+      "titulo": "¡Pura música de la nuestra! Estrenan 'El renacer de la patria'",
+      "resumen": "La Gran Misión Viva Venezuela y El Sistema se unieron para regalarnos un temazo navideño. Con la pluma de Iván Pérez Rossi y el talento de nuestras orquestas y coros, grabaron esta pieza que es puro s",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/e113ee36-bf45-40c9-9e99-8ca2bd999727-2-300x200.jpeg",
+      "fuente": "Ultimas Noticias",
+      "link": "https://ultimasnoticias.com.ve/cultura/gran-mision-viva-venezuela-y-el-sistema-graban-tema-musical-navideno/"
+    },
+    {
+      "titulo": "El diseño contemporáneo se instala en Caracas con 'Revue Faire'",
+      "resumen": "Si te gusta el arte, llégate a la Galería GBG Arts en Prados del Este. La exposición 'Revue Faire' trae 55 entregas monográficas que mezclan lo estético con lo social y político. Es una alianza con la",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/DSC0476Baja-300x200.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/exposicion-revue-faire-revisar-el-diseno-contemporaneo-estara-abierta-en-caracas-hasta-febrero-de-2027/"
     },
     {
-      "titulo": "¡Pura ternura! Los aguinaldos margariteños sonaron fuerte en la isla",
-      "resumen": "En Nueva Esparta se armó el parrandón con el Primer Encuentro de Aguinaldos Margariteños. Más de 130 niños de 11 escuelas se lucieron cantando nuestras tradiciones en el Complejo Cultural Francisco Lá",
+      "titulo": "¡Qué talento! Niños margariteños cantaron aguinaldos de los buenos",
+      "resumen": "En Nueva Esparta se armó el parrandón con el Primer Encuentro de Aguinaldos Margariteños. Unos 130 chamos de 11 escuelas se lucieron en el Complejo Cultural Francisco Lárez Granados. La idea es que nu",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/IMG_5537-300x225.jpeg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/nueva-esparta/ninos-neoespartanos-celebran-encuentro-de-aguinaldos-margaritenos/"
-    },
-    {
-      "titulo": "El niño: Una película para entender que el amor nunca muere",
-      "resumen": "Netflix nos trae El niño, una historia basada en la novela de Fernando Aramburu que te va a arrugar el corazón. La peli nos recuerda que aunque alguien se vaya al cielo, el vínculo se queda con nosotr",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/El-nino-300x200.webp",
-      "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/cultura/inmortales/"
     }
   ],
   "tecnologia": [
     {
-      "titulo": "¡Guerra avisada no mata soldado! Controla lo que juegan tus chamos",
-      "resumen": "Si tus hijos no sueltan el PlayStation o el Switch, mosca con el control parental. Estas herramientas gratuitas te dejan ponerle límite al tiempo de juego y, lo más importante, a los gastos para que n",
-      "imagen": "https://www.infobae.com/resizer/v2/2GHRBOGCI5AXVMURJCUFZNDJOI.png?auth=f00a2911ea319bb06db03c4d3c330cae276530a882b9c935d2cee9ee5e5364df&smart=true&width=1456&height=816",
+      "titulo": "¡Mosca! La nueva app de Salud de Apple no es para todo el mundo",
+      "resumen": "Apple soltó la bomba: la versión repotenciada de su app de Salud solo correrá en los iPhone 15 Pro para arriba. Aunque actualices a iOS 27.3, si no tienes un equipo con Apple Intelligence, te quedarás",
+      "imagen": "https://www.infobae.com/resizer/v2/44CN444WKVFWFJY46TE6DYRT3A.jpg?auth=2fffe73e53a3c407f4759b6590751200115cae8da003f9e6a613ee8a5ef8c747&smart=true&width=800&height=533",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/06/que-es-el-control-parental-en-playstation-y-como-lo-uso-para-evitar-compras-de-mis-hijos/"
+      "link": "https://www.infobae.com/tecno/2026/12/07/la-nueva-app-salud-de-apple-no-funcionara-en-iphone-anteriores-al-15-pro/"
     },
     {
-      "titulo": "¡Pon tus fotos en pantalla gigante! Así conectas el cel al televisor",
-      "resumen": "¿Quieres mostrar las fotos del viaje o los videos del cumple en la TV? Es facilito. Puedes usar un cable con adaptador, el Chromecast de Google o el AirPlay si eres del equipo iPhone. No te compliques",
-      "imagen": "https://www.infobae.com/resizer/v2/Q33GRLZISRFEZEQ6L23YL2FZXM.png?auth=23e394c619f0c003f0c2027dc4e4f65697b096173d8ce85395f2e7f609b940c4&smart=true&width=1408&height=768",
+      "titulo": "¿Una tienda de robots? Apple cocina una App Store para agentes de IA",
+      "resumen": "Se corre el rumor de que en Apple están pensando seriamente en lanzar una tienda exclusiva para agentes de inteligencia artificial. Según el periodista Mark Gurman, la cosa se ha discutido internament",
+      "imagen": "https://www.infobae.com/resizer/v2/WTGDVPOZNBEWXC3ZSUTQU4DKJA.jpg?auth=2b080a02cc41eff875ae9090f94516e87252fc77dc3293628c12c227180cc17e&smart=true&width=6910&height=4606",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/06/como-ver-las-fotos-y-videos-de-tu-celular-en-la-tv-con-un-cable-chromecast-o-airplay/"
+      "link": "https://www.infobae.com/tecno/2026/12/07/apple-habria-debatido-internamente-crear-una-app-store-para-agentes-de-ia/"
     },
     {
-      "titulo": "¿Pegado al juego? Conoce los trucos que usan para que no lo sueltes",
-      "resumen": "¿Te has fijado que los juegos de ahora te dan premios por entrar todos los días? Eso no es casualidad, son mecánicas diseñadas para que te quedes pegado. Entre temporadas con fecha de cierre y compras",
-      "imagen": "https://www.infobae.com/resizer/v2/LQPCXHROCZDL5LMDD6QRAEODAM.png?auth=9c4aca6181857816a658a9c9c6c0d6ed6aea805a4f2208668749b2ca23edb10b&smart=true&width=2752&height=1536",
+      "titulo": "¡Cuidado con el correo! ChatGPT Sites tuvo un pequeño resbalón",
+      "resumen": "La gente de OpenAI tuvo que correr para arreglar una falla en ChatGPT Sites que dejaba ver nombres derivados de los correos de los usuarios. El problema afectó a los que entraban con cuentas de Google",
+      "imagen": "https://www.infobae.com/resizer/v2/3L3UMWC425CYHKP5YS2F3BPB6M.JPG?auth=93a2c8a204ca0000097b4c2c9166fa6663a3d0431541bc17f989806cf9739301&smart=true&width=5579&height=3720",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/06/como-funcionan-las-mecanicas-que-buscan-prolongar-el-tiempo-de-juego/"
+      "link": "https://www.infobae.com/tecno/2026/12/07/una-falla-en-chatgpt-sites-dejo-a-la-vista-nombres-derivados-del-correo-de-algunos-usuarios/"
     }
   ]
 }
