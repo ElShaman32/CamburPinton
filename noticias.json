@@ -1,76 +1,76 @@
 {
-  "actualizado": "07/12/2026, 05:00 p. m.",
+  "actualizado": "08/12/2026, 06:00 a. m.",
   "motivacional": {
-    "texto": "Acuérdate, mi pana: el que nace para martillo, del cielo le caen los clavos, pero el que tiene fe y echa pa' lante, ¡siempre encuentra su cambur pintón!",
+    "texto": "Mire, mi gente, el que nace para martillo del cielo le caen los clavos, pero el que nace con buena vibra, ¡hasta el café le sale espumoso! Póngale corazón a este día que lo que viene es bueno.",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡Melenudos mandando! Los Leones son los reyes de la semana en la LVBP",
-      "resumen": "¡Epa, mi gente! Los Leones del Caracas andan alzados y se montaron en el primer lugar de la tabla. Con un registro de cuatro victorias y apenas una derrota, los melenudos fabricaron 49 carreras y solo",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/10/Leones-300x225.jpg",
+      "titulo": "¡Pura nostalgia en La Rinconada! Oswaldo Moreira recordó la hazaña de Trinycarol",
+      "resumen": "En el Hipódromo La Rinconada se vivió un momento de piel de gallina durante el Clásico Balsamino Moreira. Oswaldo Moreira, hijo de la leyenda, recordó con emoción aquel Clásico Presidente de la Repúbl",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/20261207_223458_0000.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/los-leones-vuelven-a-ser-el-equipo-de-la-semana/"
+      "link": "https://www.liderendeportes.com/hipismo/oswaldo-moreira-recordo-triunfo-de-trinycarol-en-el-clasico-presidente-de-la-republica/"
     },
     {
-      "titulo": "¿Fútbol en la casa de los inventores? Inglaterra busca sede de la Nations League",
-      "resumen": "¡Ojo al dato, futboleros! Inglaterra podría ser la sede de la Final Four de la Liga de Naciones en junio si logran despachar a Noruega en marzo. Los estadios del Everton y el Manchester United están e",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2025/03/Diseno-sin-titulo-21-1-300x225.jpg",
+      "titulo": "¡Pa' encima! Tiburones remontó y le aguó la fiesta a Bravos en Margarita",
+      "resumen": "Los Tiburones de La Guaira se pusieron las pilas en Porlamar y vencieron 3-2 a los Bravos. Aunque los insulares picaron adelante en los primeros innings, un jonronazo de Jorge Barrosa y el bate oportu",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Jadher-Areinamo-Tiburones-de-La-Guaira-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/futbol/futbol-europeo/inglaterra-puede-ser-sede-de-la-semifinal-de-la-nations-league/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/areinamo-la-saco-y-entrego-el-triunfo-a-tiburones/"
     },
     {
-      "titulo": "¡Quieto todo el mundo! MLB y peloteros suspenden pruebas antidopaje",
-      "resumen": "Les cuento que las Grandes Ligas y el sindicato de jugadores pararon las pruebas antidopaje por segunda vez en cinco años. El acuerdo se venció el primero de diciembre, justo cuando arrancó el cierre ",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/06/Rob-Manfred-300x225.png",
+      "titulo": "¡El Expreso Azul pitó fuerte! Trotamundos empató la serie ante Guaiqueríes",
+      "resumen": "En un Forum de Valencia que echaba candela, Trotamundos de Carabobo sacó la casta y venció 81-70 a la Tribu. Los dirigidos por Julio Duquela apretaron la defensa desde el vamos y aprovecharon cada err",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/Trotamundos-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/la-mlb-y-el-sindicato-suspendieron-las-pruebas-antidopaje/"
+      "link": "https://www.liderendeportes.com/basketball/liga-superior/trotamundos-de-carabobo-vencio-a-guaiqueries-e-igualo-las-semifinales/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "Talento nacional en París: Eliana Barreto estrena joya de pop electrónico",
-      "resumen": "Nuestra Eliana Barreto Llorca se botó con su nuevo disco titulado “Le voyage extraordinaire de Coline Bernard”. Desde París, esta venezolana nos trae ocho temas en francés que mezclan jazz, electrónic",
+      "titulo": "¡Qué nota! 'Mi pobre angelito' llega en versión sinfónica a la UNIMET",
+      "resumen": "Prepárense para una Navidad de película con la Sinfónica Ayacucho y la ONTV. Este 12 y 13 de diciembre, el Paraninfo de la UNIMET se llenará de magia con las travesuras de Kevin McCallister y la músic",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/Sinfonica-Ayacucho-300x224.jpg",
+      "fuente": "Ultimas Noticias",
+      "link": "https://ultimasnoticias.com.ve/cultura/sinfonica-ayacucho-y-ontv-mi-pobre-angelito/"
+    },
+    {
+      "titulo": "Talento nacional en París: Eliana Barreto estrena álbum con sabor electrónico",
+      "resumen": "Nuestra Eliana Barreto Llorca anda haciendo ruido del bueno en Francia con su nuevo disco conceptual. Es una mezcla finísima de pop electrónico, jazz y ritmos latinos que reivindica a la mujer a travé",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/principal-300x237.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/eliana-mezcla-electronica-y-concepto-en-le-voyage-extraordinaire-de-coline-bernard/"
     },
     {
-      "titulo": "¡Pura fiesta en Yaracuy! San Javier celebró sus 316 años por todo lo alto",
-      "resumen": "¡Qué bueno es lo bueno! En el municipio San Felipe se lanzaron tremenda rumba religiosa para celebrar los 316 años de San Javier. Hubo misas, procesiones y hasta entregaron la iglesia rehabilitada con",
+      "titulo": "¡Yaracuy de fiesta! San Javier celebró sus 316 años por todo lo alto",
+      "resumen": "El pueblo de San Javier en San Felipe se vistió de gala para honrar a su patrono y celebrar más de tres siglos de historia y arraigo. Hubo de todo: misas, la tradicional romería de El Niño de Los Cach",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/2-El-pueblo-salio-a-las-calles-a-honrar-a-su-santo-patrono-300x225.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/yaracuy/san-javier-en-yaracuy-celebro-316-anos-con-misas-procesiones-y-retreta/"
-    },
-    {
-      "titulo": "¡Medio siglo de puro sabor! El Sonero Clásico del Caribe cumple 50 años",
-      "resumen": "¡A gozar que esto es son del bueno! El Sonero Clásico del Caribe llegó a sus 50 años manteniendo esa mística que nos dejó el maestro José Rosario Soto. Lo que empezó en 1976 en la Facultad de Arquitec",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/images-3-3-300x209.jpg",
-      "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/cultura/el-sonero-clasico-del-caribe-50-anos-y-sigue/"
     }
   ],
   "tecnologia": [
     {
-      "titulo": "¡Llegó el Niño Jesús adelantado! Epic Games regala juegos hasta enero",
-      "resumen": "¡Atención, gamers! Epic Games ya soltó su promoción navideña y va a estar regalando juegos hasta la primera semana de enero de 2027. La cosa arrancó con el título Strange Antiquities y la dinámica es ",
-      "imagen": "https://www.infobae.com/resizer/v2/C3ATLFIL3JAFFNPO3HEW7ACBQA.png?auth=3399b48caa118b952625452613cff453af55f0974bbbeec4f591e60e0cf47e74&smart=true&width=2752&height=1536",
+      "titulo": "¡Aprovecha que es gratis! Catlord y más juegos llegan de regalo al Switch",
+      "resumen": "¡Atención, gamers! Ya puedes bajarte Catlord sin pagar ni un medio en la Nintendo eShop gracias al Switchmas Giveaway. La movida es como un calendario de adviento digital: cada día de diciembre suelta",
+      "imagen": "https://www.infobae.com/resizer/v2/5MX2JRSVRNAV5HZVZPIS4YXXYE.png?auth=83d997a9db70667335d0c3fc9962b8b0c62aa73b9fb6a640537bc51119acf3af&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/07/calendario-de-juegos-gratis-de-epic-games-para-diciembre-y-enero-2027/"
+      "link": "https://www.infobae.com/tecno/2026/12/08/catlord-ya-esta-gratis-como-reclamar-este-y-mas-juegos-en-diciembre-2026/"
     },
     {
-      "titulo": "¡Tremendo lío en Nvidia! Demandan a la junta por el regreso de Jensen Huang",
-      "resumen": "Se prendió el avispero en el mundo tecnológico. Un accionista demandó a la directiva de Nvidia por poner otra vez a Jensen Huang como CEO. El cuento está feo: el hombre admitió en el Congreso que sus ",
-      "imagen": "https://www.infobae.com/resizer/v2/6UL4SAOD3RB47KQPYXG3QQSO3U.JPG?auth=3ad8e3b8e87ba9bef9f3902d53c422252703cb8b8f774e6bc2cfb046fa706aee&smart=true&width=9644&height=6439",
+      "titulo": "¡Más fino! El Fitbit Edge de Google ahora sabe solito cuándo te duermes",
+      "resumen": "Google se la puso facilita a los usuarios del Fitbit Edge con su nueva actualización. Ahora el reloj detecta automáticamente cuando te pega el sueño y apaga la pantalla, las llamadas y las notificacio",
+      "imagen": "https://www.infobae.com/resizer/v2/6K5UG5DO2ZHHJL5XN5BCWDUR2I.jpg?auth=fbb8d9d4b70aa8e56f971bb59be68c91d23304b7040a270f3c8e637a329f7bd2&smart=true&width=1920&height=1330",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/07/demandan-a-la-junta-de-nvidia-por-restituir-a-jensen-huang-como-ceo/"
+      "link": "https://www.infobae.com/tecno/2026/12/08/fitbit-edge-de-google-ya-detecta-que-duermes-y-apaga-la-pantalla/"
     },
     {
-      "titulo": "¡A prender la velita! WhatsApp se llena de luz este 7 de diciembre",
-      "resumen": "Nuestros hermanos colombianos celebran hoy el Día de las Velitas y la gente anda activa por WhatsApp mandando sus mejores deseos. Es la tradición que abre la Navidad y une a las familias alrededor de ",
-      "imagen": "https://www.infobae.com/resizer/v2/XZ4TZYR2GRBKHM7YDBKUJNC4SU.JPG?auth=79b1c997b4c92d8ee652bc470baaf22711f920c7157fbf882744773e484556c7&smart=true&width=3500&height=2334",
+      "titulo": "Adiós a una leyenda: Falleció el fotógrafo de la famosa colina de Windows XP",
+      "resumen": "Nos dejó Charles “Chuck” O’Rear a los 84 años, el hombre que capturó 'Bliss', esa imagen de la colina verde y el cielo azul que todos vimos mil veces al encender la computadora. Aunque fue un fotógraf",
+      "imagen": "https://www.infobae.com/resizer/v2/XI2CVDZLFFGNRIGSXCCPJSIE54.png?auth=8c6637111d08e88c638bc95754d12755dc5b1a868eca956b1dbf78369df11c27&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/07/100-frases-cortas-para-enviar-por-whatsapp-en-el-dia-de-velitas/"
+      "link": "https://www.infobae.com/tecno/2026/12/08/murio-el-creador-del-fondo-de-pantalla-mas-famoso-de-windows-xp-bliss/"
     }
   ]
 }
