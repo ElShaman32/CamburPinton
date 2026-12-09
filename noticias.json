@@ -1,76 +1,76 @@
 {
-  "actualizado": "09/12/2026, 06:00 a. m.",
+  "actualizado": "09/12/2026, 05:00 p. m.",
   "motivacional": {
-    "texto": "¡Epa, mi pana! Recuerda que el que madruga, Dios lo ayuda, pero el que tiene fe y le echa pichón, ¡no hay cerro que lo detenga! Ponle sabor a tu día y que nada te quite la sonrisa.",
+    "texto": "Acuérdate que el que madruga, Dios lo ayuda, pero el que tiene fe y le echa pichón, ¡llega a donde sea con su arepa bajo el brazo y la frente en alto!",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡Nuestra Sub17 se fajó! Llegamos a octavos pero Mali nos frenó",
-      "resumen": "¡Epa, mi gente! Nuestra Vinotinto Sub17 dejó el alma en Catar. Aunque muchos no le pusieron el ojo, los verdaderos futboleros seguimos paso a paso cómo llegaron a octavos de final, quedando entre los ",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Santiago-Sanchez-Vinotinto-sub-17-300x225.jpg",
+      "titulo": "¡El Licey se puso las pilas! Vencieron a los Gigantes y van por el primer lugar",
+      "resumen": "En un juego que estuvo para comerse las uñas en el Estadio Quisqueya, los Tigres del Licey le ganaron 4-3 a los Gigantes del Cibao. Con este triunfo, los azules se adueñaron del segundo puesto. Elier ",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/20261209_154719_0000.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/opinion/cristobal_guerra/sub17-cumple-las-chicas-decepcionan/"
+      "link": "https://www.liderendeportes.com/baseball/el-licey-vencio-a-los-gigantes-y-sigue-a-la-caza-de-las-estrellas/"
     },
     {
-      "titulo": "¡Puro veneno! Los Tigres blanquearon al Magallanes en Valencia",
-      "resumen": "¡Qué clase de pitcheo, señores! Los Tigres de Aragua le metieron un arepazo 3-0 a los Navegantes del Magallanes en su propia casa. David Rodríguez se la sacó del parque en el segundo inning para abrir",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Tigres-de-Aragua-6-300x225.png",
+      "titulo": "¡Goleada con sabor criollo! El Shakhtar de Gleiker Mendoza brilló en la Champions",
+      "resumen": "El venezolano Gleiker Mendoza estuvo desde el arranque en la victoria del Shakhtar Donetsk 3-0 contra el Slovan Bratislava. Aunque no anotó, el chamo cumplió en la cancha con un pase perfecto del 100%",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo-36-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/jose-gonzalez-maniato-al-magallanes/"
+      "link": "https://www.liderendeportes.com/futbol/futbol-europeo/el-shakhtar-de-gleiker-mendoza-goleo-por-champions/"
     },
     {
-      "titulo": "¡Pa' encima! Tiburones remontó y dejó a los Bravos en el terreno",
-      "resumen": "Los Tiburones de La Guaira se fueron hasta Margarita para llevarse una victoria 6-3 contra los Bravos. La cosa empezó floja, pero en el sexto inning Brayan Rocchio soltó un jonronazo que prendió la me",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Gabriel-Arias-1-300x225.png",
+      "titulo": "¡Moisés Gómez está encendido! Empató récord de jonrones con los Bravos de Margarita",
+      "resumen": "El jardinero caraqueño Moisés Gómez sigue repartiendo leña de la buena. A pesar de que los Bravos cayeron 6-3 ante los Tiburones de La Guaira, el chamo sacó la bola del parque en el séptimo inning. Co",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/10/Moi-Gomez-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/tiburones-no-permitio-sorpresas-ante-bravos/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/moises-gomez-empata-marca-jonronera-de-frank-diaz-en-bravos/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡A parrandear! El Orfeón Libertador trae la Navidad al Celarg",
-      "resumen": "¡Se prendió el ambiente decembrino! Este jueves, el Orfeón Libertador nos regalará un conciertazo en el Celarg a las 5:00 p.m. Bajo la batuta de Jaime García, estos talentosos músicos nos pondrán a go",
+      "titulo": "¡Bendiciones en Trujillo! Abren la primera 'casita' de la Virgen Desatanudos",
+      "resumen": "La fe se siente clarito en el estado Trujillo con la nueva gruta dedicada a la Virgen Desatanudos en el templo Nuestra Señora de la Chiquinquirá. En plena fiesta de la Inmaculada Concepción, los fiele",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/1001029369-300x169.jpg",
+      "fuente": "Ultimas Noticias",
+      "link": "https://ultimasnoticias.com.ve/trujillo/abren-en-trujillo-la-primera-casita-dedicada-a-la-virgen-desatanudos/"
+    },
+    {
+      "titulo": "¡Cine con corazón en Caricuao! Estrenan documental sobre la superación de Marco",
+      "resumen": "Este jueves se estrena en la Biblioteca Aquiles Nazoa el cortometraje “Marco: más allá de las barreras”. Dirigido por Sharly Moreno, el documental nos cuenta la historia de Marco Rosales, un joven con",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-7.13.54-PM-copia-276x300.jpeg",
+      "fuente": "Ultimas Noticias",
+      "link": "https://ultimasnoticias.com.ve/cultura/documental-marco-mas-alla-de-las-barreras-se-estrena-este-jueves-en-el-festival-de-cine-caricuao/"
+    },
+    {
+      "titulo": "¡A parrandear con el Orfeón Libertador! Concierto navideño este jueves en el Celarg",
+      "resumen": "La Navidad llega con todo el sabor coral al Celarg este jueves a las 5:00 p.m. El Orfeón Libertador de la Alcaldía de Caracas se lanzará un repertorio de lujo que mezcla música sacra con nuestros agui",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-3.49.39-PM-300x200.jpeg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/el-orfeon-libertador-ofrecera-un-concierto-de-navidad-en-el-celarg/"
-    },
-    {
-      "titulo": "¡Cinetismo puro! La vida de Juvenal Ravelo llega a la pantalla grande",
-      "resumen": "¡Orgullo monaguense! El 24 de diciembre se estrena «A la velocidad de la luz», un documental que nos muestra la trayectoria del maestro Juvenal Ravelo. Desde su natal Caripito hasta sus años en París,",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/Abridora-3-300x200.jpg",
-      "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/cultura/juvenal-ravelo-llega-al-cine-en-un-documental/"
-    },
-    {
-      "titulo": "¡Qué nota! «Mi pobre angelito» sonará en versión sinfónica en la UNIMET",
-      "resumen": "¡Prepárense para las travesuras de Kevin McCallister con un toque de gala! La Sinfónica Ayacucho y la ONTV presentan un show único en el Paraninfo de la UNIMET este 12 y 13 de diciembre. Podrás ver la",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/Sinfonica-Ayacucho-300x224.jpg",
-      "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/cultura/sinfonica-ayacucho-y-ontv-mi-pobre-angelito/"
     }
   ],
   "tecnologia": [
     {
-      "titulo": "¡Dile adiós al miedo! La IA ahora te dice cuándo ir al odontólogo",
-      "resumen": "¡Miren esta maravilla! Un estudio en Brasil probó un modelo de inteligencia artificial que ayuda a saber quién necesita ir al dentista con más urgencia por riesgo de caries. No es que la máquina vaya ",
-      "imagen": "https://www.infobae.com/resizer/v2/CNFRMB4N75AVTOL37ZXQWBLVHM.jpeg?auth=836115a2abc71a49fb4ca41f1d3df9a9858f3149e7a8874dfb5af3d0bae2413a&smart=true&width=2720&height=1530",
+      "titulo": "¡Que no te amarguen la cena! Así puedes bloquear las llamadas spam en tu Android",
+      "resumen": "En estas fechas siempre salen los 'pesados' con promociones y cuentos raros. Por suerte, Android tiene una opción nativa para filtrar esas llamadas spam sin bajar aplicaciones extra. Solo tienes que a",
+      "imagen": "https://www.infobae.com/resizer/v2/2HUB7XHBM5FTDGIO3LEJG7HE7Y.png?auth=0cbceeaa4e58a6694e3f008aac53a3dec401cc92bf09e6289bab41e6aa302bd4&smart=true&width=2752&height=1536",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/09/de-la-prevencion-a-la-atencion-asi-un-modelo-de-ia-podria-clasificar-quien-necesita-ir-al-dentista-primero/"
+      "link": "https://www.infobae.com/tecno/2026/12/09/como-bloquear-llamadas-spam-en-un-celular-android-en-navidad-y-ano-nuevo/"
     },
     {
-      "titulo": "¡Chao dolor de cabeza! Una app noruega le gana la batalla a la migraña",
-      "resumen": "Si sufres de migraña, esto te interesa. Unos investigadores en Noruega crearon un sistema llamado Cerebri que usa una app y sensores para reducir los ataques de dolor. Según las pruebas, quienes la us",
-      "imagen": "https://www.infobae.com/resizer/v2/TKYFTPMR75FULPUA3TXAGP2BLM.png?auth=ecea537cc6bde34883f199558ccce848456891b18deb1d9b3895f41873e6bad1&smart=true&width=2752&height=1536",
+      "titulo": "¡La IA se pone a valer! NVIDIA y Perplexity lanzan agentes que trabajan donde sea",
+      "resumen": "NVIDIA y Perplexity se unieron para lanzar unos agentes de inteligencia artificial que son una maravilla: funcionan tanto en la nube como en tu propia computadora. Usando las potentes tarjetas de vide",
+      "imagen": "https://www.infobae.com/resizer/v2/S4EPGEM34TDRLR6RCEHANYODNQ.jpg?auth=7033ec85f5fa30766851ae3646291319537c690e5afcb3d314035e236d99350d&smart=true&width=800&height=533",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/09/una-aplicacion-y-dos-sensores-como-es-la-estrategia-noruega-que-promete-reducir-la-frecuencia-de-la-migrana/"
+      "link": "https://www.infobae.com/tecno/2026/12/09/nvidia-y-perplexity-lanzan-agentes-de-ia-que-pueden-trabajar-desde-la-nube-o-en-tu-computadora/"
     },
     {
-      "titulo": "¿Encerrados por un video? Analizan los retos extremos de MrBeast",
-      "resumen": "¡La locura de YouTube bajo la lupa! Un analista se puso a revisar los videos de MrBeast y sacó la cuenta de cuánta gente pasa tiempo aislada o confinada por sus retos. Resulta que, entre 2022 y 2026, ",
-      "imagen": "https://www.infobae.com/resizer/v2/AGDPU6K7SNAFRG6JAVZK42LYBM.png?auth=bf6d7ce853b5c977ad7354b3975dd4e614f2d7ff29a428239daf06e879bd42ca&smart=true&width=1920&height=1080",
+      "titulo": "¿Quieres regalar el GTA 6? Pendiente con los precios de las ediciones para Navidad",
+      "resumen": "El Grand Theft Auto VI es el regalo que todo el mundo quiere este diciembre. El juego ya está disponible para PS5 y Xbox Series X|S en dos versiones: la Standard y la Ultimate Edition. Los precios var",
+      "imagen": "https://www.infobae.com/resizer/v2/JZ44PVZGYNEC3CVZYXH3SUPFD4.JPG?auth=7afeaf8274902c3e27d79e688d9b3f1ff85d0d5239169045d922c0efb0b08b86&smart=true&width=7992&height=5331",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/09/mrbeast-y-sus-retos-de-encierro-un-creador-midio-con-que-frecuencia-aparecen-participantes-recluidos-en-sus-videos/"
+      "link": "https://www.infobae.com/tecno/2026/12/09/cuanto-vale-gta-6-si-lo-piensas-regalar-para-navidad-precios-de-standard-y-ultimate-edition/"
     }
   ]
 }
