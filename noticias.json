@@ -1,76 +1,76 @@
 {
-  "actualizado": "11/12/2026, 06:00 a. m.",
+  "actualizado": "11/12/2026, 12:00 p. m.",
   "motivacional": {
-    "texto": "¡Epa, mi llave! Acuérdate que el que nace pa' martillo, del cielo le caen los clavos, pero el que tiene fe y le echa pichón, ¡no hay cerro que lo detenga ni arepa que le falte!",
+    "texto": "Acuérdate, mi pana: el que nace barrigón, ni que lo fajen chiquito... ¡pero el que tiene ganas de echar pa' lante, no hay hueco que lo tranque! Ponle corazón a este día que el sol sale para todos.",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡Pájaros Rojos mandan! Cardenales hundió más a los Tigres",
-      "resumen": "Los Cardenales de Lara se pusieron las pilas y le dieron una paliza 8-3 a los Tigres de Aragua. Con batazos de Rangel Ravelo y un elevado de sacrificio de Danry Vásquez, los larenses cortaron el vuelo",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Yohendrick-Pinango-1-300x225.png",
+      "titulo": "¡Se prendió la mecha! Hidrocarburos y Guaiqueríes van por el título de la LSB",
+      "resumen": "¡Epa mi gente! Ya tenemos finalistas en la Liga Superior de Baloncesto. Los muchachos de Hidrocarburos de Caracas y los Guaiqueríes de Margarita se verán las caras en una serie de infarto al mejor de ",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Hidrocarburos-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/cardenales-vencio-y-complica-el-andar-de-tigres/"
+      "link": "https://www.liderendeportes.com/basketball/liga-superior/hidrocarburos-y-guaiqueries-disputaran-la-primera-final-de-la-lsb/"
     },
     {
-      "titulo": "¡El Caracas no cree en nadie! Leones rugieron fuerte ante Bravos",
-      "resumen": "Los melenudos siguen mandando en la tabla tras ganarle 8-4 a los Bravos de Margarita en su propia casa. Aunque Carlos Pérez sacó la bola del parque por los insulares, el bateo oportuno de Kenedy Coron",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/Kenedy-Corona-300x225.png",
+      "titulo": "¡Harold Castro se va otra vez a echarle pichón en Corea con los Tigres de Kia!",
+      "resumen": "Nuestro Harold Castro no se queda quieto y ya confirmó que regresa a la liga coreana para la temporada 2027. Los Tigres de Kia lo anunciaron con bombos y platillos como uno de sus importados estrella.",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/10/Harold-Castro-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/leones-sigue-imparable-y-se-afianza-como-lider/"
+      "link": "https://www.liderendeportes.com/baseball/beisbol-asiatico/harold-castro-regresara-a-la-kbo-con-los-tigres-de-kia/"
     },
     {
-      "titulo": "¡Tiburones desatados! La Guaira le metió una tunda a Caribes",
-      "resumen": "¡Epa, mi gente! Los Tiburones de La Guaira andan con el cuchillo entre los dientes y aplastaron 15-2 a Caribes de Anzoátegui. Luis Lara estuvo intratable con el madero, conectando jonrón y dobletes pa",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/Luis-Lara-300x225.jpg",
+      "titulo": "¡De Valencia pa' Osaka! Leandro Pineda se va a jugar con los Búfalos de Orix",
+      "resumen": "¡Tremenda noticia para el beisbol nacional! El jardinero de los Navegantes del Magallanes, Leandro Pineda, agarró sus maletas y se va directo a Japón. Los Búfalos de Orix le dieron la bienvenida ofici",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/01/Diseno-sin-titulo-11-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/tiburones-mostro-su-mordida-ante-caribes/"
+      "link": "https://www.liderendeportes.com/baseball/beisbol-asiatico/leandro-pineda-llega-al-beisbol-de-japon-con-los-bufalos-de-orix/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡Música con corazón! Concierto solidario en la UCV por La Guaira",
-      "resumen": "Este sábado la Sala de Conciertos de la UCV se llena de talento con 'Levantemos la Casa'. Es un evento bien fino para ayudar a las escuelas de La Guaira, donde el Ensamble B11 pondrá el toque afrovene",
+      "titulo": "¡Pura música del alma! Nace la Orquesta Sinfónica Nacional Penitenciaria",
+      "resumen": "Qué orgullo ver cómo la música transforma vidas. Unos 200 músicos de distintas cárceles del país se lucieron en la Sala Simón Bolívar de Caracas con la Orquesta Francisco de Miranda. Gracias al Progra",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-11.08.26-AM-300x218.jpeg",
+      "fuente": "Ultimas Noticias",
+      "link": "https://ultimasnoticias.com.ve/cultura/programa-academico-penitenciario-impulsa-nueva-orquesta-nacional/"
+    },
+    {
+      "titulo": "Cabrujas y el arte de escribir: El guionista es como un sastre de historias",
+      "resumen": "Recordando al gran José Ignacio Cabrujas, nos queda claro que escribir para cine es un arte de precisión. El maestro decía que el guionista es como un sastre que ajusta la historia a la medida del dir",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/images-18-300x224.jpg",
+      "fuente": "Ultimas Noticias",
+      "link": "https://ultimasnoticias.com.ve/cultura/cabrujas-2-0/"
+    },
+    {
+      "titulo": "¡A mover el esqueleto por una buena causa! Concierto solidario en la UCV",
+      "resumen": "Este sábado la Sala de Conciertos de la UCV se llena de sabor con 'Levantemos la Casa'. Es un evento para ayudar a las escuelas de La Guaira tras los sismos de este año. Estará el Ensamble B11 con tod",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/B11-FOTO-2-680x453-1-300x200.jpeg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/concierto-solidario-por-escuelas-de-la-gaira-este-sabado-en-la-ucv/"
-    },
-    {
-      "titulo": "¡Cine nacional del bueno! 'La sombra del Catire' la rompe en cartelera",
-      "resumen": "Después de dar de qué hablar en festivales de todo el mundo, la película 'La sombra del Catire' sigue en cartelera para que no te la pierdas. Este drama familiar, que ganó en Varsovia y va por los Pre",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/LSDC_RODAJE_10-300x188.png",
-      "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/cultura/la-sombra-del-catire-explora-un-intenso-drama-familiar/"
-    },
-    {
-      "titulo": "¡Cine pal' pueblo! Caricuao se activa con su primer festival",
-      "resumen": "La parroquia Caricuao está de fiesta con su Festival de Cine 2026. Hasta el 12 de diciembre habrá proyecciones, talleres y mucha movida artística para resaltar nuestra identidad. Orlando Ugueto, del C",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-7.24.29-PM-300x205.jpeg",
-      "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/cultura/festival-de-cine-caricuao-2026-activo-su-programacion/"
     }
   ],
   "tecnologia": [
     {
-      "titulo": "¡Qué nivel! IA del MIT identifica moléculas con una precisión brutal",
-      "resumen": "Científicos del MIT se lanzaron una joya con ICEBERG 2.0, una inteligencia artificial que reconoce moléculas desconocidas con un 92% de puntería. Este invento es un tiro al piso para descubrir medicin",
-      "imagen": "https://www.infobae.com/resizer/v2/HNYO2PIX4JETDN4MJ35OTFVETQ.jpg?auth=ed8c3bb721bc538211fb93b27c4f480af5b998a06a80c1eda627df97f764c6bb&smart=true&width=1920&height=1080",
+      "titulo": "¡Gemini ahora es más pilas! Google le pone memoria a su asistente para el hogar",
+      "resumen": "¡Miren esta maravilla! Google actualizó su inteligencia artificial y ahora Gemini podrá recordar dónde dejaste las llaves o los hábitos de tu familia. La idea es que no tengas que repetirle las cosas ",
+      "imagen": "https://www.infobae.com/resizer/v2/BSX6NFHXWBGEVIHWBQWE4XOTKA.png?auth=38b875ffe53376156f85a0886f88449c936390e208dbfb3547348075fc8be4a2&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/11/asi-es-el-modelo-de-ia-desarrollado-por-el-mit-que-puede-identificar-moleculas-desconocidas-con-un-92-de-precision/"
+      "link": "https://www.infobae.com/tecno/2026/12/11/google-lleva-la-memoria-de-gemini-al-hogar-podra-recordar-tus-habitos-y-tareas-pendientes/"
     },
     {
-      "titulo": "¿IA para el médico? Sepa cuándo ayuda y cuándo hay que tener cuidado",
-      "resumen": "La inteligencia artificial anda en boca de todos, hasta para preguntar por un dolor de cabeza o la dieta. Aunque estos sistemas son buenísimos para ordenar datos y dar respuestas rápidas, los expertos",
-      "imagen": "https://www.infobae.com/resizer/v2/2OKIEA6YJ5B7JDKK6GO3FDQCFY.png?auth=5d9e50a4127119759be51ff96d3542c4797dcd18e908d11892247c7b923181eb&smart=true&width=2752&height=1536",
+      "titulo": "¡El Bitcoin anda por las nubes! La cripto superó los 107 mil dólares",
+      "resumen": "¡Agárrense que el Bitcoin está imparable! Tras las elecciones en Estados Unidos, la moneda digital que inventó Satoshi Nakamoto rompió récords y pasó la barrera de los 107.000 dólares por unidad. Pare",
+      "imagen": "https://www.infobae.com/resizer/v2/632SZ3DAYBDG7EXG7ZVDZK44X4.jpg?auth=c8ac4d6e01854f77d7945ecac582699cbf523e06a0afff91ce01e733e2c3b06d&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/11/inteligencia-artificial-y-salud-cuando-puede-ser-util-y-cuales-son-sus-limites-segun-expertos/"
+      "link": "https://www.infobae.com/tecno/2026/12/11/el-precio-de-la-criptomoneda-bitcoin-este-11-de-diciembre/"
     },
     {
-      "titulo": "¡Un robot todoterreno! El perro mecánico que conquistó los Alpes",
-      "resumen": "Imagínate a un robot cuadrúpedo, el ANYmal D, caminando 10 kilómetros por los cerros rocosos de Suiza casi solito. Gracias a una IA desarrollada por Apple y expertos de Zúrich, este 'perrito' de metal",
-      "imagen": "https://www.infobae.com/resizer/v2/2Y3RYEHGINBBXH2P3IUCP4QVDY.jpg?auth=d694d79a6f51059fe41762a958a850b6056acdf64ec9fa757d4ff0324db61fd0&smart=true&width=1920&height=1080",
+      "titulo": "¡Ethereum no se queda atrás! La red de los contratos inteligentes sigue subiendo",
+      "resumen": "Mucha gente confunde el Ethereum con el Ether, pero aquí les aclaramos el guiso: Ethereum es la plataforma y Ether es su criptomoneda nativa. Creada por Vitalik Buterin, esta red es famosa por sus con",
+      "imagen": "https://www.infobae.com/resizer/v2/6MQ7MBR2V5FWJJE2EY2XFDF5AQ.jpg?auth=795e836d41aadf34549bc814bab05c1b0626a6b6e4945dab8ff1eff18f9036e9&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/11/un-robot-cuadrupedo-recorrio-10-km-por-los-alpes-suizos-de-forma-casi-autonoma-gracias-a-la-ia/"
+      "link": "https://www.infobae.com/tecno/2026/12/11/criptomonedas-el-costo-de-ethereum-para-este-viernes/"
     }
   ]
 }
