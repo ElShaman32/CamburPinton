@@ -1,50 +1,50 @@
 {
-  "actualizado": "12/12/2026, 06:00 a. m.",
+  "actualizado": "12/12/2026, 12:00 p. m.",
   "motivacional": {
-    "texto": "Acuérdate, mi pana, que el que madruga Dios lo ayuda, pero el que tiene fe y le echa pichón, ¡llega a donde sea con su arepa bajo el brazo!",
+    "texto": "¡Epa, mi pana! Acuérdate que el que madruga Dios lo ayuda, pero el que le echa pichón con una sonrisa, ¡no hay cerro que lo detenga ni arepa que le falte!",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡La Tribu se creció! Caribes dejó en el terreno a los Tiburones",
-      "resumen": "¡Qué clase de juego, mi gente! En Puerto La Cruz, la Tribu sacó la casta y venció 8-7 a los Tiburones en 10 entradas. Aunque los salados se pusieron arriba 4-2, los batazos de Herlis Rodríguez y Herná",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/01/Jesus-Sucre-300x225.png",
+      "titulo": "¡Romer Cuadrado se la comió y dejó en el terreno a los Tiburones!",
+      "resumen": "El muchacho de Monagas se puso la capa de héroe en Puerto La Cruz. Con un jonrón y un hit de oro en el décimo inning, Romer Cuadrado mandó a dormir a los escualos y le dio el triunfo 8-7 a la Tribu. E",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Romer-Cuadrado-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/caribes-dejo-en-el-terreno-a-tiburones-en-cerrado-juego/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/romer-cuadrado-fue-el-protagonista-de-caribes-en-el-chico/"
     },
     {
-      "titulo": "¡Melenuos imparables! El Caracas barrió a los Bravos en la isla",
-      "resumen": "Los Leones del Caracas andan volando y se afianzaron en la punta tras ganarle 4-1 a los Bravos de Margarita. Con un jonrón solitario de Kenedy Corona y un pitcheo que no dejó respirar a los insulares,",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo-47-300x225.png",
+      "titulo": "Se rompió la racha: Van Dijk se queda fuera del juego del Liverpool",
+      "resumen": "¡Qué mala pata! El muro neerlandés, Virgil van Dijk, tuvo que ver los toros desde la barrera este sábado. Después de 53 partidos dándole duro en la Premier League, una lesión en la rodilla lo sacó del",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Virgil-van-Dijk-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/los-leones-barrieron-a-bravos-y-siguen-en-la-cima/"
+      "link": "https://www.liderendeportes.com/futbol/futbol-europeo/van-dijk-se-pierde-un-partido-con-el-liverpool-y-pone-fin-a-su-racha/"
     },
     {
-      "titulo": "¡La Nave no cree en nadie! Magallanes le ganó la serie a los Cardenales",
-      "resumen": "Los Navegantes del Magallanes se impusieron 9-6 ante los Cardenales de Lara en Barquisimeto. Con este triunfo, la Nave Turca se queda con la serie y sigue firme buscando su pase directo. A pesar del e",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/Magallanes-300x225.png",
+      "titulo": "¡Jayson Tatum se alzó como el más valioso de la Copa NBA!",
+      "resumen": "El alero de los Celtics de Boston se llevó el MVP de la NBA Cup tras ganarle el pulso a los Spurs de San Antonio 94-84. Para Tatum, este premio en Indianápolis tiene un sabor especial, pues hace un añ",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Jayson-Tatum-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/el-magallanes-derroto-a-lara-y-gano-la-serie/"
+      "link": "https://www.liderendeportes.com/basketball/nba/jayson-tatum-se-consagra-mvp-de-la-copa-nba-con-los-celtics/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡30 años de magia! El Cascanueces de Nebrada sigue brillando",
-      "resumen": "Nuestra joya del Teresa Carreño, El Cascanueces de Vicente Nebrada, cumple tres décadas llenando de alegría las navidades venezolanas. Desde su estreno en 1996, esta versión con sello criollo se ha vu",
+      "titulo": "¡30 años de magia! El Cascanueces de Nebrada sigue enamorando a Venezuela",
+      "resumen": "Nuestra Navidad no sería la misma sin el toque de Vicente Nebrada. Ya son tres décadas desde que esta joya del ballet se estrenó en el Teatro Teresa Carreño con ese sello tan nuestro. Aunque la obra e",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/principal-opcion-1-300x199.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/el-cascanueces-de-vicente-nebrada-30-anos-de-magia-venezolana/"
     },
     {
-      "titulo": "¡A parrandear en la Plaza Bolívar! Gran Pregón Navideño este sábado",
-      "resumen": "¡Prepárense, caraqueños! Este sábado la Plaza Bolívar se llena de música con el Pregón Navideño. Tendremos a grandes como Cecilia Todd, Lilia Vera y Francisco Pacheco dándolo todo en tarima. Es un reg",
+      "titulo": "¡A parrandear en la Plaza Bolívar! El Gran Pregón Navideño llega este sábado",
+      "resumen": "Caracas se va a llenar de música y alegría con el Pregón Navideño 2026. Tarek William Saab invitó a todo el mundo a la Plaza Bolívar para disfrutar de un gentío de artistas como Cecilia Todd, Francisc",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2025/12/IMG_20251214_131045_411-300x200.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/gran-pregon-navideno-tomara-la-plaza-bolivar-este-sabado-12-dic/"
     },
     {
-      "titulo": "Voces de ángeles: Concierto Arrullo de Mujer llega a Caracas",
-      "resumen": "Este domingo el espíritu navideño se siente con fuerza en Caracas. Las sopranos Betzabeth Talavera y María Maneiro, junto a la Coral de la UCV, nos regalarán el concierto Arrullo de Mujer para el Niño",
+      "titulo": "Voces de mujeres le cantarán al Niño Dios este domingo en Caracas",
+      "resumen": "Prepárense para un espectáculo de lujo llamado «Arrullo de Mujer para el Niño Dios». Las sopranos Betzabeth Talavera y María Maneiro, junto a la Coral de la Facultad de Ciencias de la UCV, pondrán a v",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/side-by-side-1797012882893-300x192.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/voces-femeninas-daran-vida-a-concierto-navideno-este-domingo-en-caracas/"
@@ -52,25 +52,25 @@
   ],
   "tecnologia": [
     {
-      "titulo": "¡Mosca con los hackers! Detectan falla de seguridad en SharePoint",
-      "resumen": "Expertos de Google alertaron sobre un grupo de ciberespionaje que aprovechó una falla en Microsoft SharePoint para meterse en sistemas de empresas de telecomunicaciones. El ataque ocurrió meses antes ",
-      "imagen": "https://www.infobae.com/resizer/v2/GFWFPHVJTJGPPKXOQBBWS5ODSI.JPG?auth=358cde1fdabbc7ab451bf4f5af1b3321f81b7770cc4f2db787197ac9aefa915f&smart=true&width=4000&height=2666",
+      "titulo": "¡Tremendo vicio! Un hombre logra el Récord Guinness con 24 mil videojuegos",
+      "resumen": "El estadounidense Antonio Romero Monteiro se volvió loco y armó una colección de videojuegos valorada en más de 2 millones de dólares. Con 24.268 títulos en su repisa, el Guinness lo certificó como el",
+      "imagen": "https://www.infobae.com/resizer/v2/CHFC32PK5JDI7IS23MFHGJ3DMY.png?auth=029f59eb7eae7bdad3f40906d685b3f98c8ebd98bfee4f60a14608a77d798276&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/12/espias-vinculados-a-china-explotaron-falla-de-sharepoint-antes-de-que-microsoft-la-corrigiera-informa-google/"
+      "link": "https://www.infobae.com/tecno/2026/12/12/un-hombre-reune-mas-de-24000-videojuegos-y-consigue-un-record-guinness-con-una-coleccion-valorada-en-usd-2-millones/"
     },
     {
-      "titulo": "¡Guerra de teléfonos! Samsung le lanza una punta a Apple en redes",
-      "resumen": "La competencia entre los gigantes está que arde. Samsung Indonesia sacó un video donde sus teléfonos plegables aplauden mientras que a la competencia se le rompe la pantalla. Es un tirito directo a Ap",
-      "imagen": "https://www.infobae.com/resizer/v2/GA2LXAQI3ZAONOLPOIKCZ3ETEI.png?auth=e7bd444a1228b3646b9f64ba2256f98341d983495746fddce1203d12a0937a15&smart=true&width=1920&height=1080",
+      "titulo": "Elon Musk levantará un paredón más alto que la Muralla China por el ruido",
+      "resumen": "Para que los vecinos no se quejen más del zumbido, Elon Musk planea construir una barrera acústica de casi 20 metros de altura en sus centros de datos. La estructura será tan inmensa que superará a la",
+      "imagen": "https://www.infobae.com/resizer/v2/MAF4BQH6X5EBDNRJOKR466OYXM.png?auth=bf73632491e65bd7fcd61f709254c3afdf8afa153b1fb8120b54eea6e3fc901a&smart=true&width=2752&height=1536",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/12/la-competencia-entre-telefonos-plegables-se-intensifica-y-llega-a-la-publicidad-en-redes-sociales/"
+      "link": "https://www.infobae.com/estados-unidos/2026/12/12/mas-alta-que-la-muralla-china-el-plan-de-elon-musk-para-silenciar-sus-centros-de-datos/"
     },
     {
-      "titulo": "¡Padres pilas! Así pueden cuidar a sus chamos en Instagram y YouTube",
-      "resumen": "Ahora es más fácil estar pendiente de lo que hacen los adolescentes en redes. Instagram y YouTube permiten vincular las cuentas de los padres con las de los menores de 17 años para poner límites de ti",
-      "imagen": "https://www.infobae.com/resizer/v2/GCDLN4KLOBANTE5UAUAR7YDP7A.jpg?auth=a538a0a9d9b1b13227f17908952441d19eb5b52f1a5911626c5511da7a9ea894&smart=true&width=6845&height=4563",
+      "titulo": "¡Cuidado con el robot! Muchos siguen a máquinas fallas directo al peligro",
+      "resumen": "Un estudio de realidad virtual dejó a más de uno con la boca abierta: casi el 60% de las personas siguió las órdenes de un robot hacia una zona de peligro, aunque ya sabían que la máquina estaba falla",
+      "imagen": "https://www.infobae.com/resizer/v2/AWHEBGF2N5GVJE2IMLPJKFTFPE.jpg?auth=989f695fe7a250bcf6706b2cbb8f77a8e85d5801c3ec2fb89b96244b740a23e0&smart=true&width=1920&height=1079",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/12/como-activar-el-control-parental-en-instagram-y-youtube-para-cuentas-de-adolescentes/"
+      "link": "https://www.infobae.com/tecno/2026/12/12/casi-seis-de-cada-diez-personas-siguieron-a-un-robot-defectuoso-hacia-el-peligro-en-una-emergencia-simulada/"
     }
   ]
 }
