@@ -1,76 +1,76 @@
 {
-  "actualizado": "11/12/2026, 12:00 p. m.",
+  "actualizado": "12/12/2026, 06:00 a. m.",
   "motivacional": {
-    "texto": "Acuérdate, mi pana: el que nace barrigón, ni que lo fajen chiquito... ¡pero el que tiene ganas de echar pa' lante, no hay hueco que lo tranque! Ponle corazón a este día que el sol sale para todos.",
+    "texto": "Acuérdate, mi pana, que el que madruga Dios lo ayuda, pero el que tiene fe y le echa pichón, ¡llega a donde sea con su arepa bajo el brazo!",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡Se prendió la mecha! Hidrocarburos y Guaiqueríes van por el título de la LSB",
-      "resumen": "¡Epa mi gente! Ya tenemos finalistas en la Liga Superior de Baloncesto. Los muchachos de Hidrocarburos de Caracas y los Guaiqueríes de Margarita se verán las caras en una serie de infarto al mejor de ",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Hidrocarburos-300x225.png",
+      "titulo": "¡La Tribu se creció! Caribes dejó en el terreno a los Tiburones",
+      "resumen": "¡Qué clase de juego, mi gente! En Puerto La Cruz, la Tribu sacó la casta y venció 8-7 a los Tiburones en 10 entradas. Aunque los salados se pusieron arriba 4-2, los batazos de Herlis Rodríguez y Herná",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/01/Jesus-Sucre-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/basketball/liga-superior/hidrocarburos-y-guaiqueries-disputaran-la-primera-final-de-la-lsb/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/caribes-dejo-en-el-terreno-a-tiburones-en-cerrado-juego/"
     },
     {
-      "titulo": "¡Harold Castro se va otra vez a echarle pichón en Corea con los Tigres de Kia!",
-      "resumen": "Nuestro Harold Castro no se queda quieto y ya confirmó que regresa a la liga coreana para la temporada 2027. Los Tigres de Kia lo anunciaron con bombos y platillos como uno de sus importados estrella.",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/10/Harold-Castro-300x225.png",
+      "titulo": "¡Melenuos imparables! El Caracas barrió a los Bravos en la isla",
+      "resumen": "Los Leones del Caracas andan volando y se afianzaron en la punta tras ganarle 4-1 a los Bravos de Margarita. Con un jonrón solitario de Kenedy Corona y un pitcheo que no dejó respirar a los insulares,",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo-47-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/beisbol-asiatico/harold-castro-regresara-a-la-kbo-con-los-tigres-de-kia/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/los-leones-barrieron-a-bravos-y-siguen-en-la-cima/"
     },
     {
-      "titulo": "¡De Valencia pa' Osaka! Leandro Pineda se va a jugar con los Búfalos de Orix",
-      "resumen": "¡Tremenda noticia para el beisbol nacional! El jardinero de los Navegantes del Magallanes, Leandro Pineda, agarró sus maletas y se va directo a Japón. Los Búfalos de Orix le dieron la bienvenida ofici",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/01/Diseno-sin-titulo-11-300x225.png",
+      "titulo": "¡La Nave no cree en nadie! Magallanes le ganó la serie a los Cardenales",
+      "resumen": "Los Navegantes del Magallanes se impusieron 9-6 ante los Cardenales de Lara en Barquisimeto. Con este triunfo, la Nave Turca se queda con la serie y sigue firme buscando su pase directo. A pesar del e",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/Magallanes-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/beisbol-asiatico/leandro-pineda-llega-al-beisbol-de-japon-con-los-bufalos-de-orix/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/el-magallanes-derroto-a-lara-y-gano-la-serie/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡Pura música del alma! Nace la Orquesta Sinfónica Nacional Penitenciaria",
-      "resumen": "Qué orgullo ver cómo la música transforma vidas. Unos 200 músicos de distintas cárceles del país se lucieron en la Sala Simón Bolívar de Caracas con la Orquesta Francisco de Miranda. Gracias al Progra",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-11.08.26-AM-300x218.jpeg",
+      "titulo": "¡30 años de magia! El Cascanueces de Nebrada sigue brillando",
+      "resumen": "Nuestra joya del Teresa Carreño, El Cascanueces de Vicente Nebrada, cumple tres décadas llenando de alegría las navidades venezolanas. Desde su estreno en 1996, esta versión con sello criollo se ha vu",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/principal-opcion-1-300x199.jpg",
       "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/cultura/programa-academico-penitenciario-impulsa-nueva-orquesta-nacional/"
+      "link": "https://ultimasnoticias.com.ve/cultura/el-cascanueces-de-vicente-nebrada-30-anos-de-magia-venezolana/"
     },
     {
-      "titulo": "Cabrujas y el arte de escribir: El guionista es como un sastre de historias",
-      "resumen": "Recordando al gran José Ignacio Cabrujas, nos queda claro que escribir para cine es un arte de precisión. El maestro decía que el guionista es como un sastre que ajusta la historia a la medida del dir",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/images-18-300x224.jpg",
+      "titulo": "¡A parrandear en la Plaza Bolívar! Gran Pregón Navideño este sábado",
+      "resumen": "¡Prepárense, caraqueños! Este sábado la Plaza Bolívar se llena de música con el Pregón Navideño. Tendremos a grandes como Cecilia Todd, Lilia Vera y Francisco Pacheco dándolo todo en tarima. Es un reg",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2025/12/IMG_20251214_131045_411-300x200.jpg",
       "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/cultura/cabrujas-2-0/"
+      "link": "https://ultimasnoticias.com.ve/cultura/gran-pregon-navideno-tomara-la-plaza-bolivar-este-sabado-12-dic/"
     },
     {
-      "titulo": "¡A mover el esqueleto por una buena causa! Concierto solidario en la UCV",
-      "resumen": "Este sábado la Sala de Conciertos de la UCV se llena de sabor con 'Levantemos la Casa'. Es un evento para ayudar a las escuelas de La Guaira tras los sismos de este año. Estará el Ensamble B11 con tod",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/B11-FOTO-2-680x453-1-300x200.jpeg",
+      "titulo": "Voces de ángeles: Concierto Arrullo de Mujer llega a Caracas",
+      "resumen": "Este domingo el espíritu navideño se siente con fuerza en Caracas. Las sopranos Betzabeth Talavera y María Maneiro, junto a la Coral de la UCV, nos regalarán el concierto Arrullo de Mujer para el Niño",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/side-by-side-1797012882893-300x192.jpg",
       "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/cultura/concierto-solidario-por-escuelas-de-la-gaira-este-sabado-en-la-ucv/"
+      "link": "https://ultimasnoticias.com.ve/cultura/voces-femeninas-daran-vida-a-concierto-navideno-este-domingo-en-caracas/"
     }
   ],
   "tecnologia": [
     {
-      "titulo": "¡Gemini ahora es más pilas! Google le pone memoria a su asistente para el hogar",
-      "resumen": "¡Miren esta maravilla! Google actualizó su inteligencia artificial y ahora Gemini podrá recordar dónde dejaste las llaves o los hábitos de tu familia. La idea es que no tengas que repetirle las cosas ",
-      "imagen": "https://www.infobae.com/resizer/v2/BSX6NFHXWBGEVIHWBQWE4XOTKA.png?auth=38b875ffe53376156f85a0886f88449c936390e208dbfb3547348075fc8be4a2&smart=true&width=1920&height=1080",
+      "titulo": "¡Mosca con los hackers! Detectan falla de seguridad en SharePoint",
+      "resumen": "Expertos de Google alertaron sobre un grupo de ciberespionaje que aprovechó una falla en Microsoft SharePoint para meterse en sistemas de empresas de telecomunicaciones. El ataque ocurrió meses antes ",
+      "imagen": "https://www.infobae.com/resizer/v2/GFWFPHVJTJGPPKXOQBBWS5ODSI.JPG?auth=358cde1fdabbc7ab451bf4f5af1b3321f81b7770cc4f2db787197ac9aefa915f&smart=true&width=4000&height=2666",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/11/google-lleva-la-memoria-de-gemini-al-hogar-podra-recordar-tus-habitos-y-tareas-pendientes/"
+      "link": "https://www.infobae.com/tecno/2026/12/12/espias-vinculados-a-china-explotaron-falla-de-sharepoint-antes-de-que-microsoft-la-corrigiera-informa-google/"
     },
     {
-      "titulo": "¡El Bitcoin anda por las nubes! La cripto superó los 107 mil dólares",
-      "resumen": "¡Agárrense que el Bitcoin está imparable! Tras las elecciones en Estados Unidos, la moneda digital que inventó Satoshi Nakamoto rompió récords y pasó la barrera de los 107.000 dólares por unidad. Pare",
-      "imagen": "https://www.infobae.com/resizer/v2/632SZ3DAYBDG7EXG7ZVDZK44X4.jpg?auth=c8ac4d6e01854f77d7945ecac582699cbf523e06a0afff91ce01e733e2c3b06d&smart=true&width=1920&height=1080",
+      "titulo": "¡Guerra de teléfonos! Samsung le lanza una punta a Apple en redes",
+      "resumen": "La competencia entre los gigantes está que arde. Samsung Indonesia sacó un video donde sus teléfonos plegables aplauden mientras que a la competencia se le rompe la pantalla. Es un tirito directo a Ap",
+      "imagen": "https://www.infobae.com/resizer/v2/GA2LXAQI3ZAONOLPOIKCZ3ETEI.png?auth=e7bd444a1228b3646b9f64ba2256f98341d983495746fddce1203d12a0937a15&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/11/el-precio-de-la-criptomoneda-bitcoin-este-11-de-diciembre/"
+      "link": "https://www.infobae.com/tecno/2026/12/12/la-competencia-entre-telefonos-plegables-se-intensifica-y-llega-a-la-publicidad-en-redes-sociales/"
     },
     {
-      "titulo": "¡Ethereum no se queda atrás! La red de los contratos inteligentes sigue subiendo",
-      "resumen": "Mucha gente confunde el Ethereum con el Ether, pero aquí les aclaramos el guiso: Ethereum es la plataforma y Ether es su criptomoneda nativa. Creada por Vitalik Buterin, esta red es famosa por sus con",
-      "imagen": "https://www.infobae.com/resizer/v2/6MQ7MBR2V5FWJJE2EY2XFDF5AQ.jpg?auth=795e836d41aadf34549bc814bab05c1b0626a6b6e4945dab8ff1eff18f9036e9&smart=true&width=1920&height=1080",
+      "titulo": "¡Padres pilas! Así pueden cuidar a sus chamos en Instagram y YouTube",
+      "resumen": "Ahora es más fácil estar pendiente de lo que hacen los adolescentes en redes. Instagram y YouTube permiten vincular las cuentas de los padres con las de los menores de 17 años para poner límites de ti",
+      "imagen": "https://www.infobae.com/resizer/v2/GCDLN4KLOBANTE5UAUAR7YDP7A.jpg?auth=a538a0a9d9b1b13227f17908952441d19eb5b52f1a5911626c5511da7a9ea894&smart=true&width=6845&height=4563",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/11/criptomonedas-el-costo-de-ethereum-para-este-viernes/"
+      "link": "https://www.infobae.com/tecno/2026/12/12/como-activar-el-control-parental-en-instagram-y-youtube-para-cuentas-de-adolescentes/"
     }
   ]
 }
