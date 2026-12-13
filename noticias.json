@@ -1,50 +1,50 @@
 {
-  "actualizado": "13/12/2026, 06:00 a. m.",
+  "actualizado": "13/12/2026, 12:00 p. m.",
   "motivacional": {
-    "texto": "Mire, mi llave, no se me achicopale que el que madruga Dios lo ayuda y el que persevera alcanza su arepa. ¡Póngale pichón que hoy es un día para brillar más que el sol de Maracaibo!",
+    "texto": "Acuérdate que el que madruga, Dios lo ayuda, pero el que tiene fe y le echa pichón, ¡no hay cerro que lo detenga! ¡Dale que tú puedes, mi pana!",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡Por fin! Los Bravos se sacudieron la pava y le ganaron a Caribes",
-      "resumen": "¡Epa, mi gente! Los Bravos de Margarita cortaron esa racha pavosa de ocho derrotas al ganarle 5-1 a Caribes en el Estadio Nueva Esparta. Edward Olivares se la botó con uno a bordo empezando el juego, ",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/Diseno-sin-titulo_20261127_234953_0000-300x225.png",
+      "titulo": "¡Casi se traen al vikingo! El Barça sí le echó el ojo a Haaland",
+      "resumen": "Mira vale, Laporta soltó la sopa y confirmó que el Barcelona sí intentó fichar a Erling Haaland en 2022. Antes de que el 'Androide' se fuera al City, los culés le andaban montando cacería cuando estab",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/08/Diseno-sin-titulo-86-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/los-bravos-cortaron-su-mala-racha-ante-caribes/"
+      "link": "https://www.liderendeportes.com/futbol/futbol-europeo/el-barcelona-si-intento-fichar-a-erling-haaland/"
     },
     {
-      "titulo": "¡Caraquistas gozando! Los Leones remontaron y mandan en la tabla",
-      "resumen": "Los melenudos están más líderes que nunca, vale. En un juegazo en el Monumental, le dieron la vuelta al marcador para ganarle 6-5 a los Tiburones de La Guaira. Aunque los escualos picaron adelante con",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo-53-300x225.png",
+      "titulo": "El Barça anda pendiente de pescar en el río revuelto del City",
+      "resumen": "Como la cosa está movida en el Manchester City, el Barcelona anda viendo a quién se trae para reforzar la defensa. Ya preguntaron por Gvardiol, pero ahora el que suena fuerte es el capitán Rúben Dias.",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/09/Manchester-City-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/los-leones-remontaron-y-terminaron-superando-a-tiburones/"
+      "link": "https://www.liderendeportes.com/futbol/futbol-europeo/el-barcelona-se-interesa-en-un-central-del-city/"
     },
     {
-      "titulo": "¡A paso de vencedores! Las Águilas barrieron a los Tigres con Chourio encendido",
-      "resumen": "¡Qué clase de juego se mandó Jackson Chourio! El muchacho se echó al equipo al hombro y con dos cuadrangulares impulsó las cinco carreras para que el Zulia barriera a los Tigres de Aragua 5-3. Los rap",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Jackson-y-Jaison-Chourio-300x225.png",
+      "titulo": "¡Se le complica la cosa a la Nave! Magallanes pierde dos abridores",
+      "resumen": "A los Navegantes del Magallanes les cayó un balde de agua fría. El pitcheo no anda muy fino y ahora se quedan sin el derecho Yorman Gómez y el zurdo Jhonathan Díaz. El gerente Federico Rojas confirmó ",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo-23-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/las-aguilas-barrieron-a-los-tigres-y-siguen-en-la-lucha/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/el-magallanes-perdera-a-otros-dos-abridores/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡30 años de magia! El Cascanueces de Nebrada sigue enamorando a Venezuela",
-      "resumen": "Nuestra joya navideña está de aniversario. El Cascanueces de Vicente Nebrada cumple tres décadas llenando de alegría el Teatro Teresa Carreño. Desde aquel estreno en 1996, esta versión con sello criol",
+      "titulo": "¡30 años de pura magia! El Cascanueces de Nebrada sigue brillando",
+      "resumen": "Nuestra Navidad no sería la misma sin el Cascanueces de Vicente Nebrada en el Teatro Teresa Carreño. Ya son tres décadas desde que esta joya del ballet se estrenó con ese sello tan criollo que nos enc",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/principal-opcion-1-300x199.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/el-cascanueces-de-vicente-nebrada-30-anos-de-magia-venezolana/"
     },
     {
-      "titulo": "¡A parrandear en la Plaza Bolívar! El Gran Pregón Navideño viene con todo",
-      "resumen": "¡Preparen las alpargatas! Este sábado la Plaza Bolívar de Caracas se llena de música con el Pregón Navideño 2026. Tendremos a puras leyendas como Cecilia Todd, Lilia Vera e Iván Pérez Rossi. Es un reg",
+      "titulo": "¡A parrandear en la Plaza Bolívar! Llega el Gran Pregón Navideño",
+      "resumen": "Prepárense para el parrandón este sábado en la Plaza Bolívar de Caracas. Tarek William Saab invitó a todo el mundo al Pregón Navideño 2026. Se van a presentar puras estrellas como Cecilia Todd, Lilia ",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2025/12/IMG_20251214_131045_411-300x200.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/gran-pregon-navideno-tomara-la-plaza-bolivar-este-sabado-12-dic/"
     },
     {
-      "titulo": "¡Puras voces de ángeles! Concierto Arrullo de Mujer llega a Caracas",
-      "resumen": "Este domingo la cosa se pone bonita con el concierto “Arrullo de Mujer para el Niño Dios”. Las sopranos Betzabeth Talavera y María Maneiro, junto a la Coral de la Facultad de Ciencias de la UCV, nos r",
+      "titulo": "¡Puro talento femenino! Concierto navideño este domingo en Caracas",
+      "resumen": "Este domingo la cosa se pone buena con el concierto 'Arrullo de Mujer para el Niño Dios'. Las sopranos Betzabeth Talavera y María Maneiro, junto a la Coral de la UCV, nos van a deleitar con aguinaldos",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/side-by-side-1797012882893-300x192.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/voces-femeninas-daran-vida-a-concierto-navideno-este-domingo-en-caracas/"
@@ -52,25 +52,25 @@
   ],
   "tecnologia": [
     {
-      "titulo": "¡Tremendo regalo! Cofundador de Anthropic donará acciones a millones de niños",
-      "resumen": "¡Miren esta belleza! Tom Brown, uno de los duros de Anthropic, anunció que regalará parte de sus acciones a casi 20 millones de niños en Estados Unidos. El gesto está valorado en unos 2.400 millones d",
-      "imagen": "https://www.infobae.com/resizer/v2/EWLKBCRHRRGGBBL64K665FWEXA.JPG?auth=e50749db58e97bae36498ebf47d15bc5297c3aaf72c0a07d8860664cfecdbe29&smart=true&width=4179&height=2786",
+      "titulo": "¿Tu Android anda lento con los avisos? Revisa estos ajustes",
+      "resumen": "Si los mensajes te llegan tarde, no es que te estén ignorando, es que el Android se pone creativo para ahorrar batería. Google dice que funciones como la 'batería adaptable' o el modo 'No molestar' pu",
+      "imagen": "https://www.infobae.com/resizer/v2/GPRBRSWMOVAQVNECS7U6YJJA6E.jpg?auth=8064bdfd6afadee22f8e5b198bea96eafc25153850f5b3704810c4609cbc2384&smart=true&width=1920&height=1293",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/13/cofundador-de-anthropic-sigue-los-pasos-de-musk-donara-acciones-a-casi-20-millones-de-ninos/"
+      "link": "https://www.infobae.com/tecno/2026/12/13/por-que-las-notificaciones-de-android-llegan-tarde-y-que-ajustes-revisar-para-recibirlas-a-tiempo/"
     },
     {
-      "titulo": "¿Herencia o trabajo? Así reparten sus reales Gates, Musk y Zuckerberg",
-      "resumen": "Los hombres más ricos del mundo tienen planes distintos para sus chamos. Mientras Bill Gates y Mark Zuckerberg dicen que donarán casi toda su fortuna a obras benéficas, Elon Musk, que ya tiene 14 hijo",
-      "imagen": "https://www.infobae.com/resizer/v2/HISASLNUJFAMPEGYJ4JOFPJ6JM.jpg?auth=433fdaca5297fbbc233e338da48266b57af9d2df056a042e18736b89de9151ee&smart=true&width=1920&height=1080",
+      "titulo": "¡No dejes que el carro te tueste el celular! Cuida tu batería",
+      "resumen": "Usar Android Auto o CarPlay es fino para manejar, pero pone al teléfono a sudar la gota gorda. Entre el GPS y la pantalla, el bicho se calienta que jode, lo que puede dañar tu batería para siempre. Ha",
+      "imagen": "https://www.infobae.com/resizer/v2/QETWNNBCM5EDVM35Y5DMQXCGFY.png?auth=051bde35b1b87627b08eb4a041fb1f6624cfb57239dcb970326ce0cfc59c5608&smart=true&width=2752&height=1536",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/13/bill-gates-elon-musk-y-mark-zuckerberg-cuantos-hijos-tienen-y-como-reparten-su-fortuna/"
+      "link": "https://www.infobae.com/tecno/2026/12/13/como-evitar-que-android-auto-y-apple-carplay-sobrecalienten-el-celular/"
     },
     {
-      "titulo": "¡Bill Gates soltó la lengua! Cuestionó a Trump por meterse con Nvidia",
-      "resumen": "El mero mero de Microsoft, Bill Gates, no se quedó callado y dijo que es sumamente inusual que el gobierno de Trump ande presionando para que Jensen Huang vuelva como jefe de Nvidia. Gates advirtió qu",
-      "imagen": "https://www.infobae.com/resizer/v2/TEXQO5AYZBHB3FELWVWPFJDY6U.JPG?auth=f1b54d9418a6bf317498ca355e366773b468dfa48017e0cf5cd7ebffc5985ccd&smart=true&width=4337&height=2891",
+      "titulo": "¡Ojo pelao! La advertencia de Stephen Hawking sobre la IA",
+      "resumen": "El genio Stephen Hawking dejó claro que si la Inteligencia Artificial nos supera, podría ser el peor error de la historia de la humanidad. Aunque ayuda mucho en la ciencia, el físico decía que hay que",
+      "imagen": "https://www.infobae.com/resizer/v2/U6Y4TDYJMZF2LBZ7765RG3IWXE.jpg?auth=83045e835657076a18e31c4a2cf953e7dbe65a371a4ff091294f3d85ae36b998&smart=true&width=3500&height=2334",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/13/es-sumamente-inusual-bill-gates-cuestiona-presion-de-trump-para-el-regreso-de-jensen-huang-a-nvidia/"
+      "link": "https://www.infobae.com/tecno/2026/12/13/stephen-hawking-alerto-sobre-una-ia-que-supere-a-los-humanos-podria-ser-el-peor-error-de-la-historia/"
     }
   ]
 }
