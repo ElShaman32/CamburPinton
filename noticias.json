@@ -1,50 +1,50 @@
 {
-  "actualizado": "13/12/2026, 05:00 p. m.",
+  "actualizado": "14/12/2026, 06:00 a. m.",
   "motivacional": {
-    "texto": "¡Epa, mi pana! Acuérdate que el que madruga Dios lo ayuda, pero el que le echa pichón con alegría y su buena arepa, ¡no hay obstáculo que lo detenga!",
+    "texto": "Hijo, el que nace para martillo, del cielo le caen los clavos, pero el que nace con buena vibra, ¡hasta el café le sale espumoso! Pa' lante es pa' allá, que el sol sale para todos en esta tierra bendi",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡Carlos Baerga ya es un inmortal en el Salón de la Fama de Puerto Rico!",
-      "resumen": "¡Tremendo batazo, mi gente! El gran Carlos Baerga fue exaltado al Salón de la Fama del Béisbol Profesional Puertorriqueño en Ponce. Después de que los Senadores de San Juan retiraran su número 9, este",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/04/Carlos-Baerga-300x225.jpg",
+      "titulo": "¡Se prendieron los motores en La Rinconada! Aquí los ganadores de la jornada",
+      "resumen": "¡Epa, mi gente hípica! La jornada en el óvalo de Coche estuvo de infarto. Divina Providencia se llevó la primera con G. Cordero, mientras que Niño del Cielo voló en la segunda con la monta de H. Medin",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Madame-Karina-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/pelota-caribe/baerga-encabeza-clase-2026-del-hof-del-beisbol-puertorriqueno/"
+      "link": "https://www.liderendeportes.com/hipismo/resultados-de-la-rinconada-204/"
     },
     {
-      "titulo": "¡Italia se coronó en el Mundial Sub-17 y dejó a España en el aparato!",
-      "resumen": "La «azzurra» sacó la casta en Catar y se llevó la Copa del Mundo Sub-17 tras vencer 3-1 a España. Con goles de Landi, Perillo y Cassagrande, los italianos dominaron el encuentro desde tempranito. Aunq",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo-63-300x225.png",
+      "titulo": "¡La Tribu repartió palo en la isla! Caribes aplastó a los Bravos",
+      "resumen": "¡Ay, papá! Los Caribes de Anzoátegui se soltaron el moño en el Estadio Nueva Esparta y conectaron 20 hits para darle una paliza 12-4 a los Bravos. Aunque Margarita picó adelante con jonrón de Olivares",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/10/Gabriel-Gonzalez-2-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/futbol/internacional-football/italia-es-campeona-del-mundial-sub-17/"
+      "link": "https://www.liderendeportes.com/baseball/caribes-arrollan-a-bravos-y-dividen-en-el-nueva-esparta/"
     },
     {
-      "titulo": "El Atlético de Madrid se resbaló ante el Valencia y la cima se le pone lejos",
-      "resumen": "¡Ay papá! El Atleti no pudo pasar del empate 2-2 contra un Valencia que salió respondón. En un primer tiempo que tuvo de todo, los colchoneros perdieron puntos valiosos en su propia casa. Con este res",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo-62-300x225.png",
+      "titulo": "¡Eliézer Alfonzo Jr. la sacó del parque y puso a gozar a la Nave Turca!",
+      "resumen": "¡Qué clase de final, vale! El Magallanes dejó en el terreno a los Tigres 7-5 gracias a un estacazo de Eliézer Alfonzo Jr. en el propio noveno inning. La Nave venía perdiendo, pero Orlando Arcia prendi",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/Eliezer-Alfonzo-Jr-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/futbol/futbol-europeo/el-atletico-se-estanca-ante-el-valencia-y-se-aleja-de-la-cima/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/alfonzo-jr-conecto-el-hr-de-oro-para-el-triunfo-magallanero/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡30 años de magia! El Cascanueces de Nebrada sigue brillando en el Teresa Carreño",
-      "resumen": "Hablar de Navidad en Venezuela es hablar del Cascanueces de Vicente Nebrada. Ya son tres décadas desde que esta joya se estrenó en el Teatro Teresa Carreño, convirtiéndose en una tradición fija para t",
+      "titulo": "¡30 años de pura magia! El Cascanueces de Nebrada sigue brillando en Navidad",
+      "resumen": "¡Una tradición que nos llena el alma! El Cascanueces de Vicente Nebrada cumple tres décadas engalanando la Navidad venezolana en el Teatro Teresa Carreño. Desde 1996, esta joya del ballet con sello cr",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/principal-opcion-1-300x199.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/el-cascanueces-de-vicente-nebrada-30-anos-de-magia-venezolana/"
     },
     {
-      "titulo": "¡A parrandear en la Plaza Bolívar! El Gran Pregón Navideño viene con todo",
-      "resumen": "¡Preparen las alpargatas! Este sábado la Plaza Bolívar de Caracas se llena de música con el Pregón Navideño 2026. Artistas de la talla de Cecilia Todd, Francisco Pacheco y Lilia Vera pondrán a bailar ",
+      "titulo": "¡A parrandear en la Plaza Bolívar! Llega el Gran Pregón Navideño este sábado",
+      "resumen": "¡Prepárate, Caracas! Este sábado la Plaza Bolívar se llena de música con el Pregón Navideño 2026. Estrellas de la talla de Cecilia Todd, Lilia Vera y Francisco Pacheco pondrán a todo el mundo a cantar",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2025/12/IMG_20251214_131045_411-300x200.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/gran-pregon-navideno-tomara-la-plaza-bolivar-este-sabado-12-dic/"
     },
     {
-      "titulo": "«Arrullo de Mujer»: Voces de lujo para cantarle al Niño Dios en Caracas",
-      "resumen": "Este domingo la cosa se pone melodiosa con el concierto «Arrullo de Mujer para el Niño Dios». Las sopranos Betzabeth Talavera y María Maneiro, junto a la Coral de la Facultad de Ciencias de la UCV, no",
+      "titulo": "¡Voces de ángeles! Concierto 'Arrullo de Mujer' llega este domingo a Caracas",
+      "resumen": "Este domingo el espíritu navideño se siente con fuerza en la capital. Las sopranos Betzabeth Talavera y María Maneiro, junto a la Coral de la Facultad de Ciencias de la UCV, nos regalarán el concierto",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/side-by-side-1797012882893-300x192.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/voces-femeninas-daran-vida-a-concierto-navideno-este-domingo-en-caracas/"
@@ -52,25 +52,25 @@
   ],
   "tecnologia": [
     {
-      "titulo": "¡Mosca con XUPER TV! No dejes que te hackeen por ver el clásico peruano",
-      "resumen": "Si andas buscando cómo ver el Alianza Lima contra Universitario, ¡ten mucho cuidado! Los expertos advierten que usar la app XUPER TV es un peligro total. Esa plataforma pirata es una puerta abierta pa",
-      "imagen": "https://www.infobae.com/resizer/v2/F4LJNGW4NVAYNOLLOY2RQ53BRQ.png?auth=13408d48dc456b621d7628fcd54cd24519257d861e21a28ae533ab42f8da075a&smart=true&width=1920&height=1080",
+      "titulo": "De cuidar abuelitos a millonario: La increíble historia del streamer Speed",
+      "resumen": "¡Miren este cuento, pues! Darren Watkins Jr., mejor conocido como Speed, pasó de trabajar en un asilo a ser un fenómeno de YouTube con más de 63 millones de seguidores. El chamo mostró su mansión en F",
+      "imagen": "https://www.infobae.com/resizer/v2/DMYZG5NKCNHQNE4CAN5EROPW5Y.png?auth=24d64da0af3e62b693d2b299b31ccfebdfc12b8b58793274a8595d2842e93a4a&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/13/ver-alianza-lima-vs-universitario-en-xuper-tv-en-google-que-recomendaciones-de-ciberseguridad-hay/"
+      "link": "https://www.infobae.com/tecno/2026/12/14/quien-es-ishowspeed-el-streamer-que-trabajo-en-un-asilo-y-hoy-tiene-una-fortuna-millonaria/"
     },
     {
-      "titulo": "Bill Gates dice que nada de «cariñitos» con la Inteligencia Artificial",
-      "resumen": "El mero mero de Microsoft, Bill Gates, soltó una perla: dice que tratar a la IA como si tuviera sentimientos es un error garrafal. En una entrevista reciente, Gates dejó claro que no está de acuerdo c",
-      "imagen": "https://www.infobae.com/resizer/v2/KM5XNL4HQJAKDF7KL6RU5QJMG4.png?auth=4b7d8e3e9a155557ee5f30f588568ac47eabb8dc3dda1c5c5423e2fccc3c7644&smart=true&width=1713&height=918",
+      "titulo": "¡Habla claro! Así puedes quitar el doblaje automático en YouTube",
+      "resumen": "¿Te molesta que los videos suenen raros con voces de robot? YouTube ya permite desactivar esas traducciones de inteligencia artificial para que escuches todo en su idioma original. Puedes cambiar la p",
+      "imagen": "https://www.infobae.com/resizer/v2/2MH2TR4ZKFHR3IE57AAJT7FZF4.JPG?auth=03c8377dc68ae91c1846f8e5da5f47fe07d0d72a20bdc21dd84243eb7536035b&smart=true&width=3500&height=2335",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/13/bill-gates-dice-que-tratar-bien-a-la-ia-es-un-error-enorme/"
+      "link": "https://www.infobae.com/tecno/2026/12/14/como-desactivar-el-doblaje-automatico-de-youtube-y-escuchar-cada-video-en-su-idioma-original/"
     },
     {
-      "titulo": "¡Elon Musk en aprietos! Demandan a Grok por usar libros sin permiso",
-      "resumen": "A la empresa de Elon Musk le cayó un chaparrón legal. La editorial Skyhorse Publishing los demandó por entrenar a su chatbot, Grok, usando libros pirateados de bibliotecas digitales. Dicen que hasta e",
-      "imagen": "https://www.infobae.com/resizer/v2/J7CCXI2EVJBCFL5CHUTETACZWY.png?auth=2d291ed76b658282bd4a4510c7314ddddb1b0c6a7d6c5cfbb09d79674f14bb1d&smart=true&width=2752&height=1536",
+      "titulo": "¡Mosca con el router! Si está viejo y sin actualizaciones, te pueden hackear",
+      "resumen": "¡Ponte las pilas con tu internet! Si tu router ya no recibe actualizaciones de seguridad, es una puerta abierta para los malandros digitales. El FBI advierte que equipos viejos son usados para cometer",
+      "imagen": "https://www.infobae.com/resizer/v2/GX5TDGS7EBD3LJBEYPOIX5KUEY.png?auth=8e0dbf198bdc946e637021037be154328a39ed3bb7b1684c7c1f895605a6d16d&smart=true&width=1536&height=1024",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/estados-unidos/2026/12/13/una-editorial-demando-a-la-empresa-de-elon-musk-acusa-a-grok-de-entrenarse-con-libros-pirateados/"
+      "link": "https://www.infobae.com/tecno/2026/12/14/como-saber-si-tu-router-ya-no-recibe-actualizaciones-de-seguridad-y-que-hacer/"
     }
   ]
 }
