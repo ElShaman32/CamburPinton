@@ -1,76 +1,76 @@
 {
-  "actualizado": "14/12/2026, 06:00 a. m.",
+  "actualizado": "14/12/2026, 05:00 p. m.",
   "motivacional": {
-    "texto": "Hijo, el que nace para martillo, del cielo le caen los clavos, pero el que nace con buena vibra, ¡hasta el café le sale espumoso! Pa' lante es pa' allá, que el sol sale para todos en esta tierra bendi",
+    "texto": "Mire, mi vale, el que nace para martillo del cielo le caen los clavos, pero el que tiene fe y le echa pichón, convierte cualquier clavo en una oportunidad de oro. ¡Pa' lante es pa' allá!",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡Se prendieron los motores en La Rinconada! Aquí los ganadores de la jornada",
-      "resumen": "¡Epa, mi gente hípica! La jornada en el óvalo de Coche estuvo de infarto. Divina Providencia se llevó la primera con G. Cordero, mientras que Niño del Cielo voló en la segunda con la monta de H. Medin",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Madame-Karina-300x225.png",
+      "titulo": "¡Las Águilas volaron alto! El equipo de Cervelli hundió al Licey",
+      "resumen": "Las Águilas Cibaeñas andan encendidas y este domingo le dieron una tunda a los Tigres del Licey 6 por 4 en el Estadio Cibao. Bajo el mando del criollo Francisco Cervelli, los rapaces aprovecharon el b",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/20261214_155206_0000.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/hipismo/resultados-de-la-rinconada-204/"
+      "link": "https://www.liderendeportes.com/baseball/las-aguilas-derrotaron-al-licey-y-agudizaron-su-mal-momento/"
     },
     {
-      "titulo": "¡La Tribu repartió palo en la isla! Caribes aplastó a los Bravos",
-      "resumen": "¡Ay, papá! Los Caribes de Anzoátegui se soltaron el moño en el Estadio Nueva Esparta y conectaron 20 hits para darle una paliza 12-4 a los Bravos. Aunque Margarita picó adelante con jonrón de Olivares",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/10/Gabriel-Gonzalez-2-300x225.png",
+      "titulo": "¡Orgullo criollo! Kevin Kelsy alzó su primera copa en Escocia",
+      "resumen": "El delantero venezolano Kevin Kelsy sigue dejando el nombre de Venezuela en alto. El pasado domingo se coronó campeón de la Copa de la Liga de Escocia con el Rangers tras ganarle 3-1 al Hibernian. Aun",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/10/Kevin-Kelsy-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/caribes-arrollan-a-bravos-y-dividen-en-el-nueva-esparta/"
+      "link": "https://www.liderendeportes.com/futbol/kevin-kelsy-obtuvo-primer-titulo-en-liga-de-escocia/"
     },
     {
-      "titulo": "¡Eliézer Alfonzo Jr. la sacó del parque y puso a gozar a la Nave Turca!",
-      "resumen": "¡Qué clase de final, vale! El Magallanes dejó en el terreno a los Tigres 7-5 gracias a un estacazo de Eliézer Alfonzo Jr. en el propio noveno inning. La Nave venía perdiendo, pero Orlando Arcia prendi",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/Eliezer-Alfonzo-Jr-300x225.png",
+      "titulo": "¡A todo tren! Fontana y Sanz se coronaron campeones del automovilismo",
+      "resumen": "Ángelo Fontana y Juan Sanz se alzaron como los meros meros del Campeonato Venezolano de Automovilismo en la categoría Civic. Los panas arrasaron en la última válida del domingo, sumando 60 puntos que ",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo-64-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/alfonzo-jr-conecto-el-hr-de-oro-para-el-triunfo-magallanero/"
+      "link": "https://www.liderendeportes.com/mas-deportes/motor/angelo-fontana-y-juan-sanz-lograron-el-titulo-en-la-categoria-civic/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡30 años de pura magia! El Cascanueces de Nebrada sigue brillando en Navidad",
-      "resumen": "¡Una tradición que nos llena el alma! El Cascanueces de Vicente Nebrada cumple tres décadas engalanando la Navidad venezolana en el Teatro Teresa Carreño. Desde 1996, esta joya del ballet con sello cr",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/principal-opcion-1-300x199.jpg",
+      "titulo": "¡Cine del bueno en la parroquia! Caricuao premió lo mejor del séptimo arte",
+      "resumen": "El primer Festival de Cine Caricuao 2026 cerró con broche de oro premiando el talento nacional. 'Caimanes de la galaxia' se llevó los honores en ficción, mientras que 'La memoria es un caracol' triunf",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-5.12.23-PM-300x190.jpeg",
       "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/cultura/el-cascanueces-de-vicente-nebrada-30-anos-de-magia-venezolana/"
+      "link": "https://ultimasnoticias.com.ve/cultura/festival-de-cine-caricuao-2026-premio-las-mejores-obras-audiovisuales-venezolanas/"
     },
     {
-      "titulo": "¡A parrandear en la Plaza Bolívar! Llega el Gran Pregón Navideño este sábado",
-      "resumen": "¡Prepárate, Caracas! Este sábado la Plaza Bolívar se llena de música con el Pregón Navideño 2026. Estrellas de la talla de Cecilia Todd, Lilia Vera y Francisco Pacheco pondrán a todo el mundo a cantar",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2025/12/IMG_20251214_131045_411-300x200.jpg",
+      "titulo": "Se cumplen 46 años sin John Lennon: La voz que el mundo no olvida",
+      "resumen": "Un 8 de diciembre, el frío de Nueva York se puso más pesado cuando cuatro balas apagaron la vida de John Lennon frente al edificio Dakota. El Beatle más rebelde y soñador, ese que pedía paz y no le te",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/lennon2-U34205444007MLL-1248x698@abc-300x168.webp",
       "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/cultura/gran-pregon-navideno-tomara-la-plaza-bolivar-este-sabado-12-dic/"
+      "link": "https://ultimasnoticias.com.ve/cultura/el-asesino-decia-que-el-verdadero-lennon-era-el/"
     },
     {
-      "titulo": "¡Voces de ángeles! Concierto 'Arrullo de Mujer' llega este domingo a Caracas",
-      "resumen": "Este domingo el espíritu navideño se siente con fuerza en la capital. Las sopranos Betzabeth Talavera y María Maneiro, junto a la Coral de la Facultad de Ciencias de la UCV, nos regalarán el concierto",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/side-by-side-1797012882893-300x192.jpg",
+      "titulo": "¡A leer se ha dicho! El Plan Bicentenario pone a los chamos a volar",
+      "resumen": "El Plan Nacional de Lectura Bicentenario anda recorriendo el país y esta vez le tocó a La Guaira. En la escuela Luisa Castillo, los niños y maestros se divirtieron de lo lindo con kits de lectura súpe",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-08.54.55-300x187.jpeg",
       "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/cultura/voces-femeninas-daran-vida-a-concierto-navideno-este-domingo-en-caracas/"
+      "link": "https://ultimasnoticias.com.ve/actualidad/plan-nacional-de-lectura-bicentenario-avanza-en-su-segunda-fase-a-nivel-nacional/"
     }
   ],
   "tecnologia": [
     {
-      "titulo": "De cuidar abuelitos a millonario: La increíble historia del streamer Speed",
-      "resumen": "¡Miren este cuento, pues! Darren Watkins Jr., mejor conocido como Speed, pasó de trabajar en un asilo a ser un fenómeno de YouTube con más de 63 millones de seguidores. El chamo mostró su mansión en F",
-      "imagen": "https://www.infobae.com/resizer/v2/DMYZG5NKCNHQNE4CAN5EROPW5Y.png?auth=24d64da0af3e62b693d2b299b31ccfebdfc12b8b58793274a8595d2842e93a4a&smart=true&width=1920&height=1080",
+      "titulo": "¡Falta mano de obra digital! Empresas colombianas están en un frenazo",
+      "resumen": "Un reporte de EY soltó una bomba: el 44% de los jefes en Colombia dice que no avanzan más rápido porque les falta gente que le sepa al trote digital. El lío no es comprar las máquinas o la inteligenci",
+      "imagen": "https://www.infobae.com/resizer/v2/7EGFI2LLCVDHBLXV73OHAQGOLY.png?auth=226a12674e8793d62198df39a48ee950664a9d007cde71abeb79f6838bdf4cb6&smart=true&width=1408&height=768",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/14/quien-es-ishowspeed-el-streamer-que-trabajo-en-un-asilo-y-hoy-tiene-una-fortuna-millonaria/"
+      "link": "https://www.infobae.com/tecno/2026/12/14/el-44-de-empresas-colombianas-frena-su-avance-digital-por-falta-de-talento/"
     },
     {
-      "titulo": "¡Habla claro! Así puedes quitar el doblaje automático en YouTube",
-      "resumen": "¿Te molesta que los videos suenen raros con voces de robot? YouTube ya permite desactivar esas traducciones de inteligencia artificial para que escuches todo en su idioma original. Puedes cambiar la p",
-      "imagen": "https://www.infobae.com/resizer/v2/2MH2TR4ZKFHR3IE57AAJT7FZF4.JPG?auth=03c8377dc68ae91c1846f8e5da5f47fe07d0d72a20bdc21dd84243eb7536035b&smart=true&width=3500&height=2335",
+      "titulo": "¡Mosca con la IA! Anthropic admite que su nuevo modelo es un misterio",
+      "resumen": "La gente de Anthropic puso la luz amarilla porque su inteligencia artificial más potente, el 'Model 7', ya puede mejorarse solita. Pasaron el riesgo de 'bajo' a 'incierto' porque, aunque no ha pasado ",
+      "imagen": "https://www.infobae.com/resizer/v2/NQZW6VXU6REJ3CQNRJUZBJ3D3Q.JPG?auth=a549e617989e835658e3d7a68d6839c9cd15ec462f8b7bb1947ebfee859486d2&smart=true&width=4000&height=2667",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/14/como-desactivar-el-doblaje-automatico-de-youtube-y-escuchar-cada-video-en-su-idioma-original/"
+      "link": "https://www.infobae.com/tecno/2026/12/14/alerta-en-anthropic-sube-a-incierto-el-riesgo-de-su-ia-mas-potente-ya-no-pueden-garantizar-su-control/"
     },
     {
-      "titulo": "¡Mosca con el router! Si está viejo y sin actualizaciones, te pueden hackear",
-      "resumen": "¡Ponte las pilas con tu internet! Si tu router ya no recibe actualizaciones de seguridad, es una puerta abierta para los malandros digitales. El FBI advierte que equipos viejos son usados para cometer",
-      "imagen": "https://www.infobae.com/resizer/v2/GX5TDGS7EBD3LJBEYPOIX5KUEY.png?auth=8e0dbf198bdc946e637021037be154328a39ed3bb7b1684c7c1f895605a6d16d&smart=true&width=1536&height=1024",
+      "titulo": "¡Guerra avisada! Crean una letra que marea a la inteligencia artificial",
+      "resumen": "En Australia inventaron la 'Sans AI', una tipografía que es un tiro al piso para proteger lo que escribes. Para nosotros los humanos se ve normalita, pero cuando un robot de inteligencia artificial in",
+      "imagen": "https://www.infobae.com/resizer/v2/4NILCQM42NEVRC4N6AYXOSBYBE.png?auth=c1ee6dd8e62daffc14699103cef28ed2146246c5c41026a561a23224933cc1ba&smart=true&width=2752&height=1536",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/14/como-saber-si-tu-router-ya-no-recibe-actualizaciones-de-seguridad-y-que-hacer/"
+      "link": "https://www.infobae.com/tecno/2026/12/14/parece-una-letra-comun-pero-esconde-un-codigo-la-tipografia-que-busca-proteger-los-textos-del-rastreo-de-la-ia/"
     }
   ]
 }
