@@ -1,76 +1,76 @@
 {
-  "actualizado": "15/12/2026, 12:00 p. m.",
+  "actualizado": "15/12/2026, 05:00 p. m.",
   "motivacional": {
-    "texto": "Acuérdate, mi llave, que el que madruga Dios lo ayuda, pero el que tiene fe y le echa pichón, ¡llega a donde sea con su arepa bajo el brazo!",
+    "texto": "Acuérdate que el que madruga, Dios lo ayuda, pero el que se pone las pilas y le echa pichón con alegría, ¡ese es el que corona! ¡Pa' lante es pa' allá, mi gente!",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡Anyelo Cisneros la sacó del estadio en la BCLA con Gimnasia!",
-      "resumen": "El criollo Anyelo Cisneros se mandó un partidazo de 15 puntos para que Gimnasia y Esgrima de Comodoro Rivadavia venciera 74-69 al Club Biguá. El equipo de Pablo Favarel supo aguantar la presión y el v",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Anyelo-Cisneros-300x225.jpg",
+      "titulo": "¡Lamine Yamal vale oro! El chamo del Barça es el más caro del mundo",
+      "resumen": "¡Agárrate! El jovencito Lamine Yamal cerró el año rompiendo la liga, pero en los reales. Con apenas 19 años, el atacante del Barcelona alcanzó un valor de 250 millones de euros en Transfermarkt, dejan",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/10/Diseno-sin-titulo-18-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/basketball/venezolanos-en-el-exterior/gimnasia-de-anyelo-cisneros-lidera-grupo-c-de-la-bcla/"
+      "link": "https://www.liderendeportes.com/futbol/futbol-europeo/lamine-yamal-es-el-jugador-mas-caro-del-momento/"
     },
     {
-      "titulo": "Wuilker Fariñez se despide del Internacional de Bogotá por la puerta grande",
-      "resumen": "Nuestro arquerazo Wuilker Fariñez cerró su ciclo con el Internacional de Bogotá tras una movida de mata en el equipo para la próxima temporada. El club le dio las gracias por todo su liderazgo y compr",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Wuilker-Farinez-300x225.jpg",
+      "titulo": "¡El GOAT no para! Messi se lleva otra vez el MVP de la MLS",
+      "resumen": "Aunque no pudo alzar la copa con el Inter Miami, Lionel Messi sigue siendo el papá de los helados en Estados Unidos. Por tercer año seguido, el astro argentino de 39 años se ganó el premio al Jugador ",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/futbol/venex-football/internacional-de-bogota-se-despidio-de-wuilker-farinez/"
+      "link": "https://www.liderendeportes.com/futbol/internacional-football/lionel-messi-volvio-a-ganar-el-mvp-de-la-mls/"
     },
     {
-      "titulo": "Luis Lara se despidió de los Tiburones con el corazón inflado de orgullo",
-      "resumen": "El pelotero Luis Lara cerró su temporada con La Guaira por todo lo alto tras ganarle 7-6 al Magallanes en el Universitario. El chamo confesó que jugar con los salados fue una experiencia de otro mundo",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Luis-Lara-2-300x225.jpg",
+      "titulo": "¡Pura candela! La NBA confirma el formato del Juego de Estrellas 2027",
+      "resumen": "La NBA se puso las pilas y ya confirmó que para el 2027 en Phoenix vuelve el choque entre Estados Unidos y el resto del mundo. Serán tres equipos dándose con todo en un torneo de todos contra todos. L",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/02/Anthony-Edwards-1-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/luis-lara-jugar-con-tiburones-fue-algo-especial/"
+      "link": "https://www.liderendeportes.com/basketball/la-nba-confirmo-el-formato-para-el-juego-de-estrellas-2027/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "Dudamel y María Valverde traen a Venezuela el emotivo documental 'El canto de las manos'",
-      "resumen": "Prepárense, que del 17 al 19 de diciembre llega a Caracas y Barquisimeto una joya cinematográfica. Gustavo Dudamel y María Valverde presentan la historia de tres jóvenes sordos de El Sistema que inter",
+      "titulo": "¡Vuelve la tradición! 'Camino a Belén' llega al Teresa Carreño",
+      "resumen": "La Camerata de Caracas, con la batuta de Isabel Palacios, nos trae de nuevo su hermoso espectáculo 'Camino a Belén'. La cita es este viernes y sábado en la Sala José Félix Ribas para celebrar 48 años ",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/LaPalacios-300x211.webp",
+      "fuente": "Ultimas Noticias",
+      "link": "https://ultimasnoticias.com.ve/cultura/camino-a-belen-vuelve-al-teatro-teresa-carreno/"
+    },
+    {
+      "titulo": "Cine con conciencia: El festival VIHSION llega a Caracas y La Guaira",
+      "resumen": "El Festival Internacional de Cine de VIH-Sida (VIHSION) sigue su ruta por Venezuela para sensibilizarnos a todos. Organizado por Medicarte y Alianza Lambda, esta edición número 17 se enfoca en los der",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/BeFunky_00385-300x189.jpg",
+      "fuente": "Ultimas Noticias",
+      "link": "https://ultimasnoticias.com.ve/cultura/festival-internacional-de-cine-de-vih-sida-vihsion-desplegara-jornadas-en-caracas-y-la-guaira/"
+    },
+    {
+      "titulo": "¡Orgullo nacional! Dudamel y Valverde estrenan 'El canto de las manos'",
+      "resumen": "Gustavo Dudamel y María Valverde traen a nuestras pantallas un documental que te pondrá la piel de gallina. 'El canto de las manos' muestra el increíble trabajo del Coro de Manos Blancas de El Sistema",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/Gustavo_Dudamel_Maria_Valverde_c_Maria_Alonso_EFE-300x200.jpeg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/valverde-y-dudamel-traen-su-cinta-el-canto-de-las-manos/"
-    },
-    {
-      "titulo": "¡Caricuao se vistió de gala! El cine nacional brilló en su primer festival",
-      "resumen": "La parroquia de Caricuao cerró con broche de oro su primer festival de cine. 'Caimanes de la galaxia' de Ignacio Márquez se llevó los aplausos en ficción, mientras que Román Chalbaud recibió una menci",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-5.12.23-PM-300x190.jpeg",
-      "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/cultura/festival-de-cine-caricuao-2026-premio-las-mejores-obras-audiovisuales-venezolanas/"
-    },
-    {
-      "titulo": "Se cumplen 46 años de la partida de John Lennon, el eterno soñador de los Beatles",
-      "resumen": "Un 8 de diciembre Manhattan se quedó en silencio tras los disparos que apagaron la vida de John Lennon frente al edificio Dakota. A más de cuatro décadas de aquel triste suceso, recordamos al genio qu",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/lennon2-U34205444007MLL-1248x698@abc-300x168.webp",
-      "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/cultura/el-asesino-decia-que-el-verdadero-lennon-era-el/"
     }
   ],
   "tecnologia": [
     {
-      "titulo": "¡Tremendo palo! Multan a Meta con 275 millones de euros en Francia",
-      "resumen": "A la gente de Mark Zuckerberg le salió cara la jugada. La autoridad francesa multó a Meta por abusar de su poder y bloquearle el paso a una empresa que quería verificar la publicidad en Facebook e Ins",
-      "imagen": "https://www.infobae.com/resizer/v2/VJ3C6VK3RJC2HPRKFXKFE5HC5A.JPG?auth=b4665879f4ea522afa3671889f2367d6554d39c21d1516e0b06f7667fdfbd2a7&smart=true&width=4000&height=2666",
+      "titulo": "¡Pendiente con los Shorts! YouTube dará bonos a los creadores constantes",
+      "resumen": "YouTube anda probando un bono mensual para los que suben Shorts a cada rato, pero ojo, que es solo por invitación. Por ahora la cosa es en seis países, incluyendo Brasil y Estados Unidos. No hay que l",
+      "imagen": "https://www.infobae.com/resizer/v2/AK45CZYBHZAQTJ5PQV3Z2JPBUA.jpg?auth=02d16f1341d8b801e9fc636aa1916288595d5c45b950f5dc9557ee91e38e3612&smart=true&width=1920&height=1280",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/15/multan-a-meta-con-275-millones-de-euros-por-bloquear-los-arbitros-de-la-publicidad/"
+      "link": "https://www.infobae.com/tecno/2026/12/15/youtube-pagara-un-bono-mensual-a-creadores-que-suban-shorts-con-regularidad-pero-solo-por-invitacion/"
     },
     {
-      "titulo": "DeepSeek soltó la lengua: usaron chips de Nvidia y Huawei para su nueva IA",
-      "resumen": "La empresa china DeepSeek admitió que su nuevo modelo de inteligencia artificial se cocinó con tecnología de ambos bandos: Nvidia y Huawei. A pesar de los controles de Estados Unidos, los panas lanzar",
-      "imagen": "https://www.infobae.com/resizer/v2/7FRY2F7YEZEI7C7WAQOQXVFUWI.JPG?auth=e07685febef22a5265fd0cd7ffd9d0af5a4f1ec561f98410899730ed4fc91307&smart=true&width=4000&height=2667",
+      "titulo": "¡SpaceX va pa' arriba! El vuelo 16 del Starship ya tiene fecha",
+      "resumen": "Elon Musk y su gente ya tienen todo listo para el próximo despegue del Starship, el cohete más grande del planeta. Según los avisos de vuelo, la fecha tentativa es el 20 de diciembre desde Texas. Los ",
+      "imagen": "https://www.infobae.com/resizer/v2/F7JZM6UCUFEJHFFIWOAUBJ3Z7U.JPG?auth=98b6287915b9a158bd6a7faf41cdefc3acc4861abc480d56c0891c3c1191af01&smart=true&width=4121&height=2318",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/15/deepseek-admitio-que-entreno-su-nuevo-modelo-con-chips-de-nvidia-y-de-huawei-pese-a-los-controles-de-estados-unidos/"
+      "link": "https://www.infobae.com/tecno/2026/12/15/spacex-ya-tiene-fecha-para-el-vuelo-16-de-starship-en-busca-de-un-nuevo-exito/"
     },
     {
-      "titulo": "¡Pónganse las pilas! EE. UU. exigirá códigos de seguridad a Amazon, Temu y AliExpress",
-      "resumen": "A partir de marzo de 2027, las compras por internet en Estados Unidos tendrán más lupa. Amazon, Temu y AliExpress deberán mostrar el código de la FCC en todos los aparatos electrónicos que vendan. La ",
-      "imagen": "https://www.infobae.com/resizer/v2/A6AURWZ5N5AW7MSOW36FR5I56A.png?auth=e6edfc098b370facf4d95c39adb7c24bb869fbc84d3997b21d49bcd10e69a29a&smart=true&width=1920&height=1080",
+      "titulo": "¡Mosca con ese correo! No caigas en la estafa del alquiler de tarjetas gráficas",
+      "resumen": "Anda rodando un correo tramposo que promete pagarte más de 1.200 dólares diarios por alquilar tu tarjeta gráfica (GPU) para inteligencia artificial. ¡Pura coba! Bitdefender ya avisó que es una estafa ",
+      "imagen": "https://www.infobae.com/resizer/v2/CRWYKMEVUNHABBFG5XNYMOAHH4.jpg?auth=9ac3f68fa8a4bb5694ac5ca89b21a67a29976ad047efd94bea45e2e2460ec9cf&smart=true&width=845&height=567",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/15/estados-unidos-exigira-a-amazon-temu-y-aliexpress-mostrar-un-codigo-obligatorio-en-los-dispositivos-que-venden/"
+      "link": "https://www.infobae.com/tecno/2026/12/15/un-correo-promete-usd-1286-diarios-por-alquilar-tu-gpu-a-empresas-de-ia-es-una-estafa-activa/"
     }
   ]
 }
