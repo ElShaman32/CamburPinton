@@ -1,76 +1,76 @@
 {
-  "actualizado": "16/12/2026, 06:00 a. m.",
+  "actualizado": "16/12/2026, 12:00 p. m.",
   "motivacional": {
-    "texto": "Mire, mi gente, recuerde que camarón que se duerme se lo lleva la corriente, pero el que se levanta con fe y una buena arepa, ¡no hay obstáculo que lo detenga! ¡Échele pichón que hoy es su día!",
+    "texto": "¡Epa, mi pana! Acuérdate que el que nace para martillo, del cielo le caen los clavos, pero el que le echa pichón con alegría, ¡siempre encuentra su arepa bien rellena! Pa' lante es pa' allá.",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡A lo zuliano! Las Águilas dejaron en el terreno a los Tigres",
-      "resumen": "¡Qué molleja de juego! Las Águilas vencieron 4-3 a los Tigres en el Luis Aparicio. Con hit de Jackson Chourio y un pitcheo rival que se volvió un ocho, el Zulia empató y sentenció en el noveno. Esta v",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/Andres-Chaparro-300x225.png",
+      "titulo": "¡Mourinho se pone las pilas! No quiere sorpresas contra el Ávila",
+      "resumen": "El portugués José Mourinho, técnico del Real Madrid, dejó claro que no piensa dejarse ganar por el Ávila en la Copa del Rey. Dice que si un equipo de cuarta categoría los saca, la culpa es todita de e",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/09/Diseno-sin-titulo-15-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/rapaces-dejaron-en-el-terreno-y-sumaron-victoria-clave/"
+      "link": "https://www.liderendeportes.com/futbol/futbol-europeo/jose-mourinho-no-quiere-ser-victima-del-avila/"
     },
     {
-      "titulo": "¡Rugieron los Leones! El Escogido despachó a los Gigantes",
-      "resumen": "En el Quisqueya la cosa se puso buena. Los Leones del Escogido le ganaron 7-2 a los Gigantes del Cibao. El juego estuvo apretado hasta el octavo, cuando los melenudos armaron un rumbón de cinco carrer",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo_20261215_231436_0000-300x225.webp",
+      "titulo": "¡Aragua se bañó de oro en el basket sobre ruedas!",
+      "resumen": "Los muchachos de Aragua se alzaron como los reyes del baloncesto sobre silla de ruedas en los Juegos Paranacionales 2026. Le ganaron la final a Carabobo 60-41 en un partidazo en Barquisimeto. Bajo la ",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Parabaloncesto-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/pelota-caribe/el-escogido-se-impuso-frente-a-los-gigantes/"
+      "link": "https://www.liderendeportes.com/mas-deportes/aragua-se-adueno-del-oro-en-baloncesto/"
     },
     {
-      "titulo": "¡La Nave mandó en el Monumental! Magallanes dominó el clásico",
-      "resumen": "Los Navegantes del Magallanes le dieron un parao a los Leones del Caracas con pizarra de 6-2. Con 12 hits y un pitcheo que no dejó pasar ni el aire, la nave turca se llevó el último clásico de la zafr",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Eliezer-Alfonzo-Jr-1-300x225.webp",
+      "titulo": "¡César Farías llega a la Ciudad de los Caballeros!",
+      "resumen": "Estudiantes de Mérida soltó la bomba: el histórico César Farías es su nuevo director técnico para la próxima temporada. El club merideño busca subir el nivel y pelear el título de la Liga FUTVE con la",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Cesar-Farias-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/el-magallanes-se-impuso-con-autoridad-ante-su-clasico-rival/"
+      "link": "https://www.liderendeportes.com/futbol/venex-football/cesar-farias-toma-las-riendas-de-estudiantes-de-merida/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡Vuelve la tradición! \"Camino a Belén\" llega al Teresa Carreño",
-      "resumen": "La maestra Isabel Palacios y su Camerata de Caracas nos traen de nuevo el hermoso espectáculo \"Camino a Belén\" al Teatro Teresa Carreño. La Sala José Félix Ribas se llenará de villancicos y música tra",
+      "titulo": "El Zulia recordó la paz y la unión del Libertador",
+      "resumen": "En la Biblioteca María Calcaño de Maracaibo se armó un foro bien bueno llamado 'Bolívar símbolo de paz'. El ministro Alejandro López encabezó la charla sobre la vigencia del pensamiento de Simón Bolív",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/SaveClip.App_953433134_18110412170360285_1659741129145459623_n-300x200.webp",
+      "fuente": "Ultimas Noticias",
+      "link": "https://ultimasnoticias.com.ve/actualidad/foro-en-el-estado-zulia-reivindica-el-legado-de-paz-y-unidad-de-bolivar/"
+    },
+    {
+      "titulo": "¡Vuelve la magia de 'Camino a Belén' al Teresa Carreño!",
+      "resumen": "La Camerata de Caracas, con la batuta de Isabel Palacios, nos trae su tradicional regalo de Navidad este viernes y sábado. En la Sala José Félix Ribas, celebrarán 48 años de música con villancicos del",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/LaPalacios-300x211.webp",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/camino-a-belen-vuelve-al-teatro-teresa-carreno/"
     },
     {
-      "titulo": "Cine con propósito: El festival VIHSION toma Caracas y La Guaira",
-      "resumen": "El Festival Internacional de Cine de VIH-Sida (VIHSION) sigue su ruta de sensibilización en Caracas y La Guaira. Organizado por Medicarte y Alianza Lambda, este encuentro usa el cine para luchar contr",
+      "titulo": "El cine se pone sensible con el Festival VIHSION en Caracas y La Guaira",
+      "resumen": "Hasta el 20 de diciembre, el Festival Internacional de Cine de VIH-Sida (VIHSION) estará activo en Caracas y La Guaira. Organizado por Medicarte y Alianza Lambda, este encuentro usa la pantalla para h",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/BeFunky_00385-300x189.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/festival-internacional-de-cine-de-vih-sida-vihsion-desplegara-jornadas-en-caracas-y-la-guaira/"
-    },
-    {
-      "titulo": "Dudamel y María Valverde estrenan \"El canto de las manos\"",
-      "resumen": "¡Orgullo nacional! Gustavo Dudamel y María Valverde presentan un documental conmovedor sobre el Coro de Manos Blancas de El Sistema. La cinta muestra cómo músicos sordos interpretan la ópera \"Fidelio\"",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/Gustavo_Dudamel_Maria_Valverde_c_Maria_Alonso_EFE-300x200.jpeg",
-      "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/cultura/valverde-y-dudamel-traen-su-cinta-el-canto-de-las-manos/"
     }
   ],
   "tecnologia": [
     {
-      "titulo": "¡Cerebros del MIT al rescate! Nuevo protocolo para supercomputadoras",
-      "resumen": "La gente del MIT se lanzó una innovación de las buenas: el protocolo QPA. Esta tecnología ayuda a que las supercomputadoras cuánticas funcionen mejor, reduciendo el ruido que molesta a los qubits sin ",
-      "imagen": "https://www.infobae.com/resizer/v2/EBDUYXHZARH6ZMPRZ5CAD3T2BY.jpg?auth=815863cbcb62945dce9197127843c5455592c036764f38a4b10d977825f7b3de&smart=true&width=1920&height=1080",
+      "titulo": "¡Pilas! ChatGPT ahora maneja tu PC pero advierten que crea dependencia",
+      "resumen": "OpenAI lanzó 'Skydive', una función de ChatGPT que mueve el ratón y escribe por ti. Pero ojo, la misma empresa soltó una advertencia: delegar tanto en la inteligencia artificial puede hacernos dependi",
+      "imagen": "https://www.infobae.com/resizer/v2/WOMN7JBY7RFWZFOVAAJWYFGXZM.png?auth=f344bfc7afc5804914fb9a9930b5853a517ce62db03cd88be5f25cd86f2d3699&smart=true&width=2752&height=1536",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/16/un-protocolo-del-mit-resolveria-uno-de-los-mayores-problemas-de-las-supercomputadoras-del-futuro/"
+      "link": "https://www.infobae.com/tecno/2026/12/16/chatgpt-ya-maneja-tu-computadora-y-puede-volverte-dependiente/"
     },
     {
-      "titulo": "¡Vuela como un cohete! La app de Xbox para PC ahora es más veloz",
-      "resumen": "Microsoft se puso las pilas y reescribió la app de Xbox usando el lenguaje Rust. ¿El resultado? Ahora abre un 84% más rápido y consume 70% menos memoria RAM. Se acabó ese dolor de cabeza de esperar un",
-      "imagen": "https://www.infobae.com/resizer/v2/TOPZOBE7ZIPI3FSFG2QX3P6TMI.jpg?auth=95b517f1d52870bc69de2941ab195f7ac43638997831d89cc433a9f27b42ef87&smart=true&width=3000&height=1968",
+      "titulo": "¡La IA manda en Anthropic! 43 mil agentes escriben casi todo el código",
+      "resumen": "En la empresa Anthropic la cosa está que arde: tienen 43.000 agentes de inteligencia artificial trabajando parejo, superando por mucho a los 5.300 humanos de la nómina. Estos sistemas ya hacen de todo",
+      "imagen": "https://www.infobae.com/resizer/v2/NVEPWQTYMRDILLYOZIYTGANQME.JPG?auth=fdc5e23d42b840519bc51e5ce3eefc481e56ba0e8c94265c7a7d8d4a4424ae3c&smart=true&width=3000&height=2000",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/16/microsoft-rehace-la-app-de-xbox-para-pc-ahora-abre-un-84-mas-rapido-y-usa-mucho-menos-memoria-ram/"
+      "link": "https://www.infobae.com/tecno/2026/12/16/43000-agentes-de-ia-ya-operan-en-anthropic-frente-a-5300-humanos-y-escriben-el-90-de-su-codigo/"
     },
     {
-      "titulo": "Escándalo en Nvidia: Jensen Huang bajo la lupa del Congreso",
-      "resumen": "El jefe de Nvidia, Jensen Huang, reconoció ante el Congreso de EE.UU. haber tenido relaciones con más mujeres extranjeras de las que admitió antes, incluyendo una en Taiwán. Esto salió a la luz en una",
-      "imagen": "https://www.infobae.com/resizer/v2/KGIKADPVBFE4FPFQTIKUGDA5XE.JPG?auth=9adfa79b414229e93b8b713cbbad73fec91d2cf7e2644660bce94e9fda2b4f0b&smart=true&width=6500&height=4341",
+      "titulo": "¡Guerra avisada! Detectan virus 'dormido' en miles de celulares Android",
+      "resumen": "Unos 220.000 celulares Android andan por ahí con un malware llamado Keenadu que viene instalado de fábrica. Lo peligroso es que el bicho se queda 'dormido' hasta dos meses antes de activarse para atac",
+      "imagen": "https://www.infobae.com/resizer/v2/Y2HMZCWPLRD4TPSICTUIA52MQI.jpg?auth=28b391788d2abda8c4251267154b2d78465e0ce5015f8accd880e4f364790308&smart=true&width=1920&height=1314",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/16/jensen-huang-ceo-de-nvidia-admite-que-tuvo-relaciones-sexuales-con-mas-mujeres-extranjeras/"
+      "link": "https://www.infobae.com/tecno/2026/12/16/detectan-un-malware-en-220-mil-celulares-de-android-que-permanece-dormido-para-atacar-dos-meses-despues/"
     }
   ]
 }
