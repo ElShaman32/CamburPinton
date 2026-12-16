@@ -1,76 +1,76 @@
 {
-  "actualizado": "16/12/2026, 12:00 p. m.",
+  "actualizado": "16/12/2026, 05:00 p. m.",
   "motivacional": {
-    "texto": "¡Epa, mi pana! Acuérdate que el que nace para martillo, del cielo le caen los clavos, pero el que le echa pichón con alegría, ¡siempre encuentra su arepa bien rellena! Pa' lante es pa' allá.",
+    "texto": "Mano, recuerda que el que nace para martillo, del cielo le caen los clavos, pero el que tiene fe y echa pa' lante, convierte cualquier clavo en una oportunidad. ¡Dale con todo que hoy es tu día, mi pa",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡Mourinho se pone las pilas! No quiere sorpresas contra el Ávila",
-      "resumen": "El portugués José Mourinho, técnico del Real Madrid, dejó claro que no piensa dejarse ganar por el Ávila en la Copa del Rey. Dice que si un equipo de cuarta categoría los saca, la culpa es todita de e",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/09/Diseno-sin-titulo-15-300x225.png",
+      "titulo": "¡Se prendió la cosa! La FIFA soltó la sopa sobre el Mundial 2030",
+      "resumen": "La FIFA confirmó que para el Mundial 2030 no habrá 64 equipos como se decía por ahí, sino que se quedan con los 48 fijos. El asunto es que se jugará en seis países y a nuestra Suramérica le tocaron oc",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/07/Mundial-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/futbol/futbol-europeo/jose-mourinho-no-quiere-ser-victima-del-avila/"
+      "link": "https://www.liderendeportes.com/sin-categoria/la-fifa-dio-a-conocer-los-cupos-y-detalles-para-el-mundial-2030/"
     },
     {
-      "titulo": "¡Aragua se bañó de oro en el basket sobre ruedas!",
-      "resumen": "Los muchachos de Aragua se alzaron como los reyes del baloncesto sobre silla de ruedas en los Juegos Paranacionales 2026. Le ganaron la final a Carabobo 60-41 en un partidazo en Barquisimeto. Bajo la ",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Parabaloncesto-300x225.jpg",
+      "titulo": "¡Palo y palo! Las Estrellas dominaron a las Águilas en el Cibao",
+      "resumen": "En un juego que estuvo de infarto en el Estadio Cibao, las Estrellas Orientales le dieron su parao a las Águilas Cibaeñas con pizarra de 4-1. El lanzador Oscar De La Cruz se lució en la lomita trabaja",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo_20261216_155119_0000-300x225.webp",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/mas-deportes/aragua-se-adueno-del-oro-en-baloncesto/"
+      "link": "https://www.liderendeportes.com/baseball/pelota-caribe/las-estrellas-derrotaron-a-las-aguilas/"
     },
     {
-      "titulo": "¡César Farías llega a la Ciudad de los Caballeros!",
-      "resumen": "Estudiantes de Mérida soltó la bomba: el histórico César Farías es su nuevo director técnico para la próxima temporada. El club merideño busca subir el nivel y pelear el título de la Liga FUTVE con la",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Cesar-Farias-300x225.jpg",
+      "titulo": "¡Orgullo criollo! Jon Aramburu se vistió de héroe con la Real Sociedad",
+      "resumen": "Nuestro Jon Aramburu sacó la casta en la Copa del Rey y se convirtió en el héroe de la Real Sociedad contra el Reus. El equipo iba perdiendo, pero el venezolano apareció para remontar el partido 2-1 y",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/01/Diseno-sin-titulo-20-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/futbol/venex-football/cesar-farias-toma-las-riendas-de-estudiantes-de-merida/"
+      "link": "https://www.liderendeportes.com/futbol/venex-football/jon-aramburu-le-dio-el-triunfo-a-la-real-sociedad/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "El Zulia recordó la paz y la unión del Libertador",
-      "resumen": "En la Biblioteca María Calcaño de Maracaibo se armó un foro bien bueno llamado 'Bolívar símbolo de paz'. El ministro Alejandro López encabezó la charla sobre la vigencia del pensamiento de Simón Bolív",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/SaveClip.App_953433134_18110412170360285_1659741129145459623_n-300x200.webp",
+      "titulo": "¡Honor a quien honor merece! Jesús Sevillano es Hijo Adoptivo de La Asunción",
+      "resumen": "El gran maestro Jesús Sevillano, nuestro tenor y médico de lujo, recibió un reconocimiento bien merecido como Hijo Adoptivo de La Asunción en Nueva Esparta. Aunque no nació allá, su amor por la música",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/958132820_18622734814070707_3861609540639418663_n-300x200.webp",
       "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/actualidad/foro-en-el-estado-zulia-reivindica-el-legado-de-paz-y-unidad-de-bolivar/"
+      "link": "https://ultimasnoticias.com.ve/cultura/distinguen-a-jesus-sevillano-como-hijo-adoptivo-de-la-asuncion/"
     },
     {
-      "titulo": "¡Vuelve la magia de 'Camino a Belén' al Teresa Carreño!",
-      "resumen": "La Camerata de Caracas, con la batuta de Isabel Palacios, nos trae su tradicional regalo de Navidad este viernes y sábado. En la Sala José Félix Ribas, celebrarán 48 años de música con villancicos del",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/LaPalacios-300x211.webp",
+      "titulo": "¡A parrandear! El dúo Más que Dos nos regala tres aguinaldos nuevos",
+      "resumen": "Luisana Pérez y Javier Marín, del proyecto Más que Dos, se botaron con tres aguinaldos nuevecitos compuestos por Pedro Marín para estas navidades. Las canciones \"Un regalo especial\", \"Al niño verán\" y",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/principal-300x157.jpeg",
       "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/cultura/camino-a-belen-vuelve-al-teatro-teresa-carreno/"
+      "link": "https://ultimasnoticias.com.ve/cultura/el-duo-mas-que-dos-regala-tres-aguinaldos-en-esta-navidad/"
     },
     {
-      "titulo": "El cine se pone sensible con el Festival VIHSION en Caracas y La Guaira",
-      "resumen": "Hasta el 20 de diciembre, el Festival Internacional de Cine de VIH-Sida (VIHSION) estará activo en Caracas y La Guaira. Organizado por Medicarte y Alianza Lambda, este encuentro usa la pantalla para h",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/BeFunky_00385-300x189.jpg",
+      "titulo": "¡A zapatear! La Compañía Nacional de Danza celebra por todo lo alto",
+      "resumen": "El Centro Cultural de Arte Moderno en La Castellana cierra el 2026 con el espectáculo \"Tiempos de Amor y Bondad\". Es una fiesta doble porque celebran los 36 años del recinto y los 20 de la Fundación C",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/ccam1-300x200.jpg",
       "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/cultura/festival-internacional-de-cine-de-vih-sida-vihsion-desplegara-jornadas-en-caracas-y-la-guaira/"
+      "link": "https://ultimasnoticias.com.ve/cultura/la-compania-nacional-de-danza-celebra-tiempos-de-amor-y-bondad/"
     }
   ],
   "tecnologia": [
     {
-      "titulo": "¡Pilas! ChatGPT ahora maneja tu PC pero advierten que crea dependencia",
-      "resumen": "OpenAI lanzó 'Skydive', una función de ChatGPT que mueve el ratón y escribe por ti. Pero ojo, la misma empresa soltó una advertencia: delegar tanto en la inteligencia artificial puede hacernos dependi",
-      "imagen": "https://www.infobae.com/resizer/v2/WOMN7JBY7RFWZFOVAAJWYFGXZM.png?auth=f344bfc7afc5804914fb9a9930b5853a517ce62db03cd88be5f25cd86f2d3699&smart=true&width=2752&height=1536",
+      "titulo": "¡Billete parejo! Anthropic busca 17 mil millones para comprar chips Nvidia",
+      "resumen": "La gente de Anthropic, los que crearon al chatbot Claude, andan moviéndose para conseguir un préstamo gigante de 17.000 millones de dólares. ¿Para qué? Pues para comprarle chips a Nvidia y seguir mand",
+      "imagen": "https://www.infobae.com/resizer/v2/3ZGVBAHVAFALRG2INXWAI2BHCM.JPG?auth=dbad3e2ed57329fd8b80062de921a50945c36f746b10ca6a988c71e76c186350&smart=true&width=4000&height=2668",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/16/chatgpt-ya-maneja-tu-computadora-y-puede-volverte-dependiente/"
+      "link": "https://www.infobae.com/tecno/2026/12/16/anthropic-negocia-una-deuda-de-usd-17000-millones-para-comprar-chips-de-nvidia/"
     },
     {
-      "titulo": "¡La IA manda en Anthropic! 43 mil agentes escriben casi todo el código",
-      "resumen": "En la empresa Anthropic la cosa está que arde: tienen 43.000 agentes de inteligencia artificial trabajando parejo, superando por mucho a los 5.300 humanos de la nómina. Estos sistemas ya hacen de todo",
-      "imagen": "https://www.infobae.com/resizer/v2/NVEPWQTYMRDILLYOZIYTGANQME.JPG?auth=fdc5e23d42b840519bc51e5ce3eefc481e56ba0e8c94265c7a7d8d4a4424ae3c&smart=true&width=3000&height=2000",
+      "titulo": "¡Bajo llave! Google lanza Gemini Titanium solo para unos pocos elegidos",
+      "resumen": "Google sacó Gemini Titanium, una inteligencia artificial repotenciada para la ciberseguridad que busca fallas y arregla huecos en los programas. Pero ojo, que no es para todo el mundo; solo las organi",
+      "imagen": "https://www.infobae.com/resizer/v2/7BVTQMPZVBFCZGO7Q5PDDJ7KWM.JPG?auth=ee195104edd5ff4d9d324882b0c83b9bf5b6ceb54bc7ab8ddc9002b81e28223c&smart=true&width=4000&height=2667",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/16/43000-agentes-de-ia-ya-operan-en-anthropic-frente-a-5300-humanos-y-escriben-el-90-de-su-codigo/"
+      "link": "https://www.infobae.com/tecno/2026/12/16/google-lanzo-gemini-titanium-una-ia-de-ciberseguridad-que-solo-podran-usar-socios-aprobados/"
     },
     {
-      "titulo": "¡Guerra avisada! Detectan virus 'dormido' en miles de celulares Android",
-      "resumen": "Unos 220.000 celulares Android andan por ahí con un malware llamado Keenadu que viene instalado de fábrica. Lo peligroso es que el bicho se queda 'dormido' hasta dos meses antes de activarse para atac",
-      "imagen": "https://www.infobae.com/resizer/v2/Y2HMZCWPLRD4TPSICTUIA52MQI.jpg?auth=28b391788d2abda8c4251267154b2d78465e0ce5015f8accd880e4f364790308&smart=true&width=1920&height=1314",
+      "titulo": "¡Guerra de titanes! Amazon le tranca el juego a la IA de Meta",
+      "resumen": "Amazon se puso firme y bloqueó a Muse, el asistente de inteligencia artificial de Meta, para que no haga compras en su tienda sin permiso. Mientras tanto, Walmart sí le abrió la puerta pero con sus co",
+      "imagen": "https://www.infobae.com/resizer/v2/E3Z4KGBONJEOBATD4C7L7G2ZIA.jpg?auth=09951af2368fadb5a165b22ce1613ad105cb1385c3a6d02fabc44d97fbce8963&smart=true&width=1920&height=1040",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/16/detectan-un-malware-en-220-mil-celulares-de-android-que-permanece-dormido-para-atacar-dos-meses-despues/"
+      "link": "https://www.infobae.com/tecno/2026/12/16/amazon-bloquea-a-los-agentes-de-compras-con-ia-de-meta-y-walmart-les-abre-la-puerta-con-limites-de-gasto/"
     }
   ]
 }
