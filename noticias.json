@@ -1,76 +1,76 @@
 {
-  "actualizado": "18/12/2026, 12:00 p. m.",
+  "actualizado": "18/12/2026, 05:00 p. m.",
   "motivacional": {
-    "texto": "Acuérdate, mi pana, que el que madruga coge agua clara, pero el que le pone corazón a lo que hace, ¡siempre encuentra el camino limpiecito! Pa' lante es pa' allá.",
+    "texto": "Mire, mi gente, el que nace para martillo del cielo le caen los clavos, pero el que nace para triunfar, ¡hasta los limones los vuelve dulce! Pa' lante es pa' allá, con fe y un cafecito en la mano.",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡Goleada de solidaridad! El Caracas FC se puso el delantal por los abuelitos",
-      "resumen": "Los chamos del Caracas FC cambiaron los tacos por el cucharón. Frankarlos Benítez, Robert Hernández y sus panas se lucieron en el restaurante Maiz preparando un tremendo banquete navideño para los abu",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/4-300x200.jpg",
+      "titulo": "¡Epa! Roberto Martínez suena fuerte para dirigir a los gringos",
+      "resumen": "La Federación de Fútbol de EE. UU. anda moviéndose rápido para traerse a Roberto Martínez como nuevo DT. El hombre, que ya tiene experiencia mundialista con Bélgica y Portugal, es el favorito para tom",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2023/01/Roberto-Martinez-1-1-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/negocios/cocina-solidaria-navidena-con-caracas-fc-y-1xbet/"
+      "link": "https://www.liderendeportes.com/futbol/internacional-football/roberto-martinez-en-el-radar-de-la-seleccion-de-usa/"
     },
     {
-      "titulo": "¡Palo y más palo! Renato Núñez la botó y empató récord del 'Almirante' Lissón",
-      "resumen": "¡Epa, Magallaneros! Renato Núñez anda encendido y este jueves se mandó un jonronazo de tres carreras para castigar a los Leones 13-6. Con ese tablazo que salió a millón, Renato igualó dos marcas histó",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Renato-Nunez-300x225.jpg",
+      "titulo": "La UCV FC se trae a un duro del Caracas FC para blindar la banda",
+      "resumen": "El mercado de fichajes de nuestra Liga Futve se puso bueno. La UCV FC acaba de anunciar que se trajeron al lateral izquierdo Jesús Yendis, quien viene de jugar dos temporadas con el Caracas FC. Con 28",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/04/Jesus-Yendis-1-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/renato-nunez-igualo-a-lisson-en-dos-marcas-de-jonrones/"
+      "link": "https://www.liderendeportes.com/futbol/futve/ucv-fc-se-refuerza-con-pieza-del-caracas-fc/"
     },
     {
-      "titulo": "¡Remontada de infarto! Atlanta le aguó la fiesta a Denver en su propia casa",
-      "resumen": "Los Hawks de Atlanta se pusieron las pilas y le dieron la vuelta a la tortilla contra los Nuggets de Denver. Aunque empezaron perdiendo por 14 puntos, los chamos no se amilanaron y terminaron ganando ",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/20261218_102337_0000-300x225.webp",
+      "titulo": "En las Grandes Ligas siguen sin ponerse de acuerdo con el billete",
+      "resumen": "La MLB y el sindicato de peloteros cerraron sus reuniones del año y, ¡qué va!, todavía no tocan el tema del tope salarial. Se enfocaron fue en apuestas y movidas del roster. Como la cosa está trancada",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Bruce-Meyer-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/basketball/nba/atlanta-vencio-a-denver-con-remontada-incluida/"
+      "link": "https://www.liderendeportes.com/baseball/baseball-grandes-ligas/mlb-y-el-sindicato-de-peloteros-cierran-2026-sin-abordar-el-tope-salarial/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡A leer con Bolívar! Lanzan aplicación para aprender historia jugando",
-      "resumen": "¡Pilas aquí! El Plan Nacional de Lectura Bicentenario se anotó un tanto con 'Leer con el Libertador'. Es un videojuego y biblioteca digital gratis para que grandes y chamos se diviertan con trivias y ",
+      "titulo": "Tristeza en las tablas: Nos dejó la gran Laura de Rokha a sus 93 años",
+      "resumen": "El mundo de la cultura venezolana está de luto por la partida de Laura de Rokha, una mujer que le dio vida a los títeres y nos regaló letras maravillosas. A sus 93 años, esta maestra dejó un legado gi",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/secundaria-con-foto-300x300.webp",
+      "fuente": "Ultimas Noticias",
+      "link": "https://ultimasnoticias.com.ve/cultura/fallecio-laura-de-rokha-hacedora-de-titeres-y-escritora/"
+    },
+    {
+      "titulo": "¡A parrandear! Lo Real Maravilloso celebra la Navidad en Caracas",
+      "resumen": "Este viernes la cosa se pone buena en el Teatrex del Bosque con el especial navideño de Lo Real Maravilloso. Bajo la batuta de Ana Díaz, desde las 5:00 pm habrá de todo: arte, comida rica y, por supue",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/unnamed-3-300x169.png",
+      "fuente": "Ultimas Noticias",
+      "link": "https://ultimasnoticias.com.ve/cultura/lo-real-maravilloso-celebra-este-viernes-la-navidad/"
+    },
+    {
+      "titulo": "¡A leer se ha dicho! Lanzan app de videojuegos sobre Bolívar",
+      "resumen": "El Plan Nacional de Lectura Bicentenario se puso las pilas con la tecnología y lanzó «Leer con el Libertador». Es una aplicación gratuita que mezcla videojuegos, trivias y una biblioteca digital para ",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/SaveClip.App_958216935_1510549257842835_3434786598300704069_n1-300x201.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/actualidad/plan-nacional-de-lectura-bicentenario-lanza-la-aplicacion-leer-con-el-libertador/"
-    },
-    {
-      "titulo": "¡Grietas en la mesa! Un drama que pone a prueba los sentimientos",
-      "resumen": "La directora Olivia Wilde nos trae 'La invitación', una peli donde dos parejas se sientan a cenar y terminan sacándose los trapitos al sol. Con un elenco de lujo que incluye a Penélope Cruz y Edward N",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/thumb_7013_1920_1080_0_0_crop-300x169.jpg",
-      "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/cultura/grietas/"
-    },
-    {
-      "titulo": "¡Qué orgullo! 'El canto de las manos' muestra el talento larense sin barreras",
-      "resumen": "El documental de María Valverde nos muestra la magia del Coro de Manos Blancas de Barquisimeto. Con la batuta de Gustavo Dudamel, tres chamos sordos nos enseñan que no hay límites para el arte. Es una",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/Protagonistas-del-documental-El-Canto-de-las-Manos-Foto-David-Venegas-12-300x212.jpg",
-      "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/cultura/documental-el-canto-de-las-manos-es-una-historia-de-inclusion-y-superacion/"
     }
   ],
   "tecnologia": [
     {
-      "titulo": "¡Los hermanos del momento! Los creadores de Claude son los duros del 2026",
-      "resumen": "Dario y Daniela Amodei, los cerebros detrás de Anthropic y la inteligencia artificial Claude, fueron nombrados Personas del Año por el Financial Times. Estos hermanos están en la boca de todo el mundo",
-      "imagen": "https://www.infobae.com/resizer/v2/XB6DDXM5MZA5FNSMR2ZIV2OEIA.JPG?auth=76fa82a288ffacb004afe1a04e3fb29e4f3d2e82adfb6355133427361d684683&smart=true&width=2913&height=1942",
+      "titulo": "¡Mosca con la compu! Microsoft avisa de un fallo en Windows 11",
+      "resumen": "Si tienes Windows 11, pendiente con la última actualización porque Microsoft detectó un fallo que traba la instalación. El error aparece con el paquete de diciembre y puede dejarte la máquina a medias",
+      "imagen": "https://www.infobae.com/resizer/v2/RITIMONG2BBNZFIGQGUCBG6ZFM.png?auth=79dc916a4ab96353aacd26316f44ca839266b833582047a8728f36d80e36dd80&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/18/daniela-y-dario-amodei-los-hermanos-que-crearon-anthropic-y-claude-las-personas-del-ano-2026-segun-financial-times/"
+      "link": "https://www.infobae.com/tecno/2026/12/18/reinstala-windows-11-ya-microsoft-detecta-un-fallo-en-sus-actualizaciones/"
     },
     {
-      "titulo": "¡Más rápido que un lince! Inteligencia Artificial armó papeles triturados",
-      "resumen": "Un estudiante de Stanford dejó a todo el mundo con la boca abierta usando el modelo GPT-6.3 Astra. El chamo logró reconstruir más de 100 páginas de documentos triturados del caso Epstein en apenas una",
-      "imagen": "https://www.infobae.com/resizer/v2/7HPZFIOHHJEGVH3Q4R5W2PHFGI.jpg?auth=e93bb50f1d927b1dd9e003b35918d11056df20d5a04f102f6775c9a6a32a749b&smart=true&width=1920&height=1080",
+      "titulo": "Nvidia se pone estricta con el alquiler de sus chips para Inteligencia Artificial",
+      "resumen": "La gente de Nvidia no quiere cuentos y pidió a las empresas que alquilan sus potentes computadoras que vigilen bien a quién se las prestan. Quieren estar seguros de que nadie se salte las reglas de ex",
+      "imagen": "https://www.infobae.com/resizer/v2/EDUVLXE4LJESHGI5DZQ2FQQZA4.JPG?auth=3cfc0c9093c5d55b7856c71feee492f88daafd83c9a2d0974794d4964ff442df&smart=true&width=800&height=533",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/estados-unidos/2026/12/18/gpt-63-astra-reconstruyo-documentos-triturados-del-caso-epstein-y-ahora-pone-en-jaque-un-metodo-de-privacidad-centenario/"
+      "link": "https://www.infobae.com/tecno/2026/12/18/nvidia-exige-controles-sobre-quien-alquila-computadoras-con-sus-chips-para-ia/"
     },
     {
-      "titulo": "¡El Bitcoin por las nubes! La criptomoneda sigue rompiendo récords",
-      "resumen": "Desde que Satoshi Nakamoto la soltó en 2008, el Bitcoin no ha parado de dar de qué hablar. Tras las elecciones en EE. UU., la moneda digital se disparó y superó los 107.000 dólares por unidad a finale",
-      "imagen": "https://www.infobae.com/resizer/v2/A7F7RWAGW5GXRPEID6IGQAH44Q.jpg?auth=e410b66574c09e6781f9bd4dbe6f1adadd4b4035aca1da8835eade7f758ca069&smart=true&width=1920&height=1080",
+      "titulo": "¡Último chance! En México, celulares que terminan en 9 deben registrarse ya",
+      "resumen": "A nuestros panas en México se les acaba el tiempo. Si tu número termina en 9, tienes hasta el 31 de diciembre de 2026 para vincularlo con tu CURP. Si se te pasa la fecha, la operadora te corta el serv",
+      "imagen": "https://www.infobae.com/resizer/v2/64S23V4RKBHRZHOG3PBKY2V47A.JPG?auth=e26ce257cafa779e5b22d289e7419790e39bd8c2b9b3b8f6ef042164dd7db910&smart=true&width=6000&height=4000",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/18/criptomonedas-el-precio-de-bitcoin-para-este-dia/"
+      "link": "https://www.infobae.com/tecno/2026/12/18/registro-de-celulares-en-mexico-las-lineas-con-terminacion-9-tienen-hasta-el-31-de-diciembre-2026-para-vincularse/"
     }
   ]
 }
