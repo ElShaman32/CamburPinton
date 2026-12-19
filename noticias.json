@@ -1,76 +1,76 @@
 {
-  "actualizado": "19/12/2026, 12:00 p. m.",
+  "actualizado": "19/12/2026, 05:00 p. m.",
   "motivacional": {
-    "texto": "Mire, mi gente, el que se queda sentado esperando que el mango le caiga en la boca, se queda con hambre. ¡Échele pichón a la vida con alegría, que el que persevera y tiene fe, siempre corona su arepa!",
+    "texto": "Acuérdate, mi llave: el que madruga, Dios lo ayuda, pero el que le echa pichón con una sonrisa y el corazón contento, ¡ese es el que corona el día!",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "Mourinho le puso candado a Endrick: ¡El chamo no se mueve del Madrid!",
-      "resumen": "El míster José Mourinho dejó claro que confía plenamente en el crecimiento del brasileño Endrick. En la previa contra el Depor, soltó que la puerta para una salida está más cerrada que nunca. El portu",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/10/Jose-Mourinho-7-300x225.jpg",
+      "titulo": "¡Las Águilas volaron alto y dejaron al Licey viendo pajaritos!",
+      "resumen": "¡Qué clase de juego, mi gente! Las Águilas Cibaeñas le dieron hasta con el tobo a los Tigres del Licey ganando 7-5. Bajo el mando de nuestro Francisco Cervelli, los bates estuvieron encendidos desde e",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/20261219_161427_0000-1-300x225.webp",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/futbol/futbol-europeo/mourinho-cierra-aun-mas-la-posible-salida-de-endrick/"
+      "link": "https://www.liderendeportes.com/baseball/pelota-caribe/las-aguilas-castigaron-al-licey-2/"
     },
     {
-      "titulo": "¡Carabobo mandando en el para tenis de mesa! Se bañaron en oro",
-      "resumen": "Los chamos de Carabobo se lucieron en los Juegos Paranacionales 2026, llevándose 14 medallas en total, con 6 de oro que los ponen a valer en lo más alto del medallero. Yaracuy y Caracas les siguen los",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Carabobo-1-300x225.jpg",
+      "titulo": "¡Nuestra Génesis Rivera se va a echar canastas en Portugal!",
+      "resumen": "¡Orgullo nacional! La criolla Génesis Rivera ya tiene maletas listas para unirse al Sporting CP de Portugal. El equipo anunció con bombos y platillos la llegada de esta alero/pívot de 30 años, que va ",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Genesis-Rivas-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/mas-deportes/carabobo-marca-el-ritmo-en-para-tenis-de-mesa/"
+      "link": "https://www.liderendeportes.com/basketball/venezolanos-en-el-exterior/genesis-rivera-se-une-al-sporting-de-portugal/"
     },
     {
-      "titulo": "Osleivis Basabe está clarito: ¡Las Águilas van con todo por el Round Robin!",
-      "resumen": "Después de darle una tunda al Magallanes 14-7, el aguilucho Osleivis Basabe soltó que el equipo está más inspirado que nunca. El chamo dice que la meta es llegar a enero y que están enfocados en segui",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/Osleivis-Basabe-300x225.png",
+      "titulo": "¡Clara Fuentes es pura dinamita! Récord nacional en parapotencia",
+      "resumen": "¡Nuestra campeona no juega carrito! Clara Fuentes se lució en Aragua rompiendo el récord nacional con un levantamiento de 112 kg en parapotencia. Representando a Miranda, esta guerrera paralímpica dem",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Clara-Fuentes-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/osleivis-basabe-esta-enfocado-en-sumar-triunfos/"
+      "link": "https://www.liderendeportes.com/mas-deportes/pesas/clara-fuentes-impuso-record-nacional/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡Pura fe en Yaracuy! Arrancaron las misas de aguinaldo con todo el sabor",
-      "resumen": "En Yaracuy la cosa está bien bonita con el inicio de las misas de aguinaldo. Desde tempranito, la gente se lanza a las iglesias para prepararse para el nacimiento del Niño Jesús. En la Catedral de San",
+      "titulo": "¡A parrandear en Los Caobos con la Feria Conuquera!",
+      "resumen": "¡Se armó el parrandón navideño! Este domingo la Feria Conuquera cierra el año por todo lo alto en el Parque Los Caobos. Será la edición 137 con música, circo y lo mejor de la cosecha de nuestros produ",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-3.26.20-PM-300x276.jpg",
+      "fuente": "Ultimas Noticias",
+      "link": "https://ultimasnoticias.com.ve/cultura/feria-conuquera-cierra-el-ano-con-parrandon-navideno/"
+    },
+    {
+      "titulo": "¡Yaracuy se levanta tempranito con las Misas de Aguinaldo!",
+      "resumen": "¡Qué bonito es lo bonito! En Yaracuy la fe está a flor de piel con el inicio de las Misas de Aguinaldo. Desde la Catedral de San Felipe hasta el pueblito más lejano, la gente se está lanzando su madru",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/2-Los-fieles-devotos-asisten-bien-temprano-a-las-misas-de-aguinaldo-300x200.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/yaracuy/misas-de-aguinaldo-se-desarrollan-con-desbordante-fe-y-devocion-en-yaracuy/"
     },
     {
-      "titulo": "Tristeza en las tablas: Se nos fue la gran maestra de los títeres Laura de Rokha",
-      "resumen": "El mundo del arte venezolano está de luto por la partida de Laura de Rokha a sus 93 años. Esta increíble escritora y titiritera nos dejó un legado inmenso, recordada por sus 'seres eternos' y su paso ",
+      "titulo": "Adiós a Laura de Rokha, la eterna maga de los títeres",
+      "resumen": "Con el corazón arrugadito despedimos a Laura de Rokha, una mujer que le dio vida a los sueños con sus títeres y sus letras. A sus 93 años, esta gran artista nos deja un legado inmenso en las tablas ve",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/secundaria-con-foto-300x300.webp",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/fallecio-laura-de-rokha-hacedora-de-titeres-y-escritora/"
-    },
-    {
-      "titulo": "¡Tremendo parrandón! 'Lo Real Maravilloso' celebra la Navidad en Caracas",
-      "resumen": "Este viernes el Teatrex del Bosque se llena de magia con la cuarta edición de 'Lo Real Maravilloso'. Bajo la batuta de Ana Díaz, este evento mezcla música, arte y gastronomía con un toque bien venezol",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/unnamed-3-300x169.png",
-      "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/cultura/lo-real-maravilloso-celebra-este-viernes-la-navidad/"
     }
   ],
   "tecnologia": [
     {
-      "titulo": "¡Google se instaló en Uruguay! El segundo centro de datos más grande de la región",
-      "resumen": "Google no anda con juegos y ya puso a funcionar su nuevo centro de datos en Canelones, Uruguay. Con una inversión de más de 850 millones de dólares, este es su segundo gran búnker tecnológico en Latin",
-      "imagen": "https://www.infobae.com/resizer/v2/A2JI6VPMVZHA5KJ4WGFUNRX7FQ.JPG?auth=710c5190868924afb11db9dcce90879717a2aecb628a3cdc197743487f7e918a&smart=true&width=5069&height=2852",
+      "titulo": "¡Mosca con el aguinaldo! No caigas en cuentos chinos de falsos bancos",
+      "resumen": "¡Epa, mi gente, pónganse las pilas! En estos días de compras y aguinaldos, los pillos andan sueltos llamando a nombre del banco para pedir claves o códigos. Recuerden que ningún banco serio les va a p",
+      "imagen": "https://www.infobae.com/resizer/v2/TVFVMJLW5JEVRBG4Y2PO2OACGA.JPG?auth=3d71856278cb9f30c29a748cc32a9be952a9d4611b6871909d52e78a1fa3cd51&smart=true&width=3108&height=2126",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/19/google-puso-en-marcha-su-centro-de-datos-en-uruguay-el-segundo-de-america-latina/"
+      "link": "https://www.infobae.com/tecno/2026/12/19/como-reconocer-una-llamada-falsa-del-banco-antes-de-que-vacie-el-aguinaldo-y-las-compras-navidenas/"
     },
     {
-      "titulo": "¡Vuelve el jefe! Nvidia soltó la lengua sobre el regreso de Jensen Huang",
-      "resumen": "La directiva de Nvidia le contó al Congreso de EE. UU. que tuvieron que hablar con los duros del gobierno antes de traer de vuelta a su jefe, Jensen Huang. Después de unos días fuera, el hombre recupe",
-      "imagen": "https://www.infobae.com/resizer/v2/WQBWU3C4L5GJ3G7SB2EL4J2YGY.JPG?auth=d01ba4e77f3f2ea39c47a2c7d29ffa7e70d8b6990897ba24fc4f951dcde43303&smart=true&width=4000&height=2667",
+      "titulo": "¿Sabías dónde guarda Google sus secretos en Latinoamérica?",
+      "resumen": "¡Miren este dato curioso! Google tiene sus \"cerebros\" electrónicos bien guardaditos en el Cono Sur. Cuentan con dos centros de datos gigantes: uno en Quilicura, Chile, y el otro en Canelones, Uruguay.",
+      "imagen": "https://www.infobae.com/resizer/v2/KFYJ3ZDKQFDMPPDID6MHZRMCRE.JPG?auth=8d5f15b523c55990e640c7360af36fa52a5719c2c75aacd59ba1a7a7b75ac940&smart=true&width=3000&height=2000",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/estados-unidos/2026/12/19/nvidia-revelo-al-congreso-de-estados-unidos-nuevos-detalles-sobre-la-restitucion-de-jensen-huang-y-sus-charlas-con-el-equipo-de-trump/"
+      "link": "https://www.infobae.com/tecno/2026/12/19/cuales-son-los-centros-de-datos-de-google-en-america-latina/"
     },
     {
-      "titulo": "¡El Bitcoin anda en un sube y baja! Así amaneció la cripto este 19 de diciembre",
-      "resumen": "El Bitcoin, esa moneda digital que inventó el misterioso Satoshi Nakamoto, sigue dando de qué hablar con su volatilidad. Como no la manda ningún banco, la cosa siempre es un misterio, pero ahí sigue f",
-      "imagen": "https://www.infobae.com/resizer/v2/A7F7RWAGW5GXRPEID6IGQAH44Q.jpg?auth=e410b66574c09e6781f9bd4dbe6f1adadd4b4035aca1da8835eade7f758ca069&smart=true&width=1920&height=1080",
+      "titulo": "¡Baterías que cargan volando! El nuevo invento que nos va a salvar",
+      "resumen": "¡Imagínate cargar el carro en solo cuatro minutos! Unos científicos en Houston se la comieron inventando un grafito sintético que hace que las baterías de litio carguen a la velocidad del rayo. Aunque",
+      "imagen": "https://www.infobae.com/resizer/v2/RERACCXHUNAONIKE2G65LYLFKI.JPG?auth=f923d14c46bc6f7d5394bac47584f83b221782beadd63954a2d693ecbfb227a3&smart=true&width=6000&height=3969",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/19/el-sube-y-baja-de-bitcoin-cual-es-su-valor-este-19-de-diciembre/"
+      "link": "https://www.infobae.com/tecno/2026/12/19/asi-funciona-el-nuevo-grafito-sintetico-que-podria-cargar-la-bateria-de-un-auto-en-solo-cuatro-minutos/"
     }
   ]
 }
