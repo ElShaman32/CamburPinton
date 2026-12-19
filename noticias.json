@@ -1,50 +1,50 @@
 {
-  "actualizado": "19/12/2026, 06:00 a. m.",
+  "actualizado": "19/12/2026, 12:00 p. m.",
   "motivacional": {
-    "texto": "Acuérdate que el que madruga, Dios lo ayuda, pero el que tiene fe, hasta el café le sale más sabroso. ¡Échale pichón que hoy es tu día, mi pana!",
+    "texto": "Mire, mi gente, el que se queda sentado esperando que el mango le caiga en la boca, se queda con hambre. ¡Échele pichón a la vida con alegría, que el que persevera y tiene fe, siempre corona su arepa!",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡El Caracas mandó en Maracay y ya tiene su cupo pal' Round Robin!",
-      "resumen": "¡Mano, qué clase de juego! Los Leones del Caracas le dieron con todo a los Tigres de Aragua ganando 13-10. Con este triunfo, los melenudos son los primeritos en asegurar su cupo directo al Round Robin",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/Victor-Bericoto-1-300x225.png",
+      "titulo": "Mourinho le puso candado a Endrick: ¡El chamo no se mueve del Madrid!",
+      "resumen": "El míster José Mourinho dejó claro que confía plenamente en el crecimiento del brasileño Endrick. En la previa contra el Depor, soltó que la puerta para una salida está más cerrada que nunca. El portu",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/10/Jose-Mourinho-7-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/leones-se-impone-y-asegura-su-boleto-a-la-postemporada/"
+      "link": "https://www.liderendeportes.com/futbol/futbol-europeo/mourinho-cierra-aun-mas-la-posible-salida-de-endrick/"
     },
     {
-      "titulo": "¡Pa' encima! Los Tiburones ganaron en extra inning con hit de Barrosa",
-      "resumen": "¡Eso estuvo de infarto! Los Tiburones de La Guaira dejaron en el terreno a Caribes de Anzoátegui 8-7 en el Universitario. La cosa se fue a diez entradas, pero Jorge Barrosa se vistió de héroe con las ",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Tiburones-de-La-Guaira-1-300x225.webp",
+      "titulo": "¡Carabobo mandando en el para tenis de mesa! Se bañaron en oro",
+      "resumen": "Los chamos de Carabobo se lucieron en los Juegos Paranacionales 2026, llevándose 14 medallas en total, con 6 de oro que los ponen a valer en lo más alto del medallero. Yaracuy y Caracas les siguen los",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Carabobo-1-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/sencillo-de-barrosa-le-dio-el-triunfo-a-tiburones/"
+      "link": "https://www.liderendeportes.com/mas-deportes/carabobo-marca-el-ritmo-en-para-tenis-de-mesa/"
     },
     {
-      "titulo": "¡Ildemaro Vargas se volvió loco a punta de jonrones en Barquisimeto!",
-      "resumen": "¡Na' guará! Ildemaro Vargas estuvo intratable y guió la paliza de los Cardenales de Lara 9-3 sobre los Bravos de Margarita. El camarero se fue de 4-3 con dos cuadrangulares y un doblete que dejaron a ",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Ildemaro-Vargas-6-300x225.webp",
+      "titulo": "Osleivis Basabe está clarito: ¡Las Águilas van con todo por el Round Robin!",
+      "resumen": "Después de darle una tunda al Magallanes 14-7, el aguilucho Osleivis Basabe soltó que el equipo está más inspirado que nunca. El chamo dice que la meta es llegar a enero y que están enfocados en segui",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/Osleivis-Basabe-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/ildemaro-vargas-la-vio-clarita-ante-bravos/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/osleivis-basabe-esta-enfocado-en-sumar-triunfos/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡Yaracuy se activó con las Misas de Aguinaldo y puro fervor navideño!",
-      "resumen": "¡Llegó la Navidad, pariente! En Yaracuy ya arrancaron las Misas de Aguinaldo con la gente bien tempranito en las iglesias. Hasta el 24 de diciembre, la Catedral de San Felipe y otros templos estarán f",
+      "titulo": "¡Pura fe en Yaracuy! Arrancaron las misas de aguinaldo con todo el sabor",
+      "resumen": "En Yaracuy la cosa está bien bonita con el inicio de las misas de aguinaldo. Desde tempranito, la gente se lanza a las iglesias para prepararse para el nacimiento del Niño Jesús. En la Catedral de San",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/2-Los-fieles-devotos-asisten-bien-temprano-a-las-misas-de-aguinaldo-300x200.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/yaracuy/misas-de-aguinaldo-se-desarrollan-con-desbordante-fe-y-devocion-en-yaracuy/"
     },
     {
-      "titulo": "Adiós a Laura de Rokha: una leyenda de los títeres que nos deja su magia",
-      "resumen": "Con el corazón arrugadito despedimos a Laura de Rokha, una mujer que le dio vida a los títeres y a las letras en nuestra Venezuela. A sus 93 años, esta gran artista partió dejando un legado inmenso en",
+      "titulo": "Tristeza en las tablas: Se nos fue la gran maestra de los títeres Laura de Rokha",
+      "resumen": "El mundo del arte venezolano está de luto por la partida de Laura de Rokha a sus 93 años. Esta increíble escritora y titiritera nos dejó un legado inmenso, recordada por sus 'seres eternos' y su paso ",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/secundaria-con-foto-300x300.webp",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/fallecio-laura-de-rokha-hacedora-de-titeres-y-escritora/"
     },
     {
-      "titulo": "¡Parranda y cultura! 'Lo Real Maravilloso' celebra la Navidad en Caracas",
-      "resumen": "¡Se armó el bonche cultural! Este viernes el Teatrex del Bosque se llena de sabor con la cuarta edición de 'Lo Real Maravilloso'. Bajo la batuta de Ana Díaz, habrá música, comida y arte desde las 5:00",
+      "titulo": "¡Tremendo parrandón! 'Lo Real Maravilloso' celebra la Navidad en Caracas",
+      "resumen": "Este viernes el Teatrex del Bosque se llena de magia con la cuarta edición de 'Lo Real Maravilloso'. Bajo la batuta de Ana Díaz, este evento mezcla música, arte y gastronomía con un toque bien venezol",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/unnamed-3-300x169.png",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/lo-real-maravilloso-celebra-este-viernes-la-navidad/"
@@ -52,25 +52,25 @@
   ],
   "tecnologia": [
     {
-      "titulo": "¡Menos mal! Google se echó para atrás y no quitará Hotmail de Gmail",
-      "resumen": "¡Buenas noticias para los que todavía usan su correo viejo! Google escuchó los reclamos y ya no va a eliminar la opción de 'Enviar como' en Gmail. Eso quiere decir que podrás seguir mandando tus corre",
-      "imagen": "https://www.infobae.com/resizer/v2/NDH3X5JW2VEVDPMDCIC7RDWXQA.png?auth=be6b8c72f1dba9d79830b126d6643198442564a98de3dc1d007e4bd4edc9fb53&smart=true&width=1920&height=1080",
+      "titulo": "¡Google se instaló en Uruguay! El segundo centro de datos más grande de la región",
+      "resumen": "Google no anda con juegos y ya puso a funcionar su nuevo centro de datos en Canelones, Uruguay. Con una inversión de más de 850 millones de dólares, este es su segundo gran búnker tecnológico en Latin",
+      "imagen": "https://www.infobae.com/resizer/v2/A2JI6VPMVZHA5KJ4WGFUNRX7FQ.JPG?auth=710c5190868924afb11db9dcce90879717a2aecb628a3cdc197743487f7e918a&smart=true&width=5069&height=2852",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/19/google-cambia-de-planes-gmail-ya-no-quitara-la-opcion-de-enviar-correos-desde-hotmail-o-yahoo/"
+      "link": "https://www.infobae.com/tecno/2026/12/19/google-puso-en-marcha-su-centro-de-datos-en-uruguay-el-segundo-de-america-latina/"
     },
     {
-      "titulo": "¡Paciencia, chamos! Roblox ahora meterá anuncios antes de jugar",
-      "resumen": "Si te la pasas pegado a Roblox en el celular, prepárate porque ahora verás videos de publicidad antes de entrar a los juegos gratis. La empresa avisó que estos anuncios duran unos segundos y no se pue",
-      "imagen": "https://www.infobae.com/resizer/v2/GERXDUSX4ZDR5J2QGREQNUTVQA.JPG?auth=d62739f6c972dc16a83d337468bf98757564293658158e3f5d4852a232256789&smart=true&width=7351&height=4901",
+      "titulo": "¡Vuelve el jefe! Nvidia soltó la lengua sobre el regreso de Jensen Huang",
+      "resumen": "La directiva de Nvidia le contó al Congreso de EE. UU. que tuvieron que hablar con los duros del gobierno antes de traer de vuelta a su jefe, Jensen Huang. Después de unos días fuera, el hombre recupe",
+      "imagen": "https://www.infobae.com/resizer/v2/WQBWU3C4L5GJ3G7SB2EL4J2YGY.JPG?auth=d01ba4e77f3f2ea39c47a2c7d29ffa7e70d8b6990897ba24fc4f951dcde43303&smart=true&width=4000&height=2667",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/19/roblox-empezo-a-mostrar-anuncios-en-video-antes-de-los-juegos-gratuitos-en-celulares/"
+      "link": "https://www.infobae.com/estados-unidos/2026/12/19/nvidia-revelo-al-congreso-de-estados-unidos-nuevos-detalles-sobre-la-restitucion-de-jensen-huang-y-sus-charlas-con-el-equipo-de-trump/"
     },
     {
-      "titulo": "¡Ponte las pilas! La app de Nest se despide para mudarse a Google Home",
-      "resumen": "Si tienes cámaras o termostatos Nest en casa, anota esto: la aplicación va a desaparecer el 25 de enero de 2027. Google quiere que todo el mundo se mude a la app de Google Home para controlar sus apar",
-      "imagen": "https://www.infobae.com/resizer/v2/6BCKSANZBJFKFE23SW6ZI7MCYI.jpg?auth=ebd020e1942d751d7afd429d688de4f10fcd917f68d09f3130b037fac5d01da7&smart=true&width=1920&height=1080",
+      "titulo": "¡El Bitcoin anda en un sube y baja! Así amaneció la cripto este 19 de diciembre",
+      "resumen": "El Bitcoin, esa moneda digital que inventó el misterioso Satoshi Nakamoto, sigue dando de qué hablar con su volatilidad. Como no la manda ningún banco, la cosa siempre es un misterio, pero ahí sigue f",
+      "imagen": "https://www.infobae.com/resizer/v2/A7F7RWAGW5GXRPEID6IGQAH44Q.jpg?auth=e410b66574c09e6781f9bd4dbe6f1adadd4b4035aca1da8835eade7f758ca069&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/19/google-eliminara-la-aplicacion-nest-el-25-de-enero-de-2027-esto-es-lo-que-debes-hacer-desde-ahora/"
+      "link": "https://www.infobae.com/tecno/2026/12/19/el-sube-y-baja-de-bitcoin-cual-es-su-valor-este-19-de-diciembre/"
     }
   ]
 }
