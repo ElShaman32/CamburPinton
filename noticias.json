@@ -1,50 +1,50 @@
 {
-  "actualizado": "19/12/2026, 05:00 p. m.",
+  "actualizado": "20/12/2026, 06:00 a. m.",
   "motivacional": {
-    "texto": "Acuérdate, mi llave: el que madruga, Dios lo ayuda, pero el que le echa pichón con una sonrisa y el corazón contento, ¡ese es el que corona el día!",
+    "texto": "¡Epa, mi pana! Recuerda que no hay mal que dure cien años ni cuerpo que lo resista, así que ponle corazón a todo lo que hagas, ¡que lo bueno siempre llega si uno le echa pichón con alegría!",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡Las Águilas volaron alto y dejaron al Licey viendo pajaritos!",
-      "resumen": "¡Qué clase de juego, mi gente! Las Águilas Cibaeñas le dieron hasta con el tobo a los Tigres del Licey ganando 7-5. Bajo el mando de nuestro Francisco Cervelli, los bates estuvieron encendidos desde e",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/20261219_161427_0000-1-300x225.webp",
+      "titulo": "¡Raphinha andaba encendido! Doblete y baile del Barça a la Real Sociedad",
+      "resumen": "¡Epa, mi gente! El brasileño Raphinha se puso las pilas y metió dos goles en apenas cinco minutos para que el Barcelona le ganara 3-0 a la Real Sociedad. El primer golito llegó a los 34 segundos, deja",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/20261219_184919_0000-2-300x225.webp",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/pelota-caribe/las-aguilas-castigaron-al-licey-2/"
+      "link": "https://www.liderendeportes.com/futbol/futbol-europeo/raphinha-firmo-doblete-frente-a-la-real-sociedad/"
     },
     {
-      "titulo": "¡Nuestra Génesis Rivera se va a echar canastas en Portugal!",
-      "resumen": "¡Orgullo nacional! La criolla Génesis Rivera ya tiene maletas listas para unirse al Sporting CP de Portugal. El equipo anunció con bombos y platillos la llegada de esta alero/pívot de 30 años, que va ",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Genesis-Rivas-300x225.jpg",
+      "titulo": "¡A la cazuela! Las Águilas barrieron al Magallanes en el nido maracucho",
+      "resumen": "¡Qué molleja, primo! Las Águilas del Zulia sacaron la escoba en el Luis Aparicio 'El Grande' y despacharon a los Navegantes del Magallanes con un apretado 3-2. Víctor Arias se vistió de héroe con un d",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo_20261219_172112_0000-1-300x225.webp",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/basketball/venezolanos-en-el-exterior/genesis-rivera-se-une-al-sporting-de-portugal/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/zulia-barrio-al-magallanes/"
     },
     {
-      "titulo": "¡Clara Fuentes es pura dinamita! Récord nacional en parapotencia",
-      "resumen": "¡Nuestra campeona no juega carrito! Clara Fuentes se lució en Aragua rompiendo el récord nacional con un levantamiento de 112 kg en parapotencia. Representando a Miranda, esta guerrera paralímpica dem",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Clara-Fuentes-300x225.jpg",
+      "titulo": "¡Jonronazo con las bases llenas! Los Toros dejaron en el terreno a los Gigantes",
+      "resumen": "¡Se prendió la fiesta en el Francisco Micheli! Los Toros del Este le aplicaron una zancadilla a los Gigantes del Cibao ganándoles 9-5 en 11 innings. El protagonista fue Thayron Liranzo, quien se mandó",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo_20261219_170202_0000-300x225.webp",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/mas-deportes/pesas/clara-fuentes-impuso-record-nacional/"
+      "link": "https://www.liderendeportes.com/baseball/pelota-caribe/los-toros-propinaron-una-zancadilla-a-los-gigantes/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡A parrandear en Los Caobos con la Feria Conuquera!",
-      "resumen": "¡Se armó el parrandón navideño! Este domingo la Feria Conuquera cierra el año por todo lo alto en el Parque Los Caobos. Será la edición 137 con música, circo y lo mejor de la cosecha de nuestros produ",
+      "titulo": "¡Parrandón navideño en Los Caobos! La Feria Conuquera cierra el año con todo",
+      "resumen": "¡Atención, Caracas! Este domingo se viene la edición 137 de la Feria Conuquera en el Parque Los Caobos. Habrá música, circo y mucha buena vibra para cerrar el año. Es la oportunidad perfecta para comp",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-3.26.20-PM-300x276.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/feria-conuquera-cierra-el-ano-con-parrandon-navideno/"
     },
     {
-      "titulo": "¡Yaracuy se levanta tempranito con las Misas de Aguinaldo!",
-      "resumen": "¡Qué bonito es lo bonito! En Yaracuy la fe está a flor de piel con el inicio de las Misas de Aguinaldo. Desde la Catedral de San Felipe hasta el pueblito más lejano, la gente se está lanzando su madru",
+      "titulo": "¡Fe y alegría en Yaracuy! Arrancaron las Misas de Aguinaldo con toda la devoción",
+      "resumen": "En Yaracuy la gente se levantó tempranito para las Misas de Aguinaldo. Desde la Catedral de San Felipe hasta los pueblitos más lejanos, la feligresía se reunió con mucha fe para esperar al Niño Jesús.",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/2-Los-fieles-devotos-asisten-bien-temprano-a-las-misas-de-aguinaldo-300x200.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/yaracuy/misas-de-aguinaldo-se-desarrollan-con-desbordante-fe-y-devocion-en-yaracuy/"
     },
     {
-      "titulo": "Adiós a Laura de Rokha, la eterna maga de los títeres",
-      "resumen": "Con el corazón arrugadito despedimos a Laura de Rokha, una mujer que le dio vida a los sueños con sus títeres y sus letras. A sus 93 años, esta gran artista nos deja un legado inmenso en las tablas ve",
+      "titulo": "Adiós a una grande: Falleció Laura de Rokha, maestra de los títeres en Venezuela",
+      "resumen": "Con el corazón arrugadito despedimos a Laura de Rokha, quien nos dejó a los 93 años. Fue una escritora y titiritera increíble que le dio vida a seres eternos en nuestras tablas. La Compañía Nacional d",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/secundaria-con-foto-300x300.webp",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/fallecio-laura-de-rokha-hacedora-de-titeres-y-escritora/"
@@ -52,25 +52,25 @@
   ],
   "tecnologia": [
     {
-      "titulo": "¡Mosca con el aguinaldo! No caigas en cuentos chinos de falsos bancos",
-      "resumen": "¡Epa, mi gente, pónganse las pilas! En estos días de compras y aguinaldos, los pillos andan sueltos llamando a nombre del banco para pedir claves o códigos. Recuerden que ningún banco serio les va a p",
-      "imagen": "https://www.infobae.com/resizer/v2/TVFVMJLW5JEVRBG4Y2PO2OACGA.JPG?auth=3d71856278cb9f30c29a748cc32a9be952a9d4611b6871909d52e78a1fa3cd51&smart=true&width=3108&height=2126",
+      "titulo": "¿LED o OLED? Te explicamos el beta de las pantallas para que no te engañen",
+      "resumen": "¡Miren este dato, mi gente! A la hora de comprar un televisor no todo es el precio. Las pantallas LED, QLED y NanoCell necesitan una luz externa para brillar, mientras que las OLED y AMOLED tienen píx",
+      "imagen": "https://www.infobae.com/resizer/v2/BNQWTFUCFJBWRJZ3N6ILRWWHEI.jpg?auth=ca21f546932d6956eb27b2fe39e7c1eae6401077906489a5ce6602edd12d9ec2&smart=true&width=1456&height=816",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/19/como-reconocer-una-llamada-falsa-del-banco-antes-de-que-vacie-el-aguinaldo-y-las-compras-navidenas/"
+      "link": "https://www.infobae.com/tecno/2026/12/20/led-qled-oled-amoled-y-nanocell-que-significa-cada-tecnologia-en-tv/"
     },
     {
-      "titulo": "¿Sabías dónde guarda Google sus secretos en Latinoamérica?",
-      "resumen": "¡Miren este dato curioso! Google tiene sus \"cerebros\" electrónicos bien guardaditos en el Cono Sur. Cuentan con dos centros de datos gigantes: uno en Quilicura, Chile, y el otro en Canelones, Uruguay.",
-      "imagen": "https://www.infobae.com/resizer/v2/KFYJ3ZDKQFDMPPDID6MHZRMCRE.JPG?auth=8d5f15b523c55990e640c7360af36fa52a5719c2c75aacd59ba1a7a7b75ac940&smart=true&width=3000&height=2000",
+      "titulo": "¡Habla clarito! Ahora tus AirPods te traducen en vivo mientras viajas",
+      "resumen": "¡La tecnología está volando! Apple sacó una función llamada Live Translation para que tus AirPods te traduzcan al oído lo que dice otra persona en tiempo real. Eso sí, necesitas tener los modelos más ",
+      "imagen": "https://www.infobae.com/resizer/v2/X43FO7WJORFXZDGKS4JA7AI5CQ.jpg?auth=ead504a923f15f8697f6a48c2279bbca589865cfb0d23c2f556ea7355f3d8df1&smart=true&width=1920&height=1289",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/19/cuales-son-los-centros-de-datos-de-google-en-america-latina/"
+      "link": "https://www.infobae.com/tecno/2026/12/20/como-usar-la-traduccion-en-vivo-con-los-airpods-modelos-compatibles-iphone-requerido-e-idiomas/"
     },
     {
-      "titulo": "¡Baterías que cargan volando! El nuevo invento que nos va a salvar",
-      "resumen": "¡Imagínate cargar el carro en solo cuatro minutos! Unos científicos en Houston se la comieron inventando un grafito sintético que hace que las baterías de litio carguen a la velocidad del rayo. Aunque",
-      "imagen": "https://www.infobae.com/resizer/v2/RERACCXHUNAONIKE2G65LYLFKI.JPG?auth=f923d14c46bc6f7d5394bac47584f83b221782beadd63954a2d693ecbfb227a3&smart=true&width=6000&height=3969",
+      "titulo": "¡Chao mareo! Android e iOS traen un truco para usar el cel en el carro",
+      "resumen": "¿Te mareas usando el teléfono cuando vas de pasajero? ¡Tranquilo, que llegó la solución! Android 17 y iOS 18 traen una función que pone burbujitas o puntos en la pantalla que se mueven al ritmo del ca",
+      "imagen": "https://www.infobae.com/resizer/v2/5IMPF7WT7VDKTJUECEJ3S5H7QM.jpg?auth=f14077cb9e23efac13f602528bdecdb6d57b2084c3c6d12af912f31429f01975&smart=true&width=900&height=600",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/19/asi-funciona-el-nuevo-grafito-sintetico-que-podria-cargar-la-bateria-de-un-auto-en-solo-cuatro-minutos/"
+      "link": "https://www.infobae.com/tecno/2026/12/20/android-17-y-ios-18-incluyen-una-funcion-que-reduce-el-mareo-al-usar-el-celular-en-el-auto/"
     }
   ]
 }
