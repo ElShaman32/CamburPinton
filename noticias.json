@@ -1,76 +1,76 @@
 {
-  "actualizado": "20/12/2026, 12:00 p. m.",
+  "actualizado": "20/12/2026, 05:00 p. m.",
   "motivacional": {
-    "texto": "A caballo regala'o no se le mira el colmillo, pero a la vida hay que sonreírle hasta cuando el café está ralo. ¡Échele pichón que hoy es un gran día, mi gente!",
+    "texto": "Acuérdate, mi pana: el que madruga, Dios lo ayuda, pero el que tiene fe y le echa pichón, ¡no hay cerro que lo detenga! ¡Dale que tú puedes!",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡La Tribu mandó en la Isla! Guaiqueríes le ganó el pulso a Hidrocarburos",
-      "resumen": "En un juego que estuvo de infarto, los Guaiqueríes de Margarita hicieron respetar su casa al vencer 54-53 a Hidrocarburos de Caracas. Fue una verdadera batalla en la pintura para ver quién tomaba la d",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Guaiqueries-1-300x225.jpg",
+      "titulo": "¡Paliza de las Águilas! Le dieron hasta con el tobo a los Gigantes",
+      "resumen": "En el Estadio Julián Javier, las Águilas Cibaeñas se lucieron con una paliza de 10-2 contra los Gigantes del Cibao. El bigleaguer Geraldo Perdomo llegó encendido en su estreno, sacándola de jonrón en ",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo_20261220_153927_0000-300x225.webp",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/basketball/liga-superior/guaiqueries-defendio-su-casa-ante-hidrocarburos/"
+      "link": "https://www.liderendeportes.com/baseball/pelota-caribe/las-aguilas-dieron-un-golpe-certero-a-los-gigantes/"
     },
     {
-      "titulo": "¡De Venezuela para el mundo! Bryan Mata se va a repartir leña en Corea del Sur",
-      "resumen": "El lanzador criollo Bryan Mata ya tiene las maletas listas para jugar con los Leones de Samsung en la liga surcoreana. El derecho firmó un contrato por una temporada y 900 mil machacantes, incluyendo ",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Bryan-Mata-300x225.jpg",
+      "titulo": "¡Qué mala racha! Ajay Mitchell del Thunder queda fuera por lesión",
+      "resumen": "Una noticia bien chimba para el Oklahoma City Thunder: su base estrella, Ajay Mitchell, se despide de la temporada. El chamo se rompió los ligamentos de la rodilla izquierda en el juego contra los Hor",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/20261219_202428_0000-1-300x225.webp",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/beisbol-asiatico/bryan-mata-firma-un-acuerdo-con-leones-de-samsung/"
+      "link": "https://www.liderendeportes.com/basketball/nba/el-thunder-anuncio-rotura-de-los-ligamentos-cruzado-anterior-y-medial-de-ajay-mitchell/"
     },
     {
-      "titulo": "¡A paso de vencedores! Elías Díaz y sus Águilas están cerquita del Round Robin",
-      "resumen": "Elías Díaz anda con la sonrisa de oreja a oreja después de que las Águilas del Zulia le ganaran 3-2 al Magallanes. El receptor soltó que el equipo está dejando el pellejo en el terreno para meterse en",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Elias-Diaz-300x225.jpg",
+      "titulo": "¡Puro poder yaracuyano! Drake Contreras rompió récord nacional",
+      "resumen": "El pana Drake Contreras sacó la casta en Maracay y puso el nombre de Yaracuy en lo más alto. En los Juegos Paranacionales, el atleta levantó 173 kilitos en la categoría de 80 kg, rompiendo el récord n",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Drake-Contreras-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/elias-diaz-esta-serie-fue-increible-para-nosotros/"
+      "link": "https://www.liderendeportes.com/mas-deportes/drake-contreras-rompio-record/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡Parrandón y feria en Los Caobos! La Feria Conuquera despide el año con todo",
-      "resumen": "Este domingo 20 de diciembre se arma el bonche en el Parque Los Caobos con la edición 137 de la Feria Conuquera. Habrá de todo un poco: música, circo y los mejores productos de nuestros productores de",
+      "titulo": "¡A parrandear! Iván Pérez Rossi estrena disco cargado de tradición",
+      "resumen": "El maestro Iván Pérez Rossi, alma de Serenata Guayanesa, nos regaló a sus 83 años el álbum «La Navidad es Tradición». Son 16 aguinaldos sabrosos que cuentan con invitados de lujo como Francisco Pachec",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/IMG-20230806-WA0037-300x200.jpg",
+      "fuente": "Ultimas Noticias",
+      "link": "https://ultimasnoticias.com.ve/actualidad/ivan-perez-rossi-lanzo-la-navidad-es-tradicion/"
+    },
+    {
+      "titulo": "La Sinfónica Municipal de Caracas cierra el año con broche de oro",
+      "resumen": "Nuestra Orquesta Sinfónica Municipal de Caracas cumplió 46 años y el balance es de lo más positivo. Bajo la batuta del maestro Daniel Gil, la orquesta ha sabido honrar su historia mientras se renueva ",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/images-3-6-300x199.jpg",
+      "fuente": "Ultimas Noticias",
+      "link": "https://ultimasnoticias.com.ve/cultura/la-osmc-cierra-2026-con-un-balance-positivo-y-solidario/"
+    },
+    {
+      "titulo": "¡Vámonos pa' Los Caobos! La Feria Conuquera cierra el año con todo",
+      "resumen": "Este domingo se arma el bonche en el Parque Los Caobos con la edición 137 de la Feria Conuquera. Habrá de todo: música, circo y los mejores productos de nuestros productores de Caracas y Miranda. Es e",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-3.26.20-PM-300x276.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/feria-conuquera-cierra-el-ano-con-parrandon-navideno/"
-    },
-    {
-      "titulo": "¡Pura fe en Yaracuy! Las Misas de Aguinaldo arrancaron con el primer lucero",
-      "resumen": "Con el frío mañanero y mucha devoción, los yaracuyanos ya están asistiendo a sus Misas de Aguinaldo. Desde la Catedral de San Felipe hasta el pueblito más lejano, la gente se reúne para cantar y rezar",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/2-Los-fieles-devotos-asisten-bien-temprano-a-las-misas-de-aguinaldo-300x200.jpg",
-      "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/yaracuy/misas-de-aguinaldo-se-desarrollan-con-desbordante-fe-y-devocion-en-yaracuy/"
-    },
-    {
-      "titulo": "Adiós a una grande: Falleció Laura de Rokha, la maestra de los títeres",
-      "resumen": "El mundo de la cultura venezolana está de luto por la partida de Laura de Rokha a sus 93 años. Esta mujer fue una dura en el arte de los títeres y la escritura, dejando un legado que nos llena de orgu",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/secundaria-con-foto-300x300.webp",
-      "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/cultura/fallecio-laura-de-rokha-hacedora-de-titeres-y-escritora/"
     }
   ],
   "tecnologia": [
     {
-      "titulo": "¡Lo que está mandando! La ingeniería en Inteligencia Artificial es la carrera del momento",
-      "resumen": "Si estás pensando qué estudiar, te cuento que ser ingeniero de IA es la profesión que más ha crecido en los últimos tres años según LinkedIn. En países como Brasil y Estados Unidos está en el primer l",
-      "imagen": "https://www.infobae.com/resizer/v2/26OVPETAPVGGDGZV2WS6GS3GVM.png?auth=e23cbd8bf2602da888404ecc962a4da946dca577af920c9f57cf5e6457660114&smart=true&width=2752&height=1536",
+      "titulo": "¿Cuántos años tienes de verdad? Apple ahora te calcula la edad biológica",
+      "resumen": "¡Ponte las pilas con la salud! La nueva actualización de Apple trae una función que usa inteligencia artificial para decirte tu edad de salud. Combinando los datos de tu reloj con pruebas de fuerza y ",
+      "imagen": "https://www.infobae.com/resizer/v2/GIBKZ6YWFVF3NPTHUEACYUSMNQ.png?auth=8eadb8c7c887f2db877be4b7e28ff5bf92e2500d71f868809e4a318a20b42114&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/20/cual-fue-la-profesion-que-mas-crecio-en-los-ultimos-tres-anos/"
+      "link": "https://www.infobae.com/tecno/2026/12/20/la-app-salud-de-apple-ya-calcula-la-edad-biologica-asi-son-las-pruebas-de-flexibilidad-y-fuerza/"
     },
     {
-      "titulo": "¿Qué estudiaron los duros de la tecnología? Los secretos de Musk, Gates y Jobs",
-      "resumen": "Muchos se preguntan si para ser un magnate hay que quemarse las pestañas en la universidad. Elon Musk sí terminó sus carreras científicas, pero Bill Gates y Steve Jobs dejaron los estudios temprano pa",
-      "imagen": "https://www.infobae.com/resizer/v2/4N7SZPHWXJH3DG3UMH7QDZTAOY.jpg?auth=c54c220ea280125ffe9d3ae99d04d4122b30e9508db35903b7c47548423e6633&smart=true&width=1920&height=1080",
+      "titulo": "¡Mosca con el iPhone! Malware en páginas de café Lavazza",
+      "resumen": "¡Guerra avisada no mata soldado! Se descubrió que las webs de Lavazza en 32 países tenían un código malicioso que afectaba a los usuarios de iPhone. Si te gusta navegar por ahí, lo mejor es que actual",
+      "imagen": "https://www.infobae.com/resizer/v2/BX5NPNB5DND33KIOUTUA4H563A.jpg?auth=190ad3da72a0fc7989831861cb224138604b4ffc0eaac42923d0954e01c54087&smart=true&width=2736&height=1824",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/20/que-estudiaron-en-la-universidad-elon-musk-bill-gates-y-steve-jobs/"
+      "link": "https://www.infobae.com/tecno/2026/12/20/webs-de-lavazza-en-32-paises-habrian-expuesto-a-usuarios-de-iphone-a-malware-con-solo-cargar-una-pagina/"
     },
     {
-      "titulo": "¡Ponle sabor navideño a tu WhatsApp! Crea fotos de K-pop con Meta AI",
-      "resumen": "Ahora puedes poner a las Guerreras K-pop como ayudantes de Santa Claus en tus chats gracias a la inteligencia artificial de Meta. Solo tienes que darle las instrucciones a la IA de WhatsApp y listo, t",
-      "imagen": "https://www.infobae.com/resizer/v2/NGCAYJSVYRHLDIZC5UAQNXWWYE.jpg?auth=1cf6f83ec71905505b30f0ca91a2c46d0277fc2e48b3e626f4147c1b87ba284c&smart=true&width=1920&height=1080",
+      "titulo": "¡En modo ninja! Así consigues armas con silenciador en GTA 6",
+      "resumen": "Para los que andan pegados con el GTA 6, aquí les traemos el dato para que no los agarre la policía. Ya se filtraron los lugares donde puedes conseguir armas con silenciador para completar tus misione",
+      "imagen": "https://www.infobae.com/resizer/v2/YABEMZ6S6ZDLFI2N5OZWLINVVE.jpg?auth=bab3915b1ae48c7640360d1ddffb60e03869eb340d012e2fd451c10327c779e8&smart=true&width=3840&height=2160",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/20/como-crear-fotos-de-las-guerreras-k-pop-como-ayudantes-de-santa-claus-en-whatsapp/"
+      "link": "https://www.infobae.com/tecno/2026/12/20/gta-6-donde-conseguir-armas-silenciadas-para-completar-misiones-sin-alertar-a-la-policia/"
     }
   ]
 }
