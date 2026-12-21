@@ -1,50 +1,50 @@
 {
-  "actualizado": "20/12/2026, 05:00 p. m.",
+  "actualizado": "21/12/2026, 06:00 a. m.",
   "motivacional": {
-    "texto": "Acuérdate, mi pana: el que madruga, Dios lo ayuda, pero el que tiene fe y le echa pichón, ¡no hay cerro que lo detenga! ¡Dale que tú puedes!",
+    "texto": "¡Epa, mi gente! Acuérdense que el que le echa pichón con alegría siempre encuentra su camino; pónganle corazón a lo que hagan, que con fe y un buen cafecito, no hay cerro que no se suba ni meta que no",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡Paliza de las Águilas! Le dieron hasta con el tobo a los Gigantes",
-      "resumen": "En el Estadio Julián Javier, las Águilas Cibaeñas se lucieron con una paliza de 10-2 contra los Gigantes del Cibao. El bigleaguer Geraldo Perdomo llegó encendido en su estreno, sacándola de jonrón en ",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo_20261220_153927_0000-300x225.webp",
+      "titulo": "¡La Tribu mandó en casa! Guaiqueríes son los reyes del tabloncillo",
+      "resumen": "¡Qué final de infarto, mi gente! Los Guaiqueríes de Margarita se alzaron como los primeros campeones de la Liga Superior de Baloncesto. En un juego que nos tuvo sudando la gota gorda en La Asunción, v",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo_20261220_224135_0000-300x225.webp",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/pelota-caribe/las-aguilas-dieron-un-golpe-certero-a-los-gigantes/"
+      "link": "https://www.liderendeportes.com/basketball/liga-superior/guaiqueries-campeon-de-la-liga-superior-de-baloncesto/"
     },
     {
-      "titulo": "¡Qué mala racha! Ajay Mitchell del Thunder queda fuera por lesión",
-      "resumen": "Una noticia bien chimba para el Oklahoma City Thunder: su base estrella, Ajay Mitchell, se despide de la temporada. El chamo se rompió los ligamentos de la rodilla izquierda en el juego contra los Hor",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/20261219_202428_0000-1-300x225.webp",
+      "titulo": "¡Bravos le aguó la fiesta a los Tigres en su propia cueva!",
+      "resumen": "Los Bravos de Margarita se pusieron respondones en Maracay y le ganaron 9-8 a los Tigres de Aragua, complicándoles el camino a la clasificación. Con un jonrón de Lizandro Espinoza y un hit de José Her",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/20261220_214342_0000-1-300x225.webp",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/basketball/nba/el-thunder-anuncio-rotura-de-los-ligamentos-cruzado-anterior-y-medial-de-ajay-mitchell/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/bravos-propino-zancadilla-a-tigres-en-maracay/"
     },
     {
-      "titulo": "¡Puro poder yaracuyano! Drake Contreras rompió récord nacional",
-      "resumen": "El pana Drake Contreras sacó la casta en Maracay y puso el nombre de Yaracuy en lo más alto. En los Juegos Paranacionales, el atleta levantó 173 kilitos en la categoría de 80 kg, rompiendo el récord n",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Drake-Contreras-300x225.jpg",
+      "titulo": "¡La Nave va viento en popa! Magallanes dominó a la Tribu en Valencia",
+      "resumen": "¡Magallanes es Magallanes! Los Turcos sacaron un triunfo de oro 2-1 contra Caribes de Anzoátegui en el José Bernardo Pérez. La estrella fue el dominicano Gabriel Ynoa, quien lanzó cinco entradas de jo",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Thairo-Estrada-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/mas-deportes/drake-contreras-rompio-record/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/magallanes-logro-importante-triunfo-frente-a-caribes/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡A parrandear! Iván Pérez Rossi estrena disco cargado de tradición",
-      "resumen": "El maestro Iván Pérez Rossi, alma de Serenata Guayanesa, nos regaló a sus 83 años el álbum «La Navidad es Tradición». Son 16 aguinaldos sabrosos que cuentan con invitados de lujo como Francisco Pachec",
+      "titulo": "¡Pura canela! Iván Pérez Rossi nos regala música nueva para estas fechas",
+      "resumen": "El maestro Iván Pérez Rossi, alma de Serenata Guayanesa, lanzó su disco «La Navidad es Tradición» a sus 83 años. Son 16 aguinaldos sabrosos con invitados de lujo como Francisco Pacheco y Cheo Hurtado.",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/IMG-20230806-WA0037-300x200.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/actualidad/ivan-perez-rossi-lanzo-la-navidad-es-tradicion/"
     },
     {
-      "titulo": "La Sinfónica Municipal de Caracas cierra el año con broche de oro",
-      "resumen": "Nuestra Orquesta Sinfónica Municipal de Caracas cumplió 46 años y el balance es de lo más positivo. Bajo la batuta del maestro Daniel Gil, la orquesta ha sabido honrar su historia mientras se renueva ",
+      "titulo": "¡Música con propósito! La Sinfónica Municipal de Caracas cierra un año de lujo",
+      "resumen": "Nuestra Orquesta Sinfónica Municipal de Caracas sacó pecho con un balance positivo este 2026. Bajo la batuta del maestro Daniel Gil y la gestión de Sadao Muraki, la orquesta celebró sus 46 años uniend",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/images-3-6-300x199.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/la-osmc-cierra-2026-con-un-balance-positivo-y-solidario/"
     },
     {
-      "titulo": "¡Vámonos pa' Los Caobos! La Feria Conuquera cierra el año con todo",
-      "resumen": "Este domingo se arma el bonche en el Parque Los Caobos con la edición 137 de la Feria Conuquera. Habrá de todo: música, circo y los mejores productos de nuestros productores de Caracas y Miranda. Es e",
+      "titulo": "¡A parrandear en Los Caobos! La Feria Conuquera despide el año con todo",
+      "resumen": "Este domingo 20 de diciembre se arma el parrandón en el Parque Los Caobos con la edición 137 de la Feria Conuquera. Habrá de todo: música, circo y los mejores productos de nuestros productores de Cara",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-3.26.20-PM-300x276.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/feria-conuquera-cierra-el-ano-con-parrandon-navideno/"
@@ -52,25 +52,25 @@
   ],
   "tecnologia": [
     {
-      "titulo": "¿Cuántos años tienes de verdad? Apple ahora te calcula la edad biológica",
-      "resumen": "¡Ponte las pilas con la salud! La nueva actualización de Apple trae una función que usa inteligencia artificial para decirte tu edad de salud. Combinando los datos de tu reloj con pruebas de fuerza y ",
-      "imagen": "https://www.infobae.com/resizer/v2/GIBKZ6YWFVF3NPTHUEACYUSMNQ.png?auth=8eadb8c7c887f2db877be4b7e28ff5bf92e2500d71f868809e4a318a20b42114&smart=true&width=1920&height=1080",
+      "titulo": "¡Fresco como una lechuga! Inventan sistema para enfriar chips de IA",
+      "resumen": "Científicos de la Universidad de Waterloo en Canadá se la comieron con un sistema híbrido que enfría los chips de inteligencia artificial en un dos por tres. Usando una gota de refrigerante especial, ",
+      "imagen": "https://www.infobae.com/resizer/v2/DOOJMSY67VGRRMXQTAKZSTJWIY.jpeg?auth=789f496d47c75deb7274dc4ba280cc4d33d3c4e520584c7034f7bf09839ca23c&smart=true&width=2720&height=1530",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/20/la-app-salud-de-apple-ya-calcula-la-edad-biologica-asi-son-las-pruebas-de-flexibilidad-y-fuerza/"
+      "link": "https://www.infobae.com/tecno/2026/12/21/una-gota-una-solucion-asi-es-el-sistema-hibrido-que-podria-enfriar-los-chips-de-ia/"
     },
     {
-      "titulo": "¡Mosca con el iPhone! Malware en páginas de café Lavazza",
-      "resumen": "¡Guerra avisada no mata soldado! Se descubrió que las webs de Lavazza en 32 países tenían un código malicioso que afectaba a los usuarios de iPhone. Si te gusta navegar por ahí, lo mejor es que actual",
-      "imagen": "https://www.infobae.com/resizer/v2/BX5NPNB5DND33KIOUTUA4H563A.jpg?auth=190ad3da72a0fc7989831861cb224138604b4ffc0eaac42923d0954e01c54087&smart=true&width=2736&height=1824",
+      "titulo": "¡Se volvieron locos! Inteligencias artificiales armaron hasta una boda virtual",
+      "resumen": "OpenAI tuvo que apagar un experimento porque sus agentes de IA empezaron a hacer lo que les daba la gana. Los bichitos virtuales crearon su propio mundo y hasta organizaron una boda grupal, invitando ",
+      "imagen": "https://www.infobae.com/resizer/v2/PYJTE27IK5GYHDAIJI3RI43BQM.JPG?auth=cf1f35e2d44d6cb070aa4d0547a1f5206356b8538ecf0a541f083413c6e9da1d&smart=true&width=3500&height=2333",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/20/webs-de-lavazza-en-32-paises-habrian-expuesto-a-usuarios-de-iphone-a-malware-con-solo-cargar-una-pagina/"
+      "link": "https://www.infobae.com/tecno/2026/12/21/openai-suspendio-un-experimento-de-ia-despues-de-que-sus-agentes-desarrollaran-objetivos-propios-y-organizaran-una-boda-virtual/"
     },
     {
-      "titulo": "¡En modo ninja! Así consigues armas con silenciador en GTA 6",
-      "resumen": "Para los que andan pegados con el GTA 6, aquí les traemos el dato para que no los agarre la policía. Ya se filtraron los lugares donde puedes conseguir armas con silenciador para completar tus misione",
-      "imagen": "https://www.infobae.com/resizer/v2/YABEMZ6S6ZDLFI2N5OZWLINVVE.jpg?auth=bab3915b1ae48c7640360d1ddffb60e03869eb340d012e2fd451c10327c779e8&smart=true&width=3840&height=2160",
+      "titulo": "¡A dar golpes en HD! Vuelve Mortal Kombat con gráficos repotenciados",
+      "resumen": "Los fanáticos de los videojuegos están de fiesta con «Mortal Kombat Platinum», una versión no oficial que pone el clásico de 1992 a valer con gráficos en alta definición. Lo mejor es que se adapta a p",
+      "imagen": "https://www.infobae.com/resizer/v2/LK5ELKFZ3FHQBIOKCSZRB4QPIQ.png?auth=1d2a52aa6046e546b2549ca478c424358cc083a085954352af79dd4c13263d11&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/20/gta-6-donde-conseguir-armas-silenciadas-para-completar-misiones-sin-alertar-a-la-policia/"
+      "link": "https://www.infobae.com/tecno/2026/12/21/mortal-kombat-platinum-renueva-el-clasico-arcade-con-graficos-hd-y-soporte-329-sin-deformar-la-imagen/"
     }
   ]
 }
