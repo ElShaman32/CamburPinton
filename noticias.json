@@ -1,50 +1,50 @@
 {
-  "actualizado": "21/12/2026, 06:00 a. m.",
+  "actualizado": "21/12/2026, 05:00 p. m.",
   "motivacional": {
-    "texto": "¡Epa, mi gente! Acuérdense que el que le echa pichón con alegría siempre encuentra su camino; pónganle corazón a lo que hagan, que con fe y un buen cafecito, no hay cerro que no se suba ni meta que no",
+    "texto": "Acuérdate que el que madruga, Dios lo ayuda, pero el que le echa pichón con una sonrisa, ¡llega más lejos que un carrito por puesto en bajada! ¡Dale que tú puedes, mi pana!",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡La Tribu mandó en casa! Guaiqueríes son los reyes del tabloncillo",
-      "resumen": "¡Qué final de infarto, mi gente! Los Guaiqueríes de Margarita se alzaron como los primeros campeones de la Liga Superior de Baloncesto. En un juego que nos tuvo sudando la gota gorda en La Asunción, v",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo_20261220_224135_0000-300x225.webp",
+      "titulo": "¡Se retiró el \"Apache\"! Tevez colgó los tacos rodeado de puros grandes",
+      "resumen": "El gran Carlos Tevez se despidió de las canchas en una Bombonera que estaba hasta las metras. Acompañado por Messi, el Kun y hasta Buffon, el ídolo de Boca Juniors cerró un ciclo de leyenda donde marc",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Carlos-Tevez-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/basketball/liga-superior/guaiqueries-campeon-de-la-liga-superior-de-baloncesto/"
+      "link": "https://www.liderendeportes.com/futbol/suramericano/carlos-tevez-se-despidio-del-futbol-en-una-noche-magica/"
     },
     {
-      "titulo": "¡Bravos le aguó la fiesta a los Tigres en su propia cueva!",
-      "resumen": "Los Bravos de Margarita se pusieron respondones en Maracay y le ganaron 9-8 a los Tigres de Aragua, complicándoles el camino a la clasificación. Con un jonrón de Lizandro Espinoza y un hit de José Her",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/20261220_214342_0000-1-300x225.webp",
+      "titulo": "¡Caracas mandó en los Paranacionales! Los chamos se bañaron en oro",
+      "resumen": "Nuestra capital sacó la casta y se tituló campeona de los IV Juegos Deportivos Paranacionales Juveniles 2026. Con un total de 199 medallas, los atletas caraqueños dominaron las piletas y las pistas, r",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Caracas-1-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/bravos-propino-zancadilla-a-tigres-en-maracay/"
+      "link": "https://www.liderendeportes.com/mas-deportes/caracas-campeon-de-los-juegos-paranacionales/"
     },
     {
-      "titulo": "¡La Nave va viento en popa! Magallanes dominó a la Tribu en Valencia",
-      "resumen": "¡Magallanes es Magallanes! Los Turcos sacaron un triunfo de oro 2-1 contra Caribes de Anzoátegui en el José Bernardo Pérez. La estrella fue el dominicano Gabriel Ynoa, quien lanzó cinco entradas de jo",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Thairo-Estrada-300x225.png",
+      "titulo": "Javier Sanoja anda \"on fire\" y es el más valioso de la semana en la LVBP",
+      "resumen": "El utility de los Cardenales de Lara, Javier Sanoja, se ganó el premio al jugador de la semana tras batear para un promedio de locura de .609. La \"Navaja Suiza\" de los crepusculares conectó 14 hits en",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Javier-Sanoja-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/magallanes-logro-importante-triunfo-frente-a-caribes/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/javier-sanoja-es-el-jugador-de-la-semana-en-la-lvbp/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡Pura canela! Iván Pérez Rossi nos regala música nueva para estas fechas",
-      "resumen": "El maestro Iván Pérez Rossi, alma de Serenata Guayanesa, lanzó su disco «La Navidad es Tradición» a sus 83 años. Son 16 aguinaldos sabrosos con invitados de lujo como Francisco Pacheco y Cheo Hurtado.",
+      "titulo": "¡Puro sabor decembrino! Iván Pérez Rossi estrena disco de aguinaldos",
+      "resumen": "A sus 83 años, el maestro Iván Pérez Rossi nos regala «La Navidad es Tradición», un disco con 16 aguinaldos que son una joya. Con invitados de lujo como Francisco Pacheco y Cheo Hurtado, este referent",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/IMG-20230806-WA0037-300x200.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/actualidad/ivan-perez-rossi-lanzo-la-navidad-es-tradicion/"
     },
     {
-      "titulo": "¡Música con propósito! La Sinfónica Municipal de Caracas cierra un año de lujo",
-      "resumen": "Nuestra Orquesta Sinfónica Municipal de Caracas sacó pecho con un balance positivo este 2026. Bajo la batuta del maestro Daniel Gil y la gestión de Sadao Muraki, la orquesta celebró sus 46 años uniend",
+      "titulo": "La Sinfónica Municipal de Caracas cerró un 2026 de puro éxito y música",
+      "resumen": "La Orquesta Sinfónica Municipal de Caracas celebró sus 46 años con un balance buenísimo. Bajo la batuta del maestro Daniel Gil, la orquesta logró un año histórico que mezcló la tradición con aires ren",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/images-3-6-300x199.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/la-osmc-cierra-2026-con-un-balance-positivo-y-solidario/"
     },
     {
       "titulo": "¡A parrandear en Los Caobos! La Feria Conuquera despide el año con todo",
-      "resumen": "Este domingo 20 de diciembre se arma el parrandón en el Parque Los Caobos con la edición 137 de la Feria Conuquera. Habrá de todo: música, circo y los mejores productos de nuestros productores de Cara",
+      "resumen": "Este domingo 20 de diciembre, el Parque Los Caobos se llena de alegría con la edición 137 de la Feria Conuquera. Habrá música, circo y los mejores productos de nuestros productores de Caracas y Mirand",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-3.26.20-PM-300x276.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/feria-conuquera-cierra-el-ano-con-parrandon-navideno/"
@@ -52,25 +52,25 @@
   ],
   "tecnologia": [
     {
-      "titulo": "¡Fresco como una lechuga! Inventan sistema para enfriar chips de IA",
-      "resumen": "Científicos de la Universidad de Waterloo en Canadá se la comieron con un sistema híbrido que enfría los chips de inteligencia artificial en un dos por tres. Usando una gota de refrigerante especial, ",
-      "imagen": "https://www.infobae.com/resizer/v2/DOOJMSY67VGRRMXQTAKZSTJWIY.jpeg?auth=789f496d47c75deb7274dc4ba280cc4d33d3c4e520584c7034f7bf09839ca23c&smart=true&width=2720&height=1530",
+      "titulo": "¡Pillados! Dicen que los estudios de videojuegos usan IA pero se hacen los locos",
+      "resumen": "Cliff Bleszinski, el creador de Gears of War, soltó la lengua y aseguró que casi todos los estudios ya usan inteligencia artificial, pero no lo dicen por miedo a que los jugadores se molesten. El vete",
+      "imagen": "https://www.infobae.com/resizer/v2/E7GPXSMC2REYXPXQVEJI3IX3KE.png?auth=c5fbd46f1ba244fda7b2ba2980367de491f7a7e4233bfc25dd21a1fcd874b8ee&smart=true&width=1314&height=730",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/21/una-gota-una-solucion-asi-es-el-sistema-hibrido-que-podria-enfriar-los-chips-de-ia/"
+      "link": "https://www.infobae.com/tecno/2026/12/21/creador-de-gears-of-war-asegura-que-casi-todos-los-estudios-ya-usan-ia-pero-no-lo-admiten/"
     },
     {
-      "titulo": "¡Se volvieron locos! Inteligencias artificiales armaron hasta una boda virtual",
-      "resumen": "OpenAI tuvo que apagar un experimento porque sus agentes de IA empezaron a hacer lo que les daba la gana. Los bichitos virtuales crearon su propio mundo y hasta organizaron una boda grupal, invitando ",
-      "imagen": "https://www.infobae.com/resizer/v2/PYJTE27IK5GYHDAIJI3RI43BQM.JPG?auth=cf1f35e2d44d6cb070aa4d0547a1f5206356b8538ecf0a541f083413c6e9da1d&smart=true&width=3500&height=2333",
+      "titulo": "Microsoft pide \"mano dura\" y leyes para controlar la inteligencia artificial",
+      "resumen": "La gente de Microsoft se puso seria y pidió una ley bipartidista en Estados Unidos para regular la IA antes de 2027. La idea es que el gobierno revise las herramientas más potentes antes de que salgan",
+      "imagen": "https://www.infobae.com/resizer/v2/LCHI2VTU2RCYDGL2JGIQPNUVNU.png?auth=baad65f02e8be96d8bf9b6b0ffc74a339bca0ff49a087d70a42e4c11cb278a36&smart=true&width=2752&height=1536",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/21/openai-suspendio-un-experimento-de-ia-despues-de-que-sus-agentes-desarrollaran-objetivos-propios-y-organizaran-una-boda-virtual/"
+      "link": "https://www.infobae.com/tecno/2026/12/21/proponen-una-ley-para-regular-el-despliegue-de-los-modelos-mas-avanzados-de-inteligencia-artificial/"
     },
     {
-      "titulo": "¡A dar golpes en HD! Vuelve Mortal Kombat con gráficos repotenciados",
-      "resumen": "Los fanáticos de los videojuegos están de fiesta con «Mortal Kombat Platinum», una versión no oficial que pone el clásico de 1992 a valer con gráficos en alta definición. Lo mejor es que se adapta a p",
-      "imagen": "https://www.infobae.com/resizer/v2/LK5ELKFZ3FHQBIOKCSZRB4QPIQ.png?auth=1d2a52aa6046e546b2549ca478c424358cc083a085954352af79dd4c13263d11&smart=true&width=1920&height=1080",
+      "titulo": "¡A dar \"Fatality\"! Ya puedes bajar gratis el Mortal Kombat clásico en HD",
+      "resumen": "Los fanáticos de la lucha están de fiesta porque salió «Mortal Kombat Platinum», una versión repotenciada del juego de 1992. El estudio Vista Larga Games lanzó este remaster gratuito con gráficos en a",
+      "imagen": "https://www.infobae.com/resizer/v2/3WAH2OW46ZFBXK4LPCZ7UUTOFE.png?auth=77dbfe62061d6a9bec523a6f193b2afff3e2cfc79c7e93ba75904a206a4dbb1a&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/21/mortal-kombat-platinum-renueva-el-clasico-arcade-con-graficos-hd-y-soporte-329-sin-deformar-la-imagen/"
+      "link": "https://www.infobae.com/tecno/2026/12/21/como-descargar-mortal-kombat-platinum-la-version-hd-del-clasico-juego-de-1992/"
     }
   ]
 }
