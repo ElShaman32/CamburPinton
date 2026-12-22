@@ -1,76 +1,76 @@
 {
-  "actualizado": "21/12/2026, 05:00 p. m.",
+  "actualizado": "22/12/2026, 06:00 a. m.",
   "motivacional": {
-    "texto": "Acuérdate que el que madruga, Dios lo ayuda, pero el que le echa pichón con una sonrisa, ¡llega más lejos que un carrito por puesto en bajada! ¡Dale que tú puedes, mi pana!",
+    "texto": "Mire, mi vale, no se me achicopale que el que nace para martillo del cielo le caen los clavos, pero el que tiene fe y echa pa' lante siempre encuentra su arepa bien rellena. ¡A echarle pichón que el s",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡Se retiró el \"Apache\"! Tevez colgó los tacos rodeado de puros grandes",
-      "resumen": "El gran Carlos Tevez se despidió de las canchas en una Bombonera que estaba hasta las metras. Acompañado por Messi, el Kun y hasta Buffon, el ídolo de Boca Juniors cerró un ciclo de leyenda donde marc",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Carlos-Tevez-300x225.jpg",
+      "titulo": "¡Paliza en Maracay! Tigres le dieron hasta con el tobo a los Leones",
+      "resumen": "Los Tigres de Aragua se ensañaron con el Caracas en el José Pérez Colmenares, ganando 10-3. David Rodríguez sacó la bola y Ezequiel Tovar estuvo intratable con el madero, impulsando tres rayitas. Con ",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo_20261221_231731_0000-300x225.webp",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/futbol/suramericano/carlos-tevez-se-despidio-del-futbol-en-una-noche-magica/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/tigres-propino-paliza-a-leones-y-se-afianza-en-puestos-de-round-robin/"
     },
     {
-      "titulo": "¡Caracas mandó en los Paranacionales! Los chamos se bañaron en oro",
-      "resumen": "Nuestra capital sacó la casta y se tituló campeona de los IV Juegos Deportivos Paranacionales Juveniles 2026. Con un total de 199 medallas, los atletas caraqueños dominaron las piletas y las pistas, r",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Caracas-1-300x225.jpg",
+      "titulo": "¡Bravos se la puso difícil a Cardenales! Victoria sufrida en Barquisimeto",
+      "resumen": "En un juego no apto para cardíacos, los Bravos de Margarita vencieron 7-6 a los Cardenales de Lara. El héroe de la jornada fue José Herrera, quien se fue de 4-4 y se mandó un jonrón de piernas en el n",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo_20261221_225358_0000-300x225.webp",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/mas-deportes/caracas-campeon-de-los-juegos-paranacionales/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/bravos-vencio-a-cardenales-en-barquisimeto/"
     },
     {
-      "titulo": "Javier Sanoja anda \"on fire\" y es el más valioso de la semana en la LVBP",
-      "resumen": "El utility de los Cardenales de Lara, Javier Sanoja, se ganó el premio al jugador de la semana tras batear para un promedio de locura de .609. La \"Navaja Suiza\" de los crepusculares conectó 14 hits en",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Javier-Sanoja-300x225.jpg",
+      "titulo": "¡A descansar, muchacho! Spurs le dan libre a Wembanyama ante los Bucks",
+      "resumen": "Los Spurs de San Antonio decidieron darle un respiro a su estrella Victor Wembanyama para el choque contra Milwaukee. El espigado jugador, que es una máquina de hacer puntos y recoger rebotes, se perd",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/AP26305129066325-300x200.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/javier-sanoja-es-el-jugador-de-la-semana-en-la-lvbp/"
+      "link": "https://www.liderendeportes.com/basketball/nba/spurs-dieron-descanso-a-wembanyama/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡Puro sabor decembrino! Iván Pérez Rossi estrena disco de aguinaldos",
-      "resumen": "A sus 83 años, el maestro Iván Pérez Rossi nos regala «La Navidad es Tradición», un disco con 16 aguinaldos que son una joya. Con invitados de lujo como Francisco Pacheco y Cheo Hurtado, este referent",
+      "titulo": "¡Parranda de la buena! Ocumare y San Agustín pusieron a bailar a la GAN",
+      "resumen": "La Galería de Arte Nacional se llenó de sabor con las parrandas de Ocumare de la Costa y San Agustín. Entre tambores y aguinaldos, celebraron nuestra esencia afrovenezolana para que la tradición no se",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/principal-1-300x199.jpg",
+      "fuente": "Ultimas Noticias",
+      "link": "https://ultimasnoticias.com.ve/cultura/parrandas-de-ocumare-de-la-costa-y-san-agustin-retumbaron-en-la-gan/"
+    },
+    {
+      "titulo": "¡Puro talento! Iván Pérez Rossi estrena disco para parrandear en Navidad",
+      "resumen": "A sus 83 años, el maestro Iván Pérez Rossi nos regala «La Navidad es Tradición», un disco con 16 aguinaldos que son una joya. Acompañado por grandes como Francisco Pacheco y Cheo Hurtado, el fundador ",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/IMG-20230806-WA0037-300x200.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/actualidad/ivan-perez-rossi-lanzo-la-navidad-es-tradicion/"
     },
     {
-      "titulo": "La Sinfónica Municipal de Caracas cerró un 2026 de puro éxito y música",
-      "resumen": "La Orquesta Sinfónica Municipal de Caracas celebró sus 46 años con un balance buenísimo. Bajo la batuta del maestro Daniel Gil, la orquesta logró un año histórico que mezcló la tradición con aires ren",
+      "titulo": "¡De gala! La Sinfónica Municipal de Caracas cierra un 2026 por todo lo alto",
+      "resumen": "La Orquesta Sinfónica Municipal de Caracas celebró sus 46 años con un balance bien positivo. El maestro Sadao Muraki destacó que, bajo la batuta de Daniel Gil, la orquesta ha sabido mezclar la tradici",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/images-3-6-300x199.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/la-osmc-cierra-2026-con-un-balance-positivo-y-solidario/"
-    },
-    {
-      "titulo": "¡A parrandear en Los Caobos! La Feria Conuquera despide el año con todo",
-      "resumen": "Este domingo 20 de diciembre, el Parque Los Caobos se llena de alegría con la edición 137 de la Feria Conuquera. Habrá música, circo y los mejores productos de nuestros productores de Caracas y Mirand",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-3.26.20-PM-300x276.jpg",
-      "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/cultura/feria-conuquera-cierra-el-ano-con-parrandon-navideno/"
     }
   ],
   "tecnologia": [
     {
-      "titulo": "¡Pillados! Dicen que los estudios de videojuegos usan IA pero se hacen los locos",
-      "resumen": "Cliff Bleszinski, el creador de Gears of War, soltó la lengua y aseguró que casi todos los estudios ya usan inteligencia artificial, pero no lo dicen por miedo a que los jugadores se molesten. El vete",
-      "imagen": "https://www.infobae.com/resizer/v2/E7GPXSMC2REYXPXQVEJI3IX3KE.png?auth=c5fbd46f1ba244fda7b2ba2980367de491f7a7e4233bfc25dd21a1fcd874b8ee&smart=true&width=1314&height=730",
+      "titulo": "¡Ojo con el corazón! Nueva IA detecta riesgos cardíacos con 20 años de aviso",
+      "resumen": "Científicos de la Clínica Mayo crearon una inteligencia artificial que analiza ecografías para ver si tu corazón está más viejo de lo que debería. Lo increíble es que este sistema puede avisarte sobre",
+      "imagen": "https://www.infobae.com/resizer/v2/LWVM57U2LVDO7BEPXPF3BME6XI.png?auth=15a2c5b4c49823b428bf5e0bf9dc8a117ac1a53b513f5cac1d56f2977ad2f61c&smart=true&width=2752&height=1536",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/21/creador-de-gears-of-war-asegura-que-casi-todos-los-estudios-ya-usan-ia-pero-no-lo-admiten/"
+      "link": "https://www.infobae.com/salud/ciencia/2026/12/22/crean-un-modelo-de-ia-que-podria-detectar-el-envejecimiento-y-el-riesgo-cardiacos-con-hasta-20-anos-de-anticipacion/"
     },
     {
-      "titulo": "Microsoft pide \"mano dura\" y leyes para controlar la inteligencia artificial",
-      "resumen": "La gente de Microsoft se puso seria y pidió una ley bipartidista en Estados Unidos para regular la IA antes de 2027. La idea es que el gobierno revise las herramientas más potentes antes de que salgan",
-      "imagen": "https://www.infobae.com/resizer/v2/LCHI2VTU2RCYDGL2JGIQPNUVNU.png?auth=baad65f02e8be96d8bf9b6b0ffc74a339bca0ff49a087d70a42e4c11cb278a36&smart=true&width=2752&height=1536",
+      "titulo": "¡Pon tu WhatsApp bien navideño! Activa el modo Saja Boys y Grinch",
+      "resumen": "La gente anda inventando con el modo Navidad en WhatsApp, mezclando a los Saja Boys con el Grinch. No es una opción oficial, pero con Meta AI puedes crear tus propias ilustraciones de los personajes c",
+      "imagen": "https://www.infobae.com/resizer/v2/IKMNU6QJPBGGFGWCTWDHFVKJU4.jpg?auth=d0acbcf58cce17aa7c345b57dfe08c37d86a13594097cf7df99cf0f387e1e0cb&smart=true&width=2048&height=1152",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/21/proponen-una-ley-para-regular-el-despliegue-de-los-modelos-mas-avanzados-de-inteligencia-artificial/"
+      "link": "https://www.infobae.com/tecno/2026/12/22/como-activar-el-modo-navidad-de-los-saja-boys-en-whatsapp-fondos-del-grinch-tonos-y-fotos/"
     },
     {
-      "titulo": "¡A dar \"Fatality\"! Ya puedes bajar gratis el Mortal Kombat clásico en HD",
-      "resumen": "Los fanáticos de la lucha están de fiesta porque salió «Mortal Kombat Platinum», una versión repotenciada del juego de 1992. El estudio Vista Larga Games lanzó este remaster gratuito con gráficos en a",
-      "imagen": "https://www.infobae.com/resizer/v2/3WAH2OW46ZFBXK4LPCZ7UUTOFE.png?auth=77dbfe62061d6a9bec523a6f193b2afff3e2cfc79c7e93ba75904a206a4dbb1a&smart=true&width=1920&height=1080",
+      "titulo": "¡Se está blindando! El búnker millonario de Sam Altman en California",
+      "resumen": "El jefe de OpenAI, Sam Altman, se gastó una millonada fortificando su rancho en Napa. Dicen que invirtió 30 millones de dólares en un búnker con paneles solares y generadores de emergencia por si la c",
+      "imagen": "https://www.infobae.com/resizer/v2/RDIEDPXN2VE4THNLUPEQTFB7P4.png?auth=1fe7c99f9d4d745e3e1b29ba5b2ff0056e1824d046de654b5abc45247fc05b7c&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/21/como-descargar-mortal-kombat-platinum-la-version-hd-del-clasico-juego-de-1992/"
+      "link": "https://www.infobae.com/tecno/2026/12/22/el-bunker-del-fin-del-mundo-de-sam-altman-en-california-que-oculta-la-fortaleza-del-ceo-de-openai/"
     }
   ]
 }
