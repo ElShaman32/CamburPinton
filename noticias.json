@@ -1,50 +1,50 @@
 {
-  "actualizado": "22/12/2026, 06:00 a. m.",
+  "actualizado": "22/12/2026, 12:00 p. m.",
   "motivacional": {
-    "texto": "Mire, mi vale, no se me achicopale que el que nace para martillo del cielo le caen los clavos, pero el que tiene fe y echa pa' lante siempre encuentra su arepa bien rellena. ¡A echarle pichón que el s",
+    "texto": "Acuérdate, mi llave: el que nace para martillo, del cielo le caen los clavos, pero el que nace con buena vibra, ¡hasta el café le sale espumoso! Pa' lante es pa' allá, que el sol sale para todos.",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡Paliza en Maracay! Tigres le dieron hasta con el tobo a los Leones",
-      "resumen": "Los Tigres de Aragua se ensañaron con el Caracas en el José Pérez Colmenares, ganando 10-3. David Rodríguez sacó la bola y Ezequiel Tovar estuvo intratable con el madero, impulsando tres rayitas. Con ",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo_20261221_231731_0000-300x225.webp",
+      "titulo": "¡Alí Castillo es el nuevo papá de los hits en el Zulia!",
+      "resumen": "¡Qué molleja, primo! Alí Castillo se metió en la historia de las Águilas del Zulia al soltar su hit 733, rompiendo el récord que Leonel Carrión aguantó por 39 años. Con un doble clave, ayudó a los rap",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Ali-Castillo-1-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/tigres-propino-paliza-a-leones-y-se-afianza-en-puestos-de-round-robin/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/ali-castillo-derribo-el-record-de-leonel-carrion-con-el-zulia/"
     },
     {
-      "titulo": "¡Bravos se la puso difícil a Cardenales! Victoria sufrida en Barquisimeto",
-      "resumen": "En un juego no apto para cardíacos, los Bravos de Margarita vencieron 7-6 a los Cardenales de Lara. El héroe de la jornada fue José Herrera, quien se fue de 4-4 y se mandó un jonrón de piernas en el n",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo_20261221_225358_0000-300x225.webp",
+      "titulo": "Los Nuggets le dieron hasta con el tobo a los Clippers",
+      "resumen": "Denver no tuvo compasión y aplastó 126-88 a los Clippers. La estrella fue Rui Hachimura, que se mandó 23 puntos contra su exequipo apenas llegando del cambio. Nikola Jokic no se quedó atrás con su dob",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Rui-Hachimura-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/bravos-vencio-a-cardenales-en-barquisimeto/"
+      "link": "https://www.liderendeportes.com/basketball/nba/nuggets-aplastan-a-los-clippers-en-el-regreso-de-rui-hachimura/"
     },
     {
-      "titulo": "¡A descansar, muchacho! Spurs le dan libre a Wembanyama ante los Bucks",
-      "resumen": "Los Spurs de San Antonio decidieron darle un respiro a su estrella Victor Wembanyama para el choque contra Milwaukee. El espigado jugador, que es una máquina de hacer puntos y recoger rebotes, se perd",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/AP26305129066325-300x200.jpg",
+      "titulo": "¡Doncic anda encendido! Los Lakers le ganaron por un pelito a los Pacers",
+      "resumen": "Luka Doncic se echó el equipo al hombro con 39 puntos para que los Lakers vencieran 109-108 a Indiana. Fue un juego de infarto donde Walker Kessler también brilló con 20 rebotes. Con esta victoria, lo",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Luka-Doncic-300x225.webp",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/basketball/nba/spurs-dieron-descanso-a-wembanyama/"
+      "link": "https://www.liderendeportes.com/basketball/nba/lakers-se-imponen-a-los-pacers-con-gran-actuacion-de-doncic/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡Parranda de la buena! Ocumare y San Agustín pusieron a bailar a la GAN",
-      "resumen": "La Galería de Arte Nacional se llenó de sabor con las parrandas de Ocumare de la Costa y San Agustín. Entre tambores y aguinaldos, celebraron nuestra esencia afrovenezolana para que la tradición no se",
+      "titulo": "¡Pura sabrosura! Ocumare y San Agustín pusieron a bailar a la GAN",
+      "resumen": "Las parrandas de Ocumare de la Costa y San Agustín armaron un parrandón navideño en la Galería de Arte Nacional. Con todo el sabor afro, Los Tradicionales de San Agustín recordaron que nuestros aguina",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/principal-1-300x199.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/parrandas-de-ocumare-de-la-costa-y-san-agustin-retumbaron-en-la-gan/"
     },
     {
-      "titulo": "¡Puro talento! Iván Pérez Rossi estrena disco para parrandear en Navidad",
-      "resumen": "A sus 83 años, el maestro Iván Pérez Rossi nos regala «La Navidad es Tradición», un disco con 16 aguinaldos que son una joya. Acompañado por grandes como Francisco Pacheco y Cheo Hurtado, el fundador ",
+      "titulo": "Iván Pérez Rossi nos regala un nuevo disco para estas navidades",
+      "resumen": "A sus 83 años, el maestro Iván Pérez Rossi, alma de Serenata Guayanesa, lanzó «La Navidad es Tradición». El disco trae 16 aguinaldos sabrositos con invitados de lujo como Francisco Pacheco y Cheo Hurt",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/IMG-20230806-WA0037-300x200.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/actualidad/ivan-perez-rossi-lanzo-la-navidad-es-tradicion/"
     },
     {
-      "titulo": "¡De gala! La Sinfónica Municipal de Caracas cierra un 2026 por todo lo alto",
-      "resumen": "La Orquesta Sinfónica Municipal de Caracas celebró sus 46 años con un balance bien positivo. El maestro Sadao Muraki destacó que, bajo la batuta de Daniel Gil, la orquesta ha sabido mezclar la tradici",
+      "titulo": "La Sinfónica Municipal de Caracas cerró el año con broche de oro",
+      "resumen": "La OSMC celebró sus 46 años con un balance bien positivo de este 2026. Bajo la batuta del maestro Daniel Gil y la presidencia de Sadao Muraki, la orquesta demostró que sigue siendo un pilar de nuestra",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/images-3-6-300x199.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/la-osmc-cierra-2026-con-un-balance-positivo-y-solidario/"
@@ -52,25 +52,25 @@
   ],
   "tecnologia": [
     {
-      "titulo": "¡Ojo con el corazón! Nueva IA detecta riesgos cardíacos con 20 años de aviso",
-      "resumen": "Científicos de la Clínica Mayo crearon una inteligencia artificial que analiza ecografías para ver si tu corazón está más viejo de lo que debería. Lo increíble es que este sistema puede avisarte sobre",
-      "imagen": "https://www.infobae.com/resizer/v2/LWVM57U2LVDO7BEPXPF3BME6XI.png?auth=15a2c5b4c49823b428bf5e0bf9dc8a117ac1a53b513f5cac1d56f2977ad2f61c&smart=true&width=2752&height=1536",
+      "titulo": "¡Se cayó el sistema! Xbox Live dejó a los gamers colgados con el GTA 6",
+      "resumen": "Tremendo dolor de cabeza pasaron los jugadores este martes porque Xbox Live se cayó a nivel mundial. Justo cuando todo el mundo quería darle al GTA 6, Microsoft reportó fallas para iniciar sesión en c",
+      "imagen": "https://www.infobae.com/resizer/v2/RTPTPVEEIJEDZLZJMMHVXP3QPM.jpg?auth=8cdef7563d0c8c9677788d387fd228af41e16046cab4c0d0b00ac06a766d9158&smart=true&width=1920&height=1280",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/salud/ciencia/2026/12/22/crean-un-modelo-de-ia-que-podria-detectar-el-envejecimiento-y-el-riesgo-cardiacos-con-hasta-20-anos-de-anticipacion/"
+      "link": "https://www.infobae.com/tecno/2026/12/22/xbox-live-se-cae-hoy-y-en-pleno-pico-de-jugadores-de-gta-6-que-dice-microsoft/"
     },
     {
-      "titulo": "¡Pon tu WhatsApp bien navideño! Activa el modo Saja Boys y Grinch",
-      "resumen": "La gente anda inventando con el modo Navidad en WhatsApp, mezclando a los Saja Boys con el Grinch. No es una opción oficial, pero con Meta AI puedes crear tus propias ilustraciones de los personajes c",
-      "imagen": "https://www.infobae.com/resizer/v2/IKMNU6QJPBGGFGWCTWDHFVKJU4.jpg?auth=d0acbcf58cce17aa7c345b57dfe08c37d86a13594097cf7df99cf0f387e1e0cb&smart=true&width=2048&height=1152",
+      "titulo": "¡Pilas con los estafadores! Google lanza IA para proteger tu Android",
+      "resumen": "Google se puso las pilas y sacó una inteligencia artificial que detecta llamadas y mensajes tramposos en tu teléfono. Como ahora hay tanto pillo suelto mandando mensajes falsos, este sistema analiza c",
+      "imagen": "https://www.infobae.com/resizer/v2/4D2AY6HND5G3TC7S5437LJ4BGY.png?auth=4aa8ae768363a6e4a4454a6c12f96b7a2a40d7f786be2f2abc9b2aa8ac2ef85b&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/22/como-activar-el-modo-navidad-de-los-saja-boys-en-whatsapp-fondos-del-grinch-tonos-y-fotos/"
+      "link": "https://www.infobae.com/tecno/2026/12/22/como-funciona-la-ia-de-google-que-identifica-y-ayuda-a-evitar-estafas-en-android/"
     },
     {
-      "titulo": "¡Se está blindando! El búnker millonario de Sam Altman en California",
-      "resumen": "El jefe de OpenAI, Sam Altman, se gastó una millonada fortificando su rancho en Napa. Dicen que invirtió 30 millones de dólares en un búnker con paneles solares y generadores de emergencia por si la c",
-      "imagen": "https://www.infobae.com/resizer/v2/RDIEDPXN2VE4THNLUPEQTFB7P4.png?auth=1fe7c99f9d4d745e3e1b29ba5b2ff0056e1824d046de654b5abc45247fc05b7c&smart=true&width=1920&height=1080",
+      "titulo": "¡Tremendo avance! Prueban terapia de una sola dosis contra la diabetes",
+      "resumen": "Una mujer en Toronto hizo historia al recibir la primera terapia génica de una sola inyección para tratar la diabetes tipo 1. El tratamiento, llamado KRIYA.288, busca que los músculos ayuden a procesa",
+      "imagen": "https://www.infobae.com/resizer/v2/47CYM6EZIRFGDC6AZGITJGOFGA.png?auth=6ae1931d678766182faa989a37ea35693d45d966afb6aa0a67367f6fc6a2d972&smart=true&width=2752&height=1536",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/22/el-bunker-del-fin-del-mundo-de-sam-altman-en-california-que-oculta-la-fortaleza-del-ceo-de-openai/"
+      "link": "https://www.infobae.com/salud/ciencia/2026/12/22/una-mujer-recibio-la-primera-terapia-genica-de-dosis-unica-contra-la-diabetes-tipo-1-en-un-ensayo-clinico/"
     }
   ]
 }
