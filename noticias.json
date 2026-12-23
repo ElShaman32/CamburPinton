@@ -1,76 +1,76 @@
 {
-  "actualizado": "23/12/2026, 06:02 a. m.",
+  "actualizado": "23/12/2026, 05:03 p. m.",
   "motivacional": {
-    "texto": "¡Epa, mi gente! Recuerden que el que madruga, Dios lo ayuda, pero el que le pone sabor a la vida, ¡goza más! No dejes que nadie te quite el tumbao, que para atrás ni para agarrar impulso.",
+    "texto": "¡Epa, mi pana! Acuérdate que el que madruga, Dios lo ayuda, pero el que le echa pichón con alegría y una buena arepa en el cuerpo, ¡no lo para nadie! ¡Pa' lante es pa' allá!",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡A agarrar mínimo! Curry y sus panas descansan para el próximo round",
-      "resumen": "Los Warriors de Golden State decidieron darle un respiro a sus caballos Stephen Curry, Draymond Green y Al Horford. Se quedaron en la banca contra los Mavericks para guardar energías pal' juego contra",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2025/11/Diseno-sin-titulo-33-300x225.jpg",
+      "titulo": "¡Ponzio se queda en River! El 'León' renovó su contrato hasta el 2028",
+      "resumen": "¡Epa, mi gente futbolera! El club millonario confirmó que Leonardo Ponzio seguirá al mando de River Plate por un buen rato más. El estratega firmó hasta finales de 2028 y no viene solo, pues lo acompa",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Leonardo-Ponzio-300x225-1.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/basketball/nba/stephen-curry-draymond-green-y-al-horford-recibieron-descanso/"
+      "link": "https://www.liderendeportes.com/futbol/suramericano/leonardo-ponzio-seguira-al-mando-de-river-plate/"
     },
     {
-      "titulo": "¡Estrellas Orientales prendieron la fiesta y cerraron la serie con todo!",
-      "resumen": "Las Estrellas Orientales terminaron la ronda regular en Dominicana mandando, tras ganarle 7-4 a los Gigantes del Cibao. Con este triunfo llegaron a las 30 victorias. Lo más fino fue el debut de Néstor",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo_20261222_233158_0000-1-300x225.webp",
+      "titulo": "¡Hay Marc Bernal para rato! El chamo renovó con el Barça hasta el 2031",
+      "resumen": "El FC Barcelona amarró a su joyita, Marc Bernal, con un contrato largo que llega hasta el 2031. El chamo de La Masia se ha vuelto una pieza fija en el esquema de Hansi Flick y en el club están saltand",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Marc-Bernal-300x225-1.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/pelota-caribe/las-estrellas-cerraron-la-serie-regular-con-victoria-sobre-los-gigantes/"
+      "link": "https://www.liderendeportes.com/futbol/marc-bernal-renueva-con-el-barcelona-hasta-2031/"
     },
     {
-      "titulo": "¡Tiburones dejaron fríos a los Leones en el terreno!",
-      "resumen": "¡Qué final, señores! La Guaira le sacó el juego del bolsillo al Caracas ganando 5-4. Los Tiburones remontaron con un triple de Barrosa y un elevado de Areinamo para empatar. Al final, Gabriel Arias pe",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/20261222_232314_0000-300x225.webp",
+      "titulo": "¡Terremoto en Milwaukee! Los Bucks botan a Jon Horst tras sanción de la NBA",
+      "resumen": "A Jon Horst le dieron 'fuchi' en los Bucks de Milwaukee luego de que la NBA lo suspendiera por andar haciendo jugadas raras para evadir el tope salarial. El lío, que involucra la contratación de Gary ",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Jon-Horst-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/la-guaira-dejo-en-el-terreno-al-caracas-y-se-mantiene-en-batalla-por-la-clasificacion/"
+      "link": "https://www.liderendeportes.com/basketball/nba/bucks-despiden-a-jon-horst-tras-sancion-historica-de-la-nba/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡Puro orgullo! El Balcón de Bolívar en Falcón ahora es tremendo museo",
-      "resumen": "En Casigua, estado Falcón, se botaron con la restauración del Balcón de Bolívar. Ahora este espacio patrimonial abre sus puertas como museo y centro cultural para celebrar los 200 años del paso del Li",
+      "titulo": "¡Se prendió la fiesta en Yaracuy! Chivacoa dio el grito de Carnaval 2027",
+      "resumen": "¡A sacar los disfraces! En Chivacoa ya se siente el sabor de los 41° Carnavales Turísticos. El Bulevar de la Plaza Bolívar se llenó de alegría con el primer grito que arranca oficialmente la rumba en ",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/1-Inician-las-fiestas-carnestolendas-en-Yaracuy-con-el-grito-de-Carnaval-300x225.jpeg",
+      "fuente": "Ultimas Noticias",
+      "link": "https://ultimasnoticias.com.ve/yaracuy/yaracuy-da-el-grito-de-los-41-carnavales-turisticos-chivacoa-2027/"
+    },
+    {
+      "titulo": "¡Puro orgullo! Reabren el Balcón de Bolívar en Falcón como museo comunitario",
+      "resumen": "En Casigua, estado Falcón, se pusieron las pilas y restauraron el histórico Balcón de Bolívar. Ahora este espacio funciona como museo y centro cultural para celebrar los 200 años del paso del Libertad",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/balcon1-300x170.png",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/falcon/reabren-el-balcon-de-bolivar-en-casigua-como-museo/"
     },
     {
-      "titulo": "¡Parranda de la buena! Ocumare y San Agustín pusieron a bailar a la GAN",
-      "resumen": "La Galería de Arte Nacional se llenó de sabor con las parrandas de Ocumare de la Costa y San Agustín. Entre tambores y aguinaldos, celebraron la Navidad defendiendo nuestras raíces afrovenezolanas. Ta",
+      "titulo": "¡Retumbaron los cueros! Parrandas de Ocumare y San Agustín encendieron la GAN",
+      "resumen": "La Galería de Arte Nacional se llenó de puro sabor venezolano con las parrandas de Ocumare de la Costa y San Agustín. Entre aguinaldos y música afro, celebraron la Navidad para que nuestras tradicione",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/principal-1-300x199.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/parrandas-de-ocumare-de-la-costa-y-san-agustin-retumbaron-en-la-gan/"
-    },
-    {
-      "titulo": "¡Maestro de maestros! Iván Pérez Rossi estrena disco navideño a sus 83 años",
-      "resumen": "El gran Iván Pérez Rossi, alma de Serenata Guayanesa, nos regaló «La Navidad es Tradición». Son 16 aguinaldos nuevos y recopilaciones que huelen a hallaca y alegría. El disco cuenta con invitados de l",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/IMG-20230806-WA0037-300x200.jpg",
-      "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/actualidad/ivan-perez-rossi-lanzo-la-navidad-es-tradicion/"
     }
   ],
   "tecnologia": [
     {
-      "titulo": "¡Cosas de locos! Científicos usan luz para guiar el crecimiento de las células",
-      "resumen": "Investigadores de Pensilvania lograron algo que parece de película: usar luz y microceldas para decirle a las células hacia dónde crecer. Antes necesitaban cables y aparatos grandísimos, pero ahora co",
-      "imagen": "https://www.infobae.com/resizer/v2/NQ6PYUS2I5FWZDNMN3SX75BNQE.png?auth=9d7fcfdfae23ee5b666138db86b24f3b8804d074f8625ab80a18dc4324e506f8&smart=true&width=2752&height=1536",
+      "titulo": "¡Justicia para los trabajadores! Prohíben botar gente por culpa de la IA",
+      "resumen": "Un tribunal en Pekín le paró el trote a una empresa que botó a una ingeniera porque supuestamente la Inteligencia Artificial hacía su trabajo obsoleto. Los jueces dijeron clarito que las compañías no ",
+      "imagen": "https://www.infobae.com/resizer/v2/UU4E4DT665CVLNFJCES7C4GYSY.png?auth=54828204eb9d7ddf199d20e4001b13184c2e86720740380a7627ccfa74ad51fe&smart=true&width=2752&height=1536",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/23/la-luz-como-bisturi-cientificos-lograron-que-las-celulas-crezcan-en-la-direccion-que-ellos-eligen/"
+      "link": "https://www.infobae.com/tecno/2026/12/23/un-tribunal-de-pekin-declaro-ilegal-despedir-a-una-empleada-por-la-llegada-de-la-ia-a-su-empresa/"
     },
     {
-      "titulo": "¡Adiós al GPS! El MIT inventa un sensor que se guía por el magnetismo",
-      "resumen": "Científicos del MIT crearon un sensor cuántico de diamante que permite a los aviones navegar sin necesidad de GPS, usando solo el campo magnético de la Tierra. Esta tecnología, que ya se está probando",
-      "imagen": "https://www.infobae.com/resizer/v2/KUTVXS3VCRALRAN3XRFY5UULPM.jpg?auth=6801faef9339e2a3ad5083392f48255eb9e6cc1875fa50bfb91c0af5c9aa305b&smart=true&width=1920&height=1080",
+      "titulo": "¡Adiós a una leyenda! Disfruta las mejores pelis de Clint Eastwood en streaming",
+      "resumen": "Tras la partida del gran Clint Eastwood a sus 96 años, todo el mundo anda buscando sus clásicos. Desde los westerns de pistoleros rudos hasta sus dramas como director, su legado está disponible en las",
+      "imagen": "https://www.infobae.com/resizer/v2/KB2JG22B4FG4ZP5IVZCWG2G5YA.jpg?auth=b0fbc534b3eb1c0a01b3b511a4c571ab4d2454872fe2ad28de5686224f341139&smart=true&width=1600&height=900",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/23/vuelos-seguros-sin-gps-como-funciona-el-sensor-desarrollado-por-el-mit-que-mide-el-magnetismo-de-la-tierra/"
+      "link": "https://www.infobae.com/tecno/2026/12/23/cuales-son-las-peliculas-mas-famosas-de-clint-eastwood-disponibles-por-streaming/"
     },
     {
-      "titulo": "¿Se saltan el 19? Apple vendría con todo para el iPhone 20",
-      "resumen": "Dicen por ahí que Apple se va a saltar el iPhone 19 en 2027 para lanzar directamente el iPhone 20. La idea es celebrar por todo lo alto las dos décadas de su teléfono estrella, tal como hicieron con e",
-      "imagen": "https://www.infobae.com/resizer/v2/Y2BVSVO44VEKXGHMHJYFWXSGO4.png?auth=3898b6fb2b9eae404519dff3aacdb87a56a95c28e4dce754d07399000005a7f0&smart=true&width=1920&height=1080",
+      "titulo": "¡Guerra avisada no mata soldado! Robos de criptos rompieron récord en 2026",
+      "resumen": "La cosa está ruda en el mundo digital: en 2026 se robaron más de 10 mil millones de dólares en criptomonedas, ¡el doble que el año pasado! Según Chainalysis, los hackers de Corea del Norte se llevaron",
+      "imagen": "https://www.infobae.com/resizer/v2/YE5DKABTPNBAPEB6FLS4VPAOD4.JPG?auth=a682ac12fa6f3a39681d9d3850404d61778723ed09b82d1e7ed6f7c9907e0907&smart=true&width=4641&height=3094",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/23/el-iphone-19-no-llegaria-en-2027-por-que-apple-podria-saltarse-una-generacion/"
+      "link": "https://www.infobae.com/tecno/2026/12/23/record-de-robos-de-criptomonedas-en-2026-mas-de-usd-10000-millones/"
     }
   ]
 }
