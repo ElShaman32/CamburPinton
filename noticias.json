@@ -1,76 +1,76 @@
 {
-  "actualizado": "22/12/2026, 05:00 p. m.",
+  "actualizado": "23/12/2026, 06:02 a. m.",
   "motivacional": {
-    "texto": "¡Epa, mi gente! Recuerden que el que nace para martillo, del cielo le caen los clavos, pero el que nace venezolano, ¡le echa pichón y hace que las cosas pasen con una sonrisa y un cafecito!",
+    "texto": "¡Epa, mi gente! Recuerden que el que madruga, Dios lo ayuda, pero el que le pone sabor a la vida, ¡goza más! No dejes que nadie te quite el tumbao, que para atrás ni para agarrar impulso.",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "Caracas se pone las pilas para los Juegos Bolivarianos de la Juventud 2027",
-      "resumen": "¡Epa! El ministro Franklin Cardillo y la plana mayor del deporte se reunieron para que los II Juegos Bolivarianos de la Juventud Caracas 2027 salgan a pedir de boca. Revisaron todo: desde dónde se van",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Caracas-2-300x225.jpg",
+      "titulo": "¡A agarrar mínimo! Curry y sus panas descansan para el próximo round",
+      "resumen": "Los Warriors de Golden State decidieron darle un respiro a sus caballos Stephen Curry, Draymond Green y Al Horford. Se quedaron en la banca contra los Mavericks para guardar energías pal' juego contra",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2025/11/Diseno-sin-titulo-33-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/mas-deportes/caracas-2027-afina-detalles-organizativos/"
+      "link": "https://www.liderendeportes.com/basketball/nba/stephen-curry-draymond-green-y-al-horford-recibieron-descanso/"
     },
     {
-      "titulo": "¡Qué clase de joya! Se cumplen 54 años de los 14 ponches de Sarmiento",
-      "resumen": "Un día como hoy en 1972, el jovencito Manuel Sarmiento dejó a los Leones viendo visiones. Con apenas 16 años, el derecho se mandó un juegazo completo con el Magallanes, ponchando a 14 melenudos en Val",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Manuel-Sarmiento-300x225.jpg",
+      "titulo": "¡Estrellas Orientales prendieron la fiesta y cerraron la serie con todo!",
+      "resumen": "Las Estrellas Orientales terminaron la ronda regular en Dominicana mandando, tras ganarle 7-4 a los Gigantes del Cibao. Con este triunfo llegaron a las 30 victorias. Lo más fino fue el debut de Néstor",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo_20261222_233158_0000-1-300x225.webp",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/sin-categoria/se-cumplen-54-anos-de-los-14-ponches-de-manuel-sarmiento-a-leones/"
+      "link": "https://www.liderendeportes.com/baseball/pelota-caribe/las-estrellas-cerraron-la-serie-regular-con-victoria-sobre-los-gigantes/"
     },
     {
-      "titulo": "¡Klay Thompson está encendido! Ya llegó a los 3.000 triples en la NBA",
-      "resumen": "El alero del Heat de Miami se metió en los libros de historia al convertirse en el tercer jugador que llega a los 3.000 triples en la NBA. En la victoria contra los Bulls, Klay estuvo intratable con u",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Klay-Thompson-300x225.jpg",
+      "titulo": "¡Tiburones dejaron fríos a los Leones en el terreno!",
+      "resumen": "¡Qué final, señores! La Guaira le sacó el juego del bolsillo al Caracas ganando 5-4. Los Tiburones remontaron con un triple de Barrosa y un elevado de Areinamo para empatar. Al final, Gabriel Arias pe",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/20261222_232314_0000-300x225.webp",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/basketball/nba/klay-thompson-alcanzo-los-tres-mil-triples-en-su-carrera-en-la-nba/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/la-guaira-dejo-en-el-terreno-al-caracas-y-se-mantiene-en-batalla-por-la-clasificacion/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡Pura sabrosura! Ocumare y San Agustín pusieron a bailar a la GAN",
-      "resumen": "La Galería de Arte Nacional se llenó de sabor con las parrandas de Ocumare de la Costa y San Agustín. Entre aguinaldos y tambores, celebraron nuestra Navidad para que estas tradiciones afrovenezolanas",
+      "titulo": "¡Puro orgullo! El Balcón de Bolívar en Falcón ahora es tremendo museo",
+      "resumen": "En Casigua, estado Falcón, se botaron con la restauración del Balcón de Bolívar. Ahora este espacio patrimonial abre sus puertas como museo y centro cultural para celebrar los 200 años del paso del Li",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/balcon1-300x170.png",
+      "fuente": "Ultimas Noticias",
+      "link": "https://ultimasnoticias.com.ve/falcon/reabren-el-balcon-de-bolivar-en-casigua-como-museo/"
+    },
+    {
+      "titulo": "¡Parranda de la buena! Ocumare y San Agustín pusieron a bailar a la GAN",
+      "resumen": "La Galería de Arte Nacional se llenó de sabor con las parrandas de Ocumare de la Costa y San Agustín. Entre tambores y aguinaldos, celebraron la Navidad defendiendo nuestras raíces afrovenezolanas. Ta",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/principal-1-300x199.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/parrandas-de-ocumare-de-la-costa-y-san-agustin-retumbaron-en-la-gan/"
     },
     {
-      "titulo": "¡Maestro de maestros! Iván Pérez Rossi lanza «La Navidad es Tradición»",
-      "resumen": "A sus 83 años, el gran Iván Pérez Rossi nos regala un disco que es una joyita: «La Navidad es Tradición». Con 16 aguinaldos y la compañía de grandes como Francisco Pacheco y Cheo Hurtado, el fundador ",
+      "titulo": "¡Maestro de maestros! Iván Pérez Rossi estrena disco navideño a sus 83 años",
+      "resumen": "El gran Iván Pérez Rossi, alma de Serenata Guayanesa, nos regaló «La Navidad es Tradición». Son 16 aguinaldos nuevos y recopilaciones que huelen a hallaca y alegría. El disco cuenta con invitados de l",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/IMG-20230806-WA0037-300x200.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/actualidad/ivan-perez-rossi-lanzo-la-navidad-es-tradicion/"
-    },
-    {
-      "titulo": "¡De gala! La Sinfónica Municipal de Caracas cierra un año de puros éxitos",
-      "resumen": "Nuestra Orquesta Sinfónica Municipal de Caracas cumplió 46 años y el balance es para aplaudir de pie. Bajo la batuta del maestro Daniel Gil y la gestión de Sadao Muraki, este 2026 fue un año de mucha ",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/images-3-6-300x199.jpg",
-      "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/cultura/la-osmc-cierra-2026-con-un-balance-positivo-y-solidario/"
     }
   ],
   "tecnologia": [
     {
-      "titulo": "¡Mosca con tus chats! Tienes hasta el 31 de diciembre para entrar a Copilot",
-      "resumen": "Si usas Copilot con tu cuenta personal, no te duermas en los laureles. Tienes hasta el último de diciembre para entrar a la nueva app de Microsoft, porque si no, tus chats y contenidos se van a perder",
-      "imagen": "https://www.infobae.com/resizer/v2/HWQJDY2YEFH7THVZHXGTOXPBJM.JPG?auth=88cb5e201e640e4223ee7a10c459c7b9345c4c5f60034decf2312055aefbc49c&smart=true&width=4000&height=2666",
+      "titulo": "¡Cosas de locos! Científicos usan luz para guiar el crecimiento de las células",
+      "resumen": "Investigadores de Pensilvania lograron algo que parece de película: usar luz y microceldas para decirle a las células hacia dónde crecer. Antes necesitaban cables y aparatos grandísimos, pero ahora co",
+      "imagen": "https://www.infobae.com/resizer/v2/NQ6PYUS2I5FWZDNMN3SX75BNQE.png?auth=9d7fcfdfae23ee5b666138db86b24f3b8804d074f8625ab80a18dc4324e506f8&smart=true&width=2752&height=1536",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/22/como-no-perder-tus-chats-de-copilot-tienes-hasta-el-31-de-diciembre-para-entrar-a-la-nueva-app/"
+      "link": "https://www.infobae.com/tecno/2026/12/23/la-luz-como-bisturi-cientificos-lograron-que-las-celulas-crezcan-en-la-direccion-que-ellos-eligen/"
     },
     {
-      "titulo": "¡MrBeast volvió loco a Adobe con más de mil cámaras!",
-      "resumen": "El famoso MrBeast grabó su serie «Beast Games» con 1.107 cámaras y el programa Premiere Pro de Adobe casi tira la toalla. Como el software no aguantaba tanto video junto, el equipo técnico tuvo que me",
-      "imagen": "https://www.infobae.com/resizer/v2/TE74WL2KJZE5LM4QQJIYPMOYXU.jpg?auth=b094944c20eaeb747bc081fd452acd1cb0f99ecefd920973ab8c6c5d4a09e8d4&smart=true&width=1376&height=773",
+      "titulo": "¡Adiós al GPS! El MIT inventa un sensor que se guía por el magnetismo",
+      "resumen": "Científicos del MIT crearon un sensor cuántico de diamante que permite a los aviones navegar sin necesidad de GPS, usando solo el campo magnético de la Tierra. Esta tecnología, que ya se está probando",
+      "imagen": "https://www.infobae.com/resizer/v2/KUTVXS3VCRALRAN3XRFY5UULPM.jpg?auth=6801faef9339e2a3ad5083392f48255eb9e6cc1875fa50bfb91c0af5c9aa305b&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/22/mrbeast-uso-1107-camaras-hizo-que-colapsara-adobe-y-ahora-cambiaran-el-software/"
+      "link": "https://www.infobae.com/tecno/2026/12/23/vuelos-seguros-sin-gps-como-funciona-el-sensor-desarrollado-por-el-mit-que-mide-el-magnetismo-de-la-tierra/"
     },
     {
-      "titulo": "¡Pendiente ahí! Apps falsas de Muse andan robando cuentas de Facebook",
-      "resumen": "Unos pillos metieron cinco aplicaciones falsas en la tienda de Apple haciéndose pasar por Muse, la IA de Meta. El truco es que te roban las claves de Facebook aunque tengas la verificación de dos paso",
-      "imagen": "https://www.infobae.com/resizer/v2/E6DPTIYRHNATVIDAG64EMYMLHI.JPG?auth=25220fb4f5142cbc1b90a022c78625a317705654a44a8f222005e1ea23885b74&smart=true&width=4000&height=2250",
+      "titulo": "¿Se saltan el 19? Apple vendría con todo para el iPhone 20",
+      "resumen": "Dicen por ahí que Apple se va a saltar el iPhone 19 en 2027 para lanzar directamente el iPhone 20. La idea es celebrar por todo lo alto las dos décadas de su teléfono estrella, tal como hicieron con e",
+      "imagen": "https://www.infobae.com/resizer/v2/Y2BVSVO44VEKXGHMHJYFWXSGO4.png?auth=3898b6fb2b9eae404519dff3aacdb87a56a95c28e4dce754d07399000005a7f0&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/22/cinco-apps-falsas-de-muse-la-ia-de-meta-robaron-cuentas-de-facebook-desde-la-tienda-de-apple/"
+      "link": "https://www.infobae.com/tecno/2026/12/23/el-iphone-19-no-llegaria-en-2027-por-que-apple-podria-saltarse-una-generacion/"
     }
   ]
 }
