@@ -1,76 +1,76 @@
 {
-  "actualizado": "23/12/2026, 05:03 p. m.",
+  "actualizado": "24/12/2026, 06:00 a. m.",
   "motivacional": {
-    "texto": "¡Epa, mi pana! Acuérdate que el que madruga, Dios lo ayuda, pero el que le echa pichón con alegría y una buena arepa en el cuerpo, ¡no lo para nadie! ¡Pa' lante es pa' allá!",
+    "texto": "Acuérdate, mi pana, que el que madruga coge agua clara, pero el que le echa pichón con una sonrisa, ¡se lleva el botín completo y hasta la ñapa!",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡Ponzio se queda en River! El 'León' renovó su contrato hasta el 2028",
-      "resumen": "¡Epa, mi gente futbolera! El club millonario confirmó que Leonardo Ponzio seguirá al mando de River Plate por un buen rato más. El estratega firmó hasta finales de 2028 y no viene solo, pues lo acompa",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Leonardo-Ponzio-300x225-1.jpg",
+      "titulo": "¡Tremenda tunda! Atlanta le dio hasta con el tobo a Detroit",
+      "resumen": "Los Hawks de Atlanta se lucieron en su casa y dejaron a los Pistons de Detroit viendo pajaritos con un marcador de 129 a 102. El protagonista de la noche fue Luguentz Dort, quien se mandó 27 puntos y ",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/20261223_230211_0000-300x225.webp",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/futbol/suramericano/leonardo-ponzio-seguira-al-mando-de-river-plate/"
+      "link": "https://www.liderendeportes.com/basketball/nba/atlanta-aplasto-a-detroit/"
     },
     {
-      "titulo": "¡Hay Marc Bernal para rato! El chamo renovó con el Barça hasta el 2031",
-      "resumen": "El FC Barcelona amarró a su joyita, Marc Bernal, con un contrato largo que llega hasta el 2031. El chamo de La Masia se ha vuelto una pieza fija en el esquema de Hansi Flick y en el club están saltand",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Marc-Bernal-300x225-1.jpg",
+      "titulo": "Anthony Davis está 'en la reserva' por fuertes dolores en la espalda",
+      "resumen": "Malas noticias para los Wizards de Washington, pues su estrella Anthony Davis se queda fuera del juego contra los Cavaliers de Cleveland por unas molestias en la espalda que lo tienen a mal traer. Es ",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/10/20261021_220733_0000-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/futbol/marc-bernal-renueva-con-el-barcelona-hasta-2031/"
+      "link": "https://www.liderendeportes.com/basketball/nba/molestias-en-la-espalda-alejan-a-anthony-davis-del-tabloncillo/"
     },
     {
-      "titulo": "¡Terremoto en Milwaukee! Los Bucks botan a Jon Horst tras sanción de la NBA",
-      "resumen": "A Jon Horst le dieron 'fuchi' en los Bucks de Milwaukee luego de que la NBA lo suspendiera por andar haciendo jugadas raras para evadir el tope salarial. El lío, que involucra la contratación de Gary ",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Jon-Horst-300x225.jpg",
+      "titulo": "Abraham Toro busca su puesto en el 'Big Show' con los Dodgers",
+      "resumen": "El utility Abraham Toro no se rinde y pactó un contrato de ligas menores con los Dodgers de Los Ángeles, buscando ganarse un cupo para la temporada 2027. El canadiense, que viene de darle duro a la bo",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo_20261223_192654_0000-300x225.webp",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/basketball/nba/bucks-despiden-a-jon-horst-tras-sancion-historica-de-la-nba/"
+      "link": "https://www.liderendeportes.com/baseball/baseball-grandes-ligas/abraham-toro-intentara-regresar-a-las-grandes-ligas-con-los-dodgers/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡Se prendió la fiesta en Yaracuy! Chivacoa dio el grito de Carnaval 2027",
-      "resumen": "¡A sacar los disfraces! En Chivacoa ya se siente el sabor de los 41° Carnavales Turísticos. El Bulevar de la Plaza Bolívar se llenó de alegría con el primer grito que arranca oficialmente la rumba en ",
+      "titulo": "¡Puro sentimiento andino! El pesebre sigue mandando en Mérida",
+      "resumen": "En Mérida y Trujillo la Navidad se vive con todo, y la familia Lobo Moreno es ejemplo de eso, manteniendo viva la tradición del pesebre por 42 años seguidos. En el hogar de doña Tilsa y don Germán, en",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/1002174562-300x132.jpg",
+      "fuente": "Ultimas Noticias",
+      "link": "https://ultimasnoticias.com.ve/pulso-regional/meridenos-y-trujillanos-mantienen-viva-la-tradicion-del-pesebre-andino/"
+    },
+    {
+      "titulo": "¡Se prendió la rumba! Chivacoa ya dio el grito de Carnaval",
+      "resumen": "Yaracuy se puso sus mejores galas para dar el primer grito de los Carnavales Turísticos de Chivacoa 2027, que ya van por su edición número 41. La Plaza Bolívar se llenó de alegría y música para arranc",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/1-Inician-las-fiestas-carnestolendas-en-Yaracuy-con-el-grito-de-Carnaval-300x225.jpeg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/yaracuy/yaracuy-da-el-grito-de-los-41-carnavales-turisticos-chivacoa-2027/"
     },
     {
-      "titulo": "¡Puro orgullo! Reabren el Balcón de Bolívar en Falcón como museo comunitario",
-      "resumen": "En Casigua, estado Falcón, se pusieron las pilas y restauraron el histórico Balcón de Bolívar. Ahora este espacio funciona como museo y centro cultural para celebrar los 200 años del paso del Libertad",
+      "titulo": "El Balcón de Bolívar en Falcón abre sus puertas como museo",
+      "resumen": "¡Qué joya histórica! Tras una buena restaurada, el Balcón de Bolívar en Casigua, estado Falcón, reabrió para convertirse en museo y centro cultural. Este espacio patrimonial, rescatado gracias al esfu",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/balcon1-300x170.png",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/falcon/reabren-el-balcon-de-bolivar-en-casigua-como-museo/"
-    },
-    {
-      "titulo": "¡Retumbaron los cueros! Parrandas de Ocumare y San Agustín encendieron la GAN",
-      "resumen": "La Galería de Arte Nacional se llenó de puro sabor venezolano con las parrandas de Ocumare de la Costa y San Agustín. Entre aguinaldos y música afro, celebraron la Navidad para que nuestras tradicione",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/principal-1-300x199.jpg",
-      "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/cultura/parrandas-de-ocumare-de-la-costa-y-san-agustin-retumbaron-en-la-gan/"
     }
   ],
   "tecnologia": [
     {
-      "titulo": "¡Justicia para los trabajadores! Prohíben botar gente por culpa de la IA",
-      "resumen": "Un tribunal en Pekín le paró el trote a una empresa que botó a una ingeniera porque supuestamente la Inteligencia Artificial hacía su trabajo obsoleto. Los jueces dijeron clarito que las compañías no ",
-      "imagen": "https://www.infobae.com/resizer/v2/UU4E4DT665CVLNFJCES7C4GYSY.png?auth=54828204eb9d7ddf199d20e4001b13184c2e86720740380a7627ccfa74ad51fe&smart=true&width=2752&height=1536",
+      "titulo": "¡Ojo con tu Mac! ChatGPT le dice adiós a los procesadores Intel",
+      "resumen": "Si tienes una Mac viejita con procesador Intel, ponte las pilas porque OpenAI anunció que dejará de darle soporte a ChatGPT y Codex el 15 de enero de 2027. La cosa es que ahora la inteligencia artific",
+      "imagen": "https://www.infobae.com/resizer/v2/QAKKCEKDLVHQ5BKD763CPVO2HA.jpg?auth=b8818105c1b35079302f77fcc3b8f2eb1e5067a34991f93a06761947cab5ef05&smart=true&width=3000&height=1688",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/23/un-tribunal-de-pekin-declaro-ilegal-despedir-a-una-empleada-por-la-llegada-de-la-ia-a-su-empresa/"
+      "link": "https://www.infobae.com/tecno/2026/12/24/openai-dejara-de-dar-soporte-a-chatgpt-y-codex-en-las-mac-con-procesador-intel/"
     },
     {
-      "titulo": "¡Adiós a una leyenda! Disfruta las mejores pelis de Clint Eastwood en streaming",
-      "resumen": "Tras la partida del gran Clint Eastwood a sus 96 años, todo el mundo anda buscando sus clásicos. Desde los westerns de pistoleros rudos hasta sus dramas como director, su legado está disponible en las",
-      "imagen": "https://www.infobae.com/resizer/v2/KB2JG22B4FG4ZP5IVZCWG2G5YA.jpg?auth=b0fbc534b3eb1c0a01b3b511a4c571ab4d2454872fe2ad28de5686224f341139&smart=true&width=1600&height=900",
+      "titulo": "¡Ciencia de la buena! Crean ultrasonido portátil para detectar cáncer",
+      "resumen": "Los genios del MIT se la comieron al desarrollar un dispositivo de ultrasonido portátil que permite detectar el cáncer de mama desde la comodidad de la casa. La idea de la profesora Canan Dagdeviren e",
+      "imagen": "https://www.infobae.com/resizer/v2/ZK6463C7B5F2BNZLE47SQLWKZU.jpg?auth=a6df8962284ce2e718d28972a0ad596242e46c36a26d0a812f8ca368662b4d40&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/23/cuales-son-las-peliculas-mas-famosas-de-clint-eastwood-disponibles-por-streaming/"
+      "link": "https://www.infobae.com/tecno/2026/12/24/el-mit-creo-un-dispositivo-portatil-de-ultrasonido-para-detectar-cancer-de-mama-como-funciona/"
     },
     {
-      "titulo": "¡Guerra avisada no mata soldado! Robos de criptos rompieron récord en 2026",
-      "resumen": "La cosa está ruda en el mundo digital: en 2026 se robaron más de 10 mil millones de dólares en criptomonedas, ¡el doble que el año pasado! Según Chainalysis, los hackers de Corea del Norte se llevaron",
-      "imagen": "https://www.infobae.com/resizer/v2/YE5DKABTPNBAPEB6FLS4VPAOD4.JPG?auth=a682ac12fa6f3a39681d9d3850404d61778723ed09b82d1e7ed6f7c9907e0907&smart=true&width=4641&height=3094",
+      "titulo": "Inteligencia Artificial al rescate del hidrógeno verde",
+      "resumen": "El MIT desarrolló una IA que promete poner a valer las máquinas de hidrógeno verde, haciendo que duren mucho más tiempo. Como el hidrógeno es clave para limpiar el planeta y reducir la contaminación, ",
+      "imagen": "https://www.infobae.com/resizer/v2/LWSVIV2SQRFKJJQOKXT7QKKBGE.jpg?auth=392d01cd1e25b7b2f011920e9ae8ead7f9e1d030ecb8e772cb920de05a4da43f&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/23/record-de-robos-de-criptomonedas-en-2026-mas-de-usd-10000-millones/"
+      "link": "https://www.infobae.com/tecno/2026/12/24/el-mit-desarrollo-una-ia-que-promete-alargar-la-vida-util-de-las-maquinas-de-hidrogeno-verde/"
     }
   ]
 }
