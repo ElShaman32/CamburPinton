@@ -1,50 +1,50 @@
 {
-  "actualizado": "24/12/2026, 12:00 p. m.",
+  "actualizado": "24/12/2026, 05:00 p. m.",
   "motivacional": {
-    "texto": "Acuérdate que el que madruga, Dios lo ayuda, pero el que tiene un buen corazón y una sonrisa, siempre tiene la mesa llena. ¡A echarle pichón con alegría, que lo que viene es puro bueno!",
+    "texto": "¡Epa, mi pana! Acuérdate que el que madruga, Dios lo ayuda, pero el que se toma su cafecito con fe y alegría, ¡llega más lejos y con más ganas! ¡Echa pa' lante que tú eres un guerrero!",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡Tremenda paliza! Atlanta le dio hasta con el tobo a Detroit en la NBA",
-      "resumen": "Los Hawks de Atlanta se lucieron en su casa y dejaron a los Pistons de Detroit viendo pajaritos con un marcador de 129 a 102. El chamo Luguentz Dort se mandó un juegazo con 27 puntos y 9 rebotes, mien",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/20261223_230211_0000-300x225.webp",
+      "titulo": "¡Vuelven los caballos! Cova y Rivas refuerzan a los Tiburones",
+      "resumen": "Los Tiburones de La Guaira se arman hasta los dientes para el cierre de la ronda regular. El veterano Rafael Cova regresa al montículo con tremendo récord de 2-0 y 15 ponches, mientras que Javier Riva",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/20261224_115200_0000-300x225.webp",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/basketball/nba/atlanta-aplasto-a-detroit/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/rafael-cova-y-javier-rivas-regresaron-al-roster-de-tiburones/"
     },
     {
-      "titulo": "¡A Anthony Davis le pegó la espalda! Se pierde el juego contra Cleveland",
-      "resumen": "Mala noticia para los Wizards de Washington: su estrella Anthony Davis quedó fuera del tabloncillo por unos dolores fuertes en la espalda. El pívot no pudo estar contra los Cavaliers de Cleveland, sie",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/10/20261021_220733_0000-300x225.png",
+      "titulo": "¡Cooper Flagg se volvió loco! Partió la liga contra Sacramento",
+      "resumen": "El muchacho Cooper Flagg dio un recital de básquetbol en la victoria de los Mavericks ante los Kings. Se mandó 39 puntos y repartió 15 asistencias, rompiendo su propio récord personal en la NBA. Con e",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/20261224_131151_0000-300x225.webp",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/basketball/nba/molestias-en-la-espalda-alejan-a-anthony-davis-del-tabloncillo/"
+      "link": "https://www.liderendeportes.com/basketball/nba/cooper-flagg-imparable-frente-a-sacramento/"
     },
     {
-      "titulo": "Abraham Toro busca su puesto en los Dodgers con contrato de ligas menores",
-      "resumen": "El utility Abraham Toro se puso las pilas y firmó un pacto de ligas menores con los Dodgers de Los Ángeles. El canadiense, que viene de darle duro a la bola en AAA con los Reales de Kansas City, recib",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo_20261223_192654_0000-300x225.webp",
+      "titulo": "Mazzulla saca pecho por sus Celtics: \"Estamos enrachados\"",
+      "resumen": "El coach de Boston, Joe Mazzulla, anda más contento que muchacho con juguete nuevo. Destacó que el equipo agarró el ritmo después de un comienzo rudo y ya llevan 22 victorias. La clave ha sido la defe",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Joe-Mazzulla-300x225-1.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/abraham-toro-intentara-regresar-a-las-grandes-ligas-con-los-dodgers/"
+      "link": "https://www.liderendeportes.com/basketball/nba/joe-mazzulla-destaca-las-cualidades-de-celtics/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡Pura tradición! Los pesebres andinos siguen brillando en Mérida y Trujillo",
-      "resumen": "En los Andes venezolanos la Navidad se vive con todo, y la familia Lobo Moreno es prueba de ello. Llevan 42 años montando su pesebre con un cariño inmenso en la ciudad de Mérida. Doña Tilsa y Don Germ",
+      "titulo": "¡Puro sentimiento andino! El pesebre sigue vivo en Mérida y Trujillo",
+      "resumen": "En los Andes la Navidad se vive distinto, compadre. La familia Lobo Moreno en Mérida lleva 42 años montando su pesebre con todo el amor del mundo. Tilsa y Germán decoran hasta el último rincón de su c",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/1002174562-300x132.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/pulso-regional/meridenos-y-trujillanos-mantienen-viva-la-tradicion-del-pesebre-andino/"
     },
     {
-      "titulo": "¡Se prendió la fiesta! Yaracuy dio el primer grito de los Carnavales de Chivacoa",
-      "resumen": "En Chivacoa ya se siente el sabor del Carnaval. Con un evento bien movido en la Plaza Bolívar, se dio el grito oficial para la edición número 41 de estas fiestas turísticas. El alcalde Carlos González",
+      "titulo": "¡Se prendió la fiesta! Yaracuy dio el primer grito de Carnaval",
+      "resumen": "En Chivacoa ya huele a fiesta y alegría. Con un parrandón en la Plaza Bolívar, dieron el grito para los 41° Carnavales Turísticos de 2027. El alcalde Carlos González dice que esta es la memoria alegre",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/1-Inician-las-fiestas-carnestolendas-en-Yaracuy-con-el-grito-de-Carnaval-300x225.jpeg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/yaracuy/yaracuy-da-el-grito-de-los-41-carnavales-turisticos-chivacoa-2027/"
     },
     {
-      "titulo": "El Balcón de Bolívar en Falcón reabre sus puertas convertido en museo",
-      "resumen": "¡Qué buena noticia para la cultura! El histórico Balcón de Bolívar en Casigua fue restaurado y ahora funciona como museo y centro cultural comunitario. Gracias al trabajo de la comunidad y las autorid",
+      "titulo": "¡Joyita histórica! Reabren el Balcón de Bolívar en Falcón",
+      "resumen": "El histórico Balcón de Bolívar en Casigua, estado Falcón, quedó como nuevo tras su restauración. Ahora funciona como museo y centro cultural para celebrar los 200 años del paso del Libertador por esas",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/balcon1-300x170.png",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/falcon/reabren-el-balcon-de-bolivar-en-casigua-como-museo/"
@@ -52,25 +52,25 @@
   ],
   "tecnologia": [
     {
-      "titulo": "¡Dile adiós a las cadenas aburridas! Crea tus saludos navideños con Meta AI",
-      "resumen": "Este año WhatsApp se puso las pilas con la inteligencia artificial. Ahora puedes usar Meta AI para redactar saludos originales, diseñar postales y hasta programar tus mensajes de Navidad sin salir del",
-      "imagen": "https://www.infobae.com/resizer/v2/CXTOLUCIZBCYFG6K5FXBLYN35Q.png?auth=804e8ffed466efc2fbce26a9439d853abe828375a29dc10859edbb7be2f74483&smart=true&width=2752&height=1536",
+      "titulo": "¡Arma tu arbolito virtual en WhatsApp y recibe puros regalitos!",
+      "resumen": "Si quieres ponerte creativo esta Navidad, la web Abeto te deja crear un árbol virtual para compartir por WhatsApp. Tus panas y familiares te pueden dejar mensajes y regalos digitales que se desbloquea",
+      "imagen": "https://www.infobae.com/resizer/v2/SAPEZRETDRBR7FTHGKKAQ5HU4Y.jpg?auth=9ce9867edfb8facde9bbec34dafbaa5caad94d35e407704cdbee16c3366b9d17&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/24/adios-a-las-cadenas-de-navidad-programa-saludos-y-crea-tarjetas-en-whatsapp/"
+      "link": "https://www.infobae.com/tecno/2026/12/24/comparte-un-arbol-navideno-virtual-en-whatsapp-y-recibe-regalos-y-mensajes-que-se-desbloquean-a-medianoche/"
     },
     {
-      "titulo": "¿No sabes qué cocinar el 24? Gemini te arma el menú navideño en un dos por tres",
-      "resumen": "Si la cocina no es lo tuyo o te quedaste sin ideas para la cena de Navidad, la inteligencia artificial de Google, Gemini, te saca las patas del barro. Esta herramienta te ayuda a elegir platos, calcul",
-      "imagen": "https://www.infobae.com/resizer/v2/AQ5IY4HF7VE7DA3GCUMWWQGS2U.JPG?auth=03a47be66bc6598ca2e04bb61990566bad9837dd5aaefbaa1670a007e61dfb4c&smart=true&width=1354&height=652",
+      "titulo": "¡Aprovecha que es gratis! Steam regala cuatro juegazos de estreno",
+      "resumen": "Para que no te aburras en estas vacaciones, Steam soltó cuatro juegos gratis que están mundiales. Hay de todo para escoger: terror psicológico, fútbol con armas, disparos y hasta un RPG de fantasía bi",
+      "imagen": "https://www.infobae.com/resizer/v2/2XE3ZET6HRAGDBJVZTLKSQ2TME.jpg?auth=cfd7e4d93ec0d81fca082af3221166fd5d384b367695d809d81139b2f241ed50&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/24/sin-ideas-para-la-cena-del-24-de-diciembre-como-pedirle-a-la-ia-el-menu-de-navidad/"
+      "link": "https://www.infobae.com/tecno/2026/12/24/terror-futbol-rol-y-shooter-cuatro-juegos-gratis-en-steam-para-descargar-hoy/"
     },
     {
-      "titulo": "¡Mosca con lo que mandas! Evita estos mensajes de WhatsApp en Navidad",
-      "resumen": "Antes de darle a 'reenviar' a esa cadena de Navidad, piénsalo dos veces. Se recomienda evitar mensajes impersonales, bromas pesadas o reclamos disfrazados que puedan poner la cosa incómoda con la fami",
-      "imagen": "https://www.infobae.com/resizer/v2/GZJTDEB5OFBFDGQPN6WEP7H3OM.jpg?auth=389abe85a366f1d1d2fb47d19c72d0fc5bb57ca6de28751cbf5157b027db5655&smart=true&width=4232&height=2832",
+      "titulo": "¡Los mismos de siempre! Google y YouTube mandan en el internet",
+      "resumen": "Aunque la Inteligencia Artificial anda haciendo ruido, la gente sigue fiel a sus costumbres. Según el ranking de Similarweb al cierre de 2026, Google, YouTube y Facebook siguen siendo los reyes de las",
+      "imagen": "https://www.infobae.com/resizer/v2/7AWVG33ZQBF5VJLOGYGMJLPXMY.jpg?auth=cbe47cec32f0b1dabd2c8ffbeec696515da7665d8deef74fb5eb86922cf1ded0&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/24/100-mensajes-que-no-se-deben-enviar-en-navidad-a-familiares-por-whatsapp/"
+      "link": "https://www.infobae.com/tecno/2026/12/24/segun-similarweb-asi-quedo-el-top-de-las-paginas-web-mas-visitadas-del-mundo-al-cierre-de-2026/"
     }
   ]
 }
