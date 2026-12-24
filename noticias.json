@@ -1,50 +1,50 @@
 {
-  "actualizado": "24/12/2026, 06:00 a. m.",
+  "actualizado": "24/12/2026, 12:00 p. m.",
   "motivacional": {
-    "texto": "Acuérdate, mi pana, que el que madruga coge agua clara, pero el que le echa pichón con una sonrisa, ¡se lleva el botín completo y hasta la ñapa!",
+    "texto": "Acuérdate que el que madruga, Dios lo ayuda, pero el que tiene un buen corazón y una sonrisa, siempre tiene la mesa llena. ¡A echarle pichón con alegría, que lo que viene es puro bueno!",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡Tremenda tunda! Atlanta le dio hasta con el tobo a Detroit",
-      "resumen": "Los Hawks de Atlanta se lucieron en su casa y dejaron a los Pistons de Detroit viendo pajaritos con un marcador de 129 a 102. El protagonista de la noche fue Luguentz Dort, quien se mandó 27 puntos y ",
+      "titulo": "¡Tremenda paliza! Atlanta le dio hasta con el tobo a Detroit en la NBA",
+      "resumen": "Los Hawks de Atlanta se lucieron en su casa y dejaron a los Pistons de Detroit viendo pajaritos con un marcador de 129 a 102. El chamo Luguentz Dort se mandó un juegazo con 27 puntos y 9 rebotes, mien",
       "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/20261223_230211_0000-300x225.webp",
       "fuente": "Lider",
       "link": "https://www.liderendeportes.com/basketball/nba/atlanta-aplasto-a-detroit/"
     },
     {
-      "titulo": "Anthony Davis está 'en la reserva' por fuertes dolores en la espalda",
-      "resumen": "Malas noticias para los Wizards de Washington, pues su estrella Anthony Davis se queda fuera del juego contra los Cavaliers de Cleveland por unas molestias en la espalda que lo tienen a mal traer. Es ",
+      "titulo": "¡A Anthony Davis le pegó la espalda! Se pierde el juego contra Cleveland",
+      "resumen": "Mala noticia para los Wizards de Washington: su estrella Anthony Davis quedó fuera del tabloncillo por unos dolores fuertes en la espalda. El pívot no pudo estar contra los Cavaliers de Cleveland, sie",
       "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/10/20261021_220733_0000-300x225.png",
       "fuente": "Lider",
       "link": "https://www.liderendeportes.com/basketball/nba/molestias-en-la-espalda-alejan-a-anthony-davis-del-tabloncillo/"
     },
     {
-      "titulo": "Abraham Toro busca su puesto en el 'Big Show' con los Dodgers",
-      "resumen": "El utility Abraham Toro no se rinde y pactó un contrato de ligas menores con los Dodgers de Los Ángeles, buscando ganarse un cupo para la temporada 2027. El canadiense, que viene de darle duro a la bo",
+      "titulo": "Abraham Toro busca su puesto en los Dodgers con contrato de ligas menores",
+      "resumen": "El utility Abraham Toro se puso las pilas y firmó un pacto de ligas menores con los Dodgers de Los Ángeles. El canadiense, que viene de darle duro a la bola en AAA con los Reales de Kansas City, recib",
       "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo_20261223_192654_0000-300x225.webp",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/baseball-grandes-ligas/abraham-toro-intentara-regresar-a-las-grandes-ligas-con-los-dodgers/"
+      "link": "https://www.liderendeportes.com/baseball/abraham-toro-intentara-regresar-a-las-grandes-ligas-con-los-dodgers/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡Puro sentimiento andino! El pesebre sigue mandando en Mérida",
-      "resumen": "En Mérida y Trujillo la Navidad se vive con todo, y la familia Lobo Moreno es ejemplo de eso, manteniendo viva la tradición del pesebre por 42 años seguidos. En el hogar de doña Tilsa y don Germán, en",
+      "titulo": "¡Pura tradición! Los pesebres andinos siguen brillando en Mérida y Trujillo",
+      "resumen": "En los Andes venezolanos la Navidad se vive con todo, y la familia Lobo Moreno es prueba de ello. Llevan 42 años montando su pesebre con un cariño inmenso en la ciudad de Mérida. Doña Tilsa y Don Germ",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/1002174562-300x132.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/pulso-regional/meridenos-y-trujillanos-mantienen-viva-la-tradicion-del-pesebre-andino/"
     },
     {
-      "titulo": "¡Se prendió la rumba! Chivacoa ya dio el grito de Carnaval",
-      "resumen": "Yaracuy se puso sus mejores galas para dar el primer grito de los Carnavales Turísticos de Chivacoa 2027, que ya van por su edición número 41. La Plaza Bolívar se llenó de alegría y música para arranc",
+      "titulo": "¡Se prendió la fiesta! Yaracuy dio el primer grito de los Carnavales de Chivacoa",
+      "resumen": "En Chivacoa ya se siente el sabor del Carnaval. Con un evento bien movido en la Plaza Bolívar, se dio el grito oficial para la edición número 41 de estas fiestas turísticas. El alcalde Carlos González",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/1-Inician-las-fiestas-carnestolendas-en-Yaracuy-con-el-grito-de-Carnaval-300x225.jpeg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/yaracuy/yaracuy-da-el-grito-de-los-41-carnavales-turisticos-chivacoa-2027/"
     },
     {
-      "titulo": "El Balcón de Bolívar en Falcón abre sus puertas como museo",
-      "resumen": "¡Qué joya histórica! Tras una buena restaurada, el Balcón de Bolívar en Casigua, estado Falcón, reabrió para convertirse en museo y centro cultural. Este espacio patrimonial, rescatado gracias al esfu",
+      "titulo": "El Balcón de Bolívar en Falcón reabre sus puertas convertido en museo",
+      "resumen": "¡Qué buena noticia para la cultura! El histórico Balcón de Bolívar en Casigua fue restaurado y ahora funciona como museo y centro cultural comunitario. Gracias al trabajo de la comunidad y las autorid",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/balcon1-300x170.png",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/falcon/reabren-el-balcon-de-bolivar-en-casigua-como-museo/"
@@ -52,25 +52,25 @@
   ],
   "tecnologia": [
     {
-      "titulo": "¡Ojo con tu Mac! ChatGPT le dice adiós a los procesadores Intel",
-      "resumen": "Si tienes una Mac viejita con procesador Intel, ponte las pilas porque OpenAI anunció que dejará de darle soporte a ChatGPT y Codex el 15 de enero de 2027. La cosa es que ahora la inteligencia artific",
-      "imagen": "https://www.infobae.com/resizer/v2/QAKKCEKDLVHQ5BKD763CPVO2HA.jpg?auth=b8818105c1b35079302f77fcc3b8f2eb1e5067a34991f93a06761947cab5ef05&smart=true&width=3000&height=1688",
+      "titulo": "¡Dile adiós a las cadenas aburridas! Crea tus saludos navideños con Meta AI",
+      "resumen": "Este año WhatsApp se puso las pilas con la inteligencia artificial. Ahora puedes usar Meta AI para redactar saludos originales, diseñar postales y hasta programar tus mensajes de Navidad sin salir del",
+      "imagen": "https://www.infobae.com/resizer/v2/CXTOLUCIZBCYFG6K5FXBLYN35Q.png?auth=804e8ffed466efc2fbce26a9439d853abe828375a29dc10859edbb7be2f74483&smart=true&width=2752&height=1536",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/24/openai-dejara-de-dar-soporte-a-chatgpt-y-codex-en-las-mac-con-procesador-intel/"
+      "link": "https://www.infobae.com/tecno/2026/12/24/adios-a-las-cadenas-de-navidad-programa-saludos-y-crea-tarjetas-en-whatsapp/"
     },
     {
-      "titulo": "¡Ciencia de la buena! Crean ultrasonido portátil para detectar cáncer",
-      "resumen": "Los genios del MIT se la comieron al desarrollar un dispositivo de ultrasonido portátil que permite detectar el cáncer de mama desde la comodidad de la casa. La idea de la profesora Canan Dagdeviren e",
-      "imagen": "https://www.infobae.com/resizer/v2/ZK6463C7B5F2BNZLE47SQLWKZU.jpg?auth=a6df8962284ce2e718d28972a0ad596242e46c36a26d0a812f8ca368662b4d40&smart=true&width=1920&height=1080",
+      "titulo": "¿No sabes qué cocinar el 24? Gemini te arma el menú navideño en un dos por tres",
+      "resumen": "Si la cocina no es lo tuyo o te quedaste sin ideas para la cena de Navidad, la inteligencia artificial de Google, Gemini, te saca las patas del barro. Esta herramienta te ayuda a elegir platos, calcul",
+      "imagen": "https://www.infobae.com/resizer/v2/AQ5IY4HF7VE7DA3GCUMWWQGS2U.JPG?auth=03a47be66bc6598ca2e04bb61990566bad9837dd5aaefbaa1670a007e61dfb4c&smart=true&width=1354&height=652",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/24/el-mit-creo-un-dispositivo-portatil-de-ultrasonido-para-detectar-cancer-de-mama-como-funciona/"
+      "link": "https://www.infobae.com/tecno/2026/12/24/sin-ideas-para-la-cena-del-24-de-diciembre-como-pedirle-a-la-ia-el-menu-de-navidad/"
     },
     {
-      "titulo": "Inteligencia Artificial al rescate del hidrógeno verde",
-      "resumen": "El MIT desarrolló una IA que promete poner a valer las máquinas de hidrógeno verde, haciendo que duren mucho más tiempo. Como el hidrógeno es clave para limpiar el planeta y reducir la contaminación, ",
-      "imagen": "https://www.infobae.com/resizer/v2/LWSVIV2SQRFKJJQOKXT7QKKBGE.jpg?auth=392d01cd1e25b7b2f011920e9ae8ead7f9e1d030ecb8e772cb920de05a4da43f&smart=true&width=1920&height=1080",
+      "titulo": "¡Mosca con lo que mandas! Evita estos mensajes de WhatsApp en Navidad",
+      "resumen": "Antes de darle a 'reenviar' a esa cadena de Navidad, piénsalo dos veces. Se recomienda evitar mensajes impersonales, bromas pesadas o reclamos disfrazados que puedan poner la cosa incómoda con la fami",
+      "imagen": "https://www.infobae.com/resizer/v2/GZJTDEB5OFBFDGQPN6WEP7H3OM.jpg?auth=389abe85a366f1d1d2fb47d19c72d0fc5bb57ca6de28751cbf5157b027db5655&smart=true&width=4232&height=2832",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/24/el-mit-desarrollo-una-ia-que-promete-alargar-la-vida-util-de-las-maquinas-de-hidrogeno-verde/"
+      "link": "https://www.infobae.com/tecno/2026/12/24/100-mensajes-que-no-se-deben-enviar-en-navidad-a-familiares-por-whatsapp/"
     }
   ]
 }
