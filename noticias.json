@@ -1,50 +1,50 @@
 {
-  "actualizado": "25/12/2026, 06:00 a. m.",
+  "actualizado": "25/12/2026, 12:00 p. m.",
   "motivacional": {
-    "texto": "¡Epa, mi gente! Recuerden que el que nace para martillo, del cielo le caen los clavos, pero el que le echa pichón con alegría y un buen café, ¡siempre encuentra el camino clarito y sabroso!",
+    "texto": "Mire, mi gente, el que nace para martillo, del cielo le caen los clavos, pero el que nace con ganas, ¡hasta el sol lo ayuda a brillar! Póngale corazón a este día que lo que viene es bueno.",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡El Arsenal quiere seguir mandando después de las hallacas!",
-      "resumen": "Los 'Gunners' de Mikel Arteta llegan a Navidad en la cima de la Premier y no quieren soltar el coroto. Este domingo se miden al Crystal Palace en Selhurst Park para defender su ventaja de seis puntos ",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo-58-300x225.png",
+      "titulo": "¡Toronto se puso las pilas por Sabonis!",
+      "resumen": "El pívot Domantas Sabonis anda en la mira de medio mundo, pero los Raptors de Toronto ya picaron adelante en la conversa con los Kings de Sacramento. El periodista Evan Sidery soltó el chisme de que l",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2025/04/Domantas-Sabonis-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/futbol/futbol-europeo/el-arsenal-buscara-ganar-al-crystal-palace-tras-navidad/"
+      "link": "https://www.liderendeportes.com/basketball/nba/toronto-toma-la-delantera-por-domantas-sabonis/"
     },
     {
-      "titulo": "¡Puro motor! El automovilismo criollo vuelve a brillar en la pista",
-      "resumen": "El Campeonato Venezolano de Automovilismo cerró un año de lujo rescatando la pasión por la velocidad con la categoría Civic Pro. Los mejores pilotos se dieron íntegro en el asfalto de Turagua y Puerto",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Automovilismo-300x225.jpg",
+      "titulo": "Sugano se devuelve a su tierra con los Gigantes de Yomiuri",
+      "resumen": "El lanzador derecho Tomoyuki Sugano decidió agarrar sus corotos y volver al béisbol japonés. El veterano de 37 años firmó por una temporada y unos 5 millones de dólares con sus viejos conocidos, los G",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Tomuyuki-Sugano-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/mas-deportes/motor/el-automovilismo-se-afianza-en-venezuela/"
+      "link": "https://www.liderendeportes.com/baseball/beisbol-asiatico/tomoyuki-sugano-regresa-a-japon-al-firmar-con-yomiuri/"
     },
     {
-      "titulo": "Brasil: Una historia de gloria que no tiene padrote en el fútbol",
-      "resumen": "Desde que asombraron al mundo en el 58, la Canarinha se convirtió en el papá de los helados del balompié mundial. Con 73 títulos internacionales en todas sus categorías, no hay selección que les sople",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo_20261224_105447_0000-300x225.webp",
+      "titulo": "¡Un 'Tribu' a la Gran Manzana! Ronald Rosario firma con los Yankees",
+      "resumen": "El receptor venezolano Ronald Rosario, que anda dándolo todo con Caribes de Anzoátegui, acaba de firmar un contrato de Ligas Menores con los Yankees de Nueva York. Con apenas 23 años y tras seis tempo",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Ronald-Rosario-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/futbol/internacional-football/de-brasil-solo-el-recuerdo/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/ronald-rosario-espera-brillar-con-los-yankees/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡Qué belleza! En Mérida y Trujillo el pesebre es el rey de la casa",
-      "resumen": "La tradición andina sigue más viva que nunca este diciembre. En Mérida, la familia Lobo Moreno lleva 42 años montando un pesebre que es una verdadera obra de arte en su hogar. Tilsa y Germán decoran c",
+      "titulo": "¡Puro sentimiento andino! El pesebre sigue mandando en Mérida",
+      "resumen": "En Mérida y Trujillo la Navidad se vive con todo, y la familia Lobo Moreno es ejemplo de eso, manteniendo la tradición del pesebre por 42 años. Tilsa y Germán decoran cada rincón de su hogar en la ciu",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/1002174562-300x132.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/pulso-regional/meridenos-y-trujillanos-mantienen-viva-la-tradicion-del-pesebre-andino/"
     },
     {
-      "titulo": "¡Se prendió la fiesta! Chivacoa ya dio el grito para sus carnavales",
-      "resumen": "Yaracuy se puso las alpargatas porque lo que viene es comparsa. En Chivacoa ya dieron el primer grito para celebrar la edición 41 de sus Carnavales Turísticos en el 2027. El Bulevar de la Plaza Bolíva",
+      "titulo": "¡Se prendió la fiesta! Chivacoa ya dio el grito de Carnaval",
+      "resumen": "Yaracuy se puso los patines y dio el primer grito de los Carnavales Turísticos de Chivacoa 2027. Esta fiesta, que ya va por su edición número 41, arrancó con todo en el Bulevar de la Plaza Bolívar. El",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/1-Inician-las-fiestas-carnestolendas-en-Yaracuy-con-el-grito-de-Carnaval-300x225.jpeg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/yaracuy/yaracuy-da-el-grito-de-los-41-carnavales-turisticos-chivacoa-2027/"
     },
     {
-      "titulo": "El histórico Balcón de Bolívar en Falcón abre sus puertas como museo",
-      "resumen": "¡Buenas noticias para la cultura! En Casigua, estado Falcón, restauraron el emblemático Balcón de Bolívar y ahora funciona como museo y centro cultural comunitario. Gracias al trabajo de los vecinos y",
+      "titulo": "El Balcón de Bolívar en Falcón ahora es tremendo museo",
+      "resumen": "En Casigua, estado Falcón, reabrieron el histórico Balcón de Bolívar tras una buena restauración. Ahora el espacio funciona como museo y centro cultural para la comunidad, celebrando el bicentenario d",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/balcon1-300x170.png",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/falcon/reabren-el-balcon-de-bolivar-en-casigua-como-museo/"
@@ -52,25 +52,25 @@
   ],
   "tecnologia": [
     {
-      "titulo": "¡No te enrolles! Escribe símbolos en Windows con el truco de la tecla Alt",
-      "resumen": "Si tu teclado te está echando una broma y no encuentras la 'ñ' o algún signo especial, ¡tranquilo! Con los códigos Alt de Windows puedes poner cualquier carácter sin instalar nada raro. Solo dejas peg",
-      "imagen": "https://www.infobae.com/resizer/v2/KMNBCT5Y5JENNK6FNRDIPNUPNE.png?auth=233184af56d68d84dcecccc6014eaf8ca2093336323dde9f7f1042a42cfe996b&smart=true&width=1920&height=1080",
+      "titulo": "¡Suramérica manda! Tres destinos latinos serán tendencia en 2027",
+      "resumen": "Según Booking.com, para el 2027 la gente buscará destinos diferentes y tres ciudades de nuestro lado del mapa están en el top 10. Rosario en Argentina, Goiânia en Brasil y Asunción en Paraguay se perf",
+      "imagen": "https://www.infobae.com/resizer/v2/EMEI6RRUOJG35GXX32VVKJYLLQ.JPG?auth=a3a6fe271adfc9d7961fc92716420b4cfee005d99845e92f12b3b210a375bed0&smart=true&width=3517&height=2268",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/25/como-escribir-simbolos-y-caracteres-especiales-en-windows-usando-la-tecla-alt-guia-de-codigos/"
+      "link": "https://www.infobae.com/tecno/2026/12/25/los-10-destinos-que-seran-tendencia-para-viajar-en-2027-tres-estan-en-sudamerica/"
     },
     {
-      "titulo": "¡Puro amor! Decirle 'te quiero' a la Inteligencia Artificial sí funciona",
-      "resumen": "Parece un cuento de camino, pero es real: tratar con cariño a la IA mejora su rendimiento. David Walker, de la empresa Spara, notó que cuando sus ingenieros le daban refuerzo emocional positivo a los ",
-      "imagen": "https://www.infobae.com/resizer/v2/UER2AHW6XNCZ7BWMMAAHSOT6GE.jpeg?auth=e4f74170b0d871d6f512c698f755664591d9a48320d6f572d57d7245f7780eb6&smart=true&width=2720&height=1530",
+      "titulo": "El Bitcoin anda por las nubes tras las elecciones en EE. UU.",
+      "resumen": "La criptomoneda más famosa del mundo, el Bitcoin, rompió récords llegando a superar los 107.000 dólares por unidad. Todo este movimiento se dio tras la victoria de Donald Trump, quien tiene planes de ",
+      "imagen": "https://www.infobae.com/resizer/v2/ZTYYXQKOG5AETFT7WTK7ULBTK4.jpg?auth=ab38cca32ee4c8d9802c22d8baf6725459d4c375a7a5c16fbd233628458e01d9&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/25/decirle-te-quiero-a-un-agente-de-ia-tiene-consecuencias-que-no-conoces-en-tareas-complejas/"
+      "link": "https://www.infobae.com/tecno/2026/12/25/bitcoin-cual-es-el-precio-de-esta-criptomoneda-este-dia/"
     },
     {
-      "titulo": "¡Posa como un modelo! Este celular plegable te dice cómo salir bien",
-      "resumen": "Si eres de los que se pone tieso frente a la cámara, el nuevo Pure X Max te va a salvar la vida. Este celular plegable usa inteligencia artificial para mostrarte una silueta en pantalla que te guía pa",
-      "imagen": "https://www.infobae.com/resizer/v2/J7EVH6RMXBD3DOMAZ7HCTJALPQ.png?auth=4f4ad239d6cce70024b37bf29c671227f6ebd31810293da26a1e5d13b8306ea0&smart=true&width=1920&height=1080",
+      "titulo": "Ethereum: la plataforma que vuela alto junto al Bitcoin",
+      "resumen": "Aunque muchos confunden la red Ethereum con su moneda Ether, lo cierto es que este proyecto de Vitalik Buterin sigue ganando terreno. Creada en 2015 para contratos inteligentes y aplicaciones descentr",
+      "imagen": "https://www.infobae.com/resizer/v2/X7AIZBJIHBBRPKU264BXMTAGQE.jpg?auth=0bdfd9984cda8ddb039cb58b02ad670cd00b74dc440506037e407440d60fed18&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/25/si-no-sabes-como-posar-este-celular-plegable-explica-como-hacerlo-en-tiempo-real/"
+      "link": "https://www.infobae.com/tecno/2026/12/25/este-es-el-valor-de-la-criptomoneda-ethereum-este-25-de-diciembre/"
     }
   ]
 }
