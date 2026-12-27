@@ -1,50 +1,50 @@
 {
-  "actualizado": "26/12/2026, 05:00 p. m.",
+  "actualizado": "27/12/2026, 06:00 a. m.",
   "motivacional": {
-    "texto": "¡Epa, mi pana! Acuérdate que el que nace para martillo, del cielo le caen los clavos, pero el que tiene fe y echa pa' lante, ¡no hay obstáculo que lo detenga! ¡Dale con todo hoy, que tú eres un caball",
+    "texto": "Mire, mi gente, el que nace para martillo del cielo le caen los clavos, pero el venezolano nace con el ingenio para hacerse una casa entera. ¡Pa' lante es pa' allá, con fe y un cafecito bien guayoyo!",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "Lou Trivino se queda quieto con los Phillies",
-      "resumen": "¡Epa, mi gente! El derecho Lou Trivino no se mueve de Philadelphia. El lanzador de 35 años firmó un contrato de ligas menores para seguir dándole duro con la franquicia. Viene de fajarse en AAA con lo",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo_20261226_134623_0000-300x225.webp",
+      "titulo": "¡Vuelan alto! Las Águilas barren a los Leones y huelen a Round Robin",
+      "resumen": "¡Qué clase de racha, mi gente! Las Águilas del Zulia sumaron su octava victoria al hilo tras ganarle 6-4 a los Leones en Maracaibo. Con un jonrón de Jackson Chourio al primer pitcheo y un elevado de s",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Jackson-Chourio-2-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/baseball-grandes-ligas/lou-trivino-continuara-con-los-phillies/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/aguilas-a-un-paso-del-round-robin-al-imponerse-en-toma-y-dame/"
     },
     {
-      "titulo": "¡Pura candela! Freddy Fermín se pone la camiseta del Caracas",
-      "resumen": "Los Leones del Caracas se refuerzan para el cierre de la ronda regular con el regreso del grandeliga Freddy Fermín. El de Puerto Ordaz ya tiene 15 juegos encima esta temporada, con cuatro cuadrangular",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/Freddy-Fermin-300x225.png",
+      "titulo": "¡Orgullo criollo! Omar López se une a los Medias Rojas de Boston",
+      "resumen": "Nuestro mánager campeón, el carabobeño Omar López, ahora pondrá su granito de arena en las Grandes Ligas como Asistente Especial de Desarrollo de Jugadores con los Medias Rojas de Boston. Después de g",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/03/Omar-Lopez-2-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/freddy-fermin-regresa-al-roster-del-caracas/"
+      "link": "https://www.liderendeportes.com/venezolanos-mlb/omar-lopez-se-une-como-asistente-a-los-medias-rojas-de-boston/"
     },
     {
-      "titulo": "Jokić le aguó la fiesta de Navidad a Curry",
-      "resumen": "En un juegazo de Navidad, los Nuggets de Denver le ganaron el pulso a los Warriors de Golden State 116 por 108. Aunque Curry y su combo empezaron ganando, Jokić y los suyos apretaron en el tercer cuar",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo_20261226_124731_0000-300x225.webp",
+      "titulo": "¡Palo y blanqueo! Cardenales asaltan la punta ante los Tiburones",
+      "resumen": "Los Cardenales de Lara no andan con juegos y le metieron un zapato de 8-0 a los Tiburones en Barquisimeto. Con una joya de pitcheo de Anderson Espinoza, que lanzó seis innings impecables, y una ofensi",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Anderson-Espinoza-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/basketball/nba/jokic-se-llevo-el-duelo-frente-a-curry/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/cardenales-conquistan-el-primer-lugar-al-blanquear-a-tiburones/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "En los Andes el pesebre es el rey de la casa",
-      "resumen": "¡Qué belleza, vale! En Mérida y Trujillo la tradición del pesebre sigue más viva que nunca. La familia Lobo Moreno tiene 42 años montando su nacimiento con todo el cariño del mundo. En el hogar de doñ",
+      "titulo": "¡Pura tradición! El pesebre andino sigue brillando en Mérida",
+      "resumen": "En los Andes la Navidad se siente de verdad. La familia Lobo Moreno en Mérida lleva 42 años montando su pesebre con un amor increíble, decorando cada rincón de su hogar para mantener viva nuestra esen",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/1002174562-300x132.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/pulso-regional/meridenos-y-trujillanos-mantienen-viva-la-tradicion-del-pesebre-andino/"
     },
     {
-      "titulo": "¡A sacar los disfraces! Yaracuy ya dio el grito de Carnaval",
-      "resumen": "Chivacoa se prendió con el primer grito de los Carnavales Turísticos 2027. Ya son 41 años de pura rumba y tradición en el estado Yaracuy. El alcalde Carlos González dio la partida en la Plaza Bolívar,",
+      "titulo": "¡A bailar! Chivacoa ya dio el grito para sus 41° Carnavales",
+      "resumen": "¡Se prendió la fiesta en Yaracuy! En el Bulevar de la Plaza Bolívar de Chivacoa ya se escuchó el grito de Carnaval para lo que será su edición número 41. El alcalde Carlos González invitó a todo el mu",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/1-Inician-las-fiestas-carnestolendas-en-Yaracuy-con-el-grito-de-Carnaval-300x225.jpeg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/yaracuy/yaracuy-da-el-grito-de-los-41-carnavales-turisticos-chivacoa-2027/"
     },
     {
-      "titulo": "El Balcón de Bolívar en Falcón abre sus puertas como museo",
-      "resumen": "¡Orgullo histórico! En Casigua, estado Falcón, restauraron el Balcón de Bolívar y ahora es un tremendo museo y centro cultural comunitario. Gracias al trabajo de la comunidad y las autoridades, este e",
+      "titulo": "¡Historia viva! Reabren el Balcón de Bolívar en Falcón como museo",
+      "resumen": "El histórico Balcón de Bolívar en Casigua, estado Falcón, reabrió sus puertas como museo y centro cultural. Tras una restauración hecha por la comunidad y las autoridades, el espacio conmemora el bice",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/balcon1-300x170.png",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/falcon/reabren-el-balcon-de-bolivar-en-casigua-como-museo/"
@@ -52,25 +52,25 @@
   ],
   "tecnologia": [
     {
-      "titulo": "Arma tu video del 2026 con Google y iPhone rapidito",
-      "resumen": "Se nos va el 2026, pero los recuerdos quedan. Si quieres hacer un video bien fino con tus mejores fotos y momentos del año, Google Fotos y iPhone te lo ponen facilito y gratis. Solo te toma un par de ",
-      "imagen": "https://www.infobae.com/resizer/v2/L5P67FIJCFCG7NENEXTMBNNYCQ.jpg?auth=05bad2874a066bc875009af685cc525ebd43f2d3543195e6dd0071309654cfdd&smart=true&width=1920&height=1080",
+      "titulo": "¡Mosca con la IA! Hacker usó inteligencia artificial contra EE.UU.",
+      "resumen": "Un atacante de habla china hizo desastres usando una herramienta de IA llamada ARTEX, logrando meterse en 81 servidores públicos de Estados Unidos en menos de 13 horas. El programa automatiza el hacke",
+      "imagen": "https://www.infobae.com/resizer/v2/57O3OTQOUVCJVCZ7DBOEXMR77M.JPG?auth=69482bab0ac422a5b630b7b1f8f0f95f7bf1e4d35c27e72a623e242b9bf1d47b&smart=true&width=4000&height=2668",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/26/como-hacer-un-video-resumen-con-tus-mejores-fotos-de-2026-en-google-fotos-y-iphone/"
+      "link": "https://www.infobae.com/tecno/2026/12/27/un-atacante-de-habla-china-uso-ia-para-vulnerar-81-servidores-publicos-de-estados-unidos-en-menos-de-13-horas/"
     },
     {
-      "titulo": "¡Mira al cielo! Así puedes ver la Estación Espacial y los satélites",
-      "resumen": "¿Quieres ver la Estación Espacial o los satélites de Starlink pasando por encima de tu ciudad? ¡Es facilito y no necesitas telescopio! Con aplicaciones como 'Spot the Station' de la NASA, puedes saber",
-      "imagen": "https://www.infobae.com/resizer/v2/I3MAZWNPV5EAZAUBVOQHCFLOMQ.jpg?auth=d97be05b8efe3487f3410fffb925e8ed709a179ea3c721ec376db5cbc0a53c73&smart=true&width=1920&height=1280",
+      "titulo": "¿Progreso o peligro? El jefe de Microsoft advierte sobre la IA",
+      "resumen": "Satya Nadella, el CEO de Microsoft, soltó una reflexión que pone a pensar: ¿estamos rompiendo más de lo que construimos con la IA? Según él, los ataques son tan rápidos que nadie llega a tiempo para r",
+      "imagen": "https://www.infobae.com/resizer/v2/YOQYC7WCVZEVBKUS3DXTJMJ3TY.JPG?auth=d97f701db813defadc9fd4641e0be60c8ce9e37aedcc0bf5b596cce9073e7856&smart=true&width=3835&height=2513",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/26/como-ver-pasar-la-estacion-espacial-y-los-satelites-de-starlink-desde-tu-ciudad/"
+      "link": "https://www.infobae.com/tecno/2026/12/27/estamos-destruyendo-mas-cosas-de-las-que-construimos-ceo-de-microsoft-lanza-advertencia-por-ciberataques-con-ia/"
     },
     {
-      "titulo": "¡Increíble! En el MIT convierten plástico en comida",
-      "resumen": "Unos científicos del MIT se la comieron: lograron que unas bacterias modificadas conviertan el plástico de las botellas en vitaminas y proteínas. Hasta armaron una barra proteica que se puede comer. A",
-      "imagen": "https://www.infobae.com/resizer/v2/SQQAY6IR4REULFK3BYOXJZUHWU.JPG?auth=b6e6cae1ae4ed8c875d379c91446c31d9cec8b7c0bb81ec19c020608eff3f148&smart=true&width=4687&height=3011",
+      "titulo": "¡Se acabó el reinado! Wham! destrona a Mariah Carey en Spotify",
+      "resumen": "¡Tremendo tubazo musical! Después de nueve años mandando en Navidad, Mariah Carey y su clásico perdieron el primer lugar. Ahora la canción más escuchada en Spotify es «Last Christmas» de Wham!. La pla",
+      "imagen": "https://www.infobae.com/resizer/v2/EDBDHYIGWREWVK3SX2KVVPLIMY.JPG?auth=2a6100eda62653d61abfc20c81e263023f966854cc4a6e09564d748b1d8925ad&smart=true&width=5500&height=3667",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/26/como-un-equipo-del-mit-convirtio-residuos-de-plastico-en-vitaminas-y-proteina/"
+      "link": "https://www.infobae.com/tecno/2026/12/27/mariah-carey-deja-de-liderar-spotify-en-navidad-la-cancion-que-termino-con-nueve-anos-de-dominio/"
     }
   ]
 }
