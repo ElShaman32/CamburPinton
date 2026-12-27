@@ -1,76 +1,76 @@
 {
-  "actualizado": "27/12/2026, 12:00 p. m.",
+  "actualizado": "27/12/2026, 05:00 p. m.",
   "motivacional": {
-    "texto": "Mire, mi pana, recuerde que el que madruga Dios lo ayuda, pero el que le echa pichón con una sonrisa, ¡llega a donde sea! No se me achicopale, que después de cada bajón viene un subidón más sabroso qu",
+    "texto": "¡Epa, mi pana! Acuérdate que el que madruga Dios lo ayuda, pero el que anda con alegría y buena vibra, ¡el camino se le hace más cortico y sabroso! ¡Echa pa' lante que tú puedes!",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡Los Grizzlies andan volando! Hendricks y Spencer mandaron en la cancha",
-      "resumen": "¡Qué clase de baile le dieron los Grizzlies a los Clippers! Con un Cam Spencer encendido metiendo 20 puntos y Taylor Hendricks bajándose con 23 desde el banco, Memphis ganó 122-100. Los muchachos sigu",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Cedric-Coward-300x225.jpg",
+      "titulo": "¡Se acabó la matemática! Ahora nosotros elegimos a los mejores de la LVBP",
+      "resumen": "¡Epa, mi gente beisbolera! Los Premios de la LVBP vienen con todo para la temporada 2026-2027. Por primera vez en 41 años, el Cerrador y el Set Up del Año no se sacarán por pura cuenta matemática, sin",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/01/Diseno-sin-titulo-42-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/basketball/nba/hendricks-y-spencer-comandan-comoda-victoria-de-los-grizzlies/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/premios-de-la-lvbp-estrenan-votacion-para-cerrador-y-set-up-del-ano/"
     },
     {
-      "titulo": "¡Histórico! El chamo Cooper Flagg la sacó de jonrón en la NBA con los Mavs",
-      "resumen": "¡Pónganle la lupa a Cooper Flagg! El jovencito de los Mavericks de Dallas se convirtió en el más chamo en la historia de la NBA en meter 41 puntos y dar 15 asistencias en un solo juego. Gracias a su e",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Cooper-Flagg-2-300x225.jpg",
+      "titulo": "Las Águilas Cibaeñas calientan los motores para el Round Robin",
+      "resumen": "En la República Dominicana, las Águilas Cibaeñas no pierden tiempo y ya están activas practicando en el Estadio Cibao. Aunque la lluvia en Santiago les puso el terreno pesado, el equipo se metió en la",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Aguilas-Cibaenas-1-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/basketball/nba/un-historico-cooper-flagg-lidera-la-remontada-de-los-mavericks/"
+      "link": "https://www.liderendeportes.com/baseball/pelota-caribe/aguilas-cibaenas-afinan-piezas-para-el-debut-en-el-round-robin/"
     },
     {
-      "titulo": "¡A la carga! Las Águilas del Zulia tienen a los Leones de hijos y van pal' Round Robin",
-      "resumen": "¡El nido está de fiesta! Las Águilas del Zulia volaron alto en Maracaibo y le ganaron 6-4 a los Leones del Caracas. Con este triunfo ya llevan ocho victorias seguidas y están a un pelito de clasificar",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Jackson-Chourio-2-300x225.jpg",
+      "titulo": "Triplete y susto para Joao Pedro en la victoria del Chelsea",
+      "resumen": "¡Qué mala pata! El brasileño Joao Pedro se mandó tres golazos para darle el triunfo al Chelsea 3-1 contra el Coventry, pero la alegría no fue completa. Después de estar dos meses fuera, regresó como l",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Joao-Pedro-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/aguilas-a-un-paso-del-round-robin-al-imponerse-en-toma-y-dame/"
+      "link": "https://www.liderendeportes.com/futbol/futbol-europeo/triplete-agridulce-de-joao-pedro-en-el-triunfo-del-chelsea-sobre-coventry/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡Pura tradición! El pesebre andino sigue brillando en Mérida y Trujillo",
-      "resumen": "En los Andes venezolanos la Navidad se vive con todo el corazón. La familia Lobo Moreno en Mérida lleva 42 años montando su pesebre con una dedicación increíble. Tilsa y Germán decoran cada rincón de ",
+      "titulo": "¡A bailar en Sanare! Decretan día libre por Las Zaragozas",
+      "resumen": "¡Preparen los disfraces en Lara! El alcalde de Sanare decretó este 28 de diciembre como día no laborable para celebrar por todo lo alto a Las Zaragozas. Serán 900 locos y 14 grupos culturales llenando",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/IMG-20261227-WA0035-300x249.jpg",
+      "fuente": "Ultimas Noticias",
+      "link": "https://ultimasnoticias.com.ve/lara/sanare-decreta-dia-no-laborable-el-28-d-por-fiesta-de-las-zaragozas/"
+    },
+    {
+      "titulo": "¡Cámara y acción! Viene el IV Festival de Cortos Universitarios",
+      "resumen": "¡Atención, cineastas! Del 17 al 21 de mayo de 2027, Caracas se llenará de talento con el IV Festival Venezolano de Cortometrajes Universitarios. Las inscripciones abren en enero y la gran novedad es q",
+      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/Evento3-1-1536x1024-1-300x200.jpg",
+      "fuente": "Ultimas Noticias",
+      "link": "https://ultimasnoticias.com.ve/cultura/iv-festival-venezolano-de-cortometrajes-universitarios-se-celebrara-del-17-al-21-de-mayo-de-2027/"
+    },
+    {
+      "titulo": "El pesebre andino: una tradición que brilla con fuerza en Mérida",
+      "resumen": "En los Andes venezolanos la Navidad se vive distinto. La familia Lobo Moreno en Mérida lleva 42 años montando su pesebre con un amor increíble, decorando cada rincón de su hogar. Es una tradición que ",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/1002174562-300x132.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/pulso-regional/meridenos-y-trujillanos-mantienen-viva-la-tradicion-del-pesebre-andino/"
-    },
-    {
-      "titulo": "¡Se prendió la rumba en Yaracuy! Chivacoa ya dio el grito de Carnaval",
-      "resumen": "¡Vayan preparando el disfraz! En Chivacoa ya se escuchó el primer grito de Carnaval para lo que será su edición número 41 en el 2027. El Bulevar de la Plaza Bolívar se llenó de alegría para arrancar o",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/1-Inician-las-fiestas-carnestolendas-en-Yaracuy-con-el-grito-de-Carnaval-300x225.jpeg",
-      "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/yaracuy/yaracuy-da-el-grito-de-los-41-carnavales-turisticos-chivacoa-2027/"
-    },
-    {
-      "titulo": "¡Cultura pa' todo el mundo! Reabren el Balcón de Bolívar en Falcón",
-      "resumen": "¡Qué buena noticia para Casigua! El histórico Balcón de Bolívar en el estado Falcón reabrió sus puertas como museo y centro cultural. Gracias al trabajo de la comunidad y las autoridades, se rescató e",
-      "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/balcon1-300x170.png",
-      "fuente": "Ultimas Noticias",
-      "link": "https://ultimasnoticias.com.ve/falcon/reabren-el-balcon-de-bolivar-en-casigua-como-museo/"
     }
   ],
   "tecnologia": [
     {
-      "titulo": "¡Qué locura! Pusieron a correr el GTA 6 en una prueba de embarazo",
-      "resumen": "¡Lo que inventa la gente! Un youtuber llamado MORPH se puso creativo y usó la pantallita de una prueba de embarazo digital para ver el GTA 6. Aunque el juego corre en un Xbox Series X, el pana logró q",
-      "imagen": "https://www.infobae.com/resizer/v2/PLCXTHT7FBAD3EDEMNR42B4V2E.png?auth=8d9ec2cd822dd6f03adcbd7b0c8ead1eb99ae3289cb375e51ac0cf6e0fd3b334&smart=true&width=1280&height=720",
+      "titulo": "¡Mosca con el celular! Cargar el móvil en el carro puede dañar la batería",
+      "resumen": "¡Oído al tambor, conductores! Si vas en un viaje largo, piénsalo dos veces antes de pegar el celular al USB del carro. Resulta que los cambios de voltaje y el calorcito del tablero pueden poner la bat",
+      "imagen": "https://www.infobae.com/resizer/v2/3H7DUE4YSJDYRJ5NVMD7PU6BPI.png?auth=1986f7a8d9eb5b1b4fc4575341e0ebd01fa89c92980bc9666fac11bef7258fa6&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/27/gta-6-de-xbox-series-x-a-un-test-de-embarazo-como-lo-adaptaron-en-una-pantalla-clearblue/"
+      "link": "https://www.infobae.com/tecno/2026/12/27/que-pasa-si-conectas-el-celular-al-puerto-usb-del-auto-durante-un-viaje-largo/"
     },
     {
-      "titulo": "¡Ojo pelao! Harvard te dice cómo usar la Inteligencia Artificial para la salud",
-      "resumen": "Si eres de los que le pregunta todo a ChatGPT o Gemini cuando te duele algo, ¡escucha bien! Un estudio de Harvard dice que estas herramientas son buenas al principio, pero pueden fallar si el usuario ",
-      "imagen": "https://www.infobae.com/resizer/v2/TDRCPKILTZGQ5NVR3HBGXYLI4E.png?auth=607de7b5ea625d4f08cad85231888dde81446e145d52ac3a1b90760da638ef20&smart=true&width=1408&height=768",
+      "titulo": "¡Cuida a tus peluditos del calor! Consejos para perros y gatos",
+      "resumen": "Con este solazo, nuestras mascotas también sufren. Los expertos recomiendan que no les falte agua fresca, sombrita y un lugar ventilado para descansar. ¡Y por lo que más quieras, no los dejes encerrad",
+      "imagen": "https://www.infobae.com/resizer/v2/MZGODQIHGJE2BGMCKF5TISLA2M.png?auth=34ff8b44cf88852d311c7a781880cca55f7440750a9c53edf9fcc4bb12ac0f0a&smart=true&width=2752&height=1536",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/27/quieres-entender-un-diagnostico-medico-asi-debes-usar-la-ia-para-hacerlo-correctamente/"
+      "link": "https://www.infobae.com/tecno/2026/12/27/como-cuidar-a-perros-y-gatos-frente-al-calor-intenso-durante-el-verano/"
     },
     {
-      "titulo": "¡El Bitcoin por las nubes! La criptomoneda rompe récords y pasa los 107 mil verdes",
-      "resumen": "¡El Bitcoin anda imparable, familia! La primera criptomoneda del mundo, creada por Satoshi Nakamoto, alcanzó un máximo histórico superando los 107.000 dólares por unidad. Todo este movimiento se debe ",
-      "imagen": "https://www.infobae.com/resizer/v2/632SZ3DAYBDG7EXG7ZVDZK44X4.jpg?auth=c8ac4d6e01854f77d7945ecac582699cbf523e06a0afff91ce01e733e2c3b06d&smart=true&width=1920&height=1080",
+      "titulo": "¡A echar broma! Las mejores frases para el Día de los Inocentes",
+      "resumen": "¡Llegó el día de los caídos por inocentes! Si quieres vacilarte a tus panas o a la familia por WhatsApp, ya hay una lista de 50 frases finísimas para copiar y pegar. Es el momento perfecto para echar ",
+      "imagen": "https://www.infobae.com/resizer/v2/4TLTNDTGSNDURHKS33AAEUE5YY.jpg?auth=89f71b7cc45315e5134fa6e5f1654d7aa37a7a1e44c3edc778600727943c3f43&smart=true&width=1912&height=1076",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/27/mercado-de-criptomonedas-cual-es-el-valor-de-bitcoin/"
+      "link": "https://www.infobae.com/tecno/2026/12/27/las-50-frases-divertidas-del-dia-de-los-inocentes-para-copiar-y-pegar-en-whatsapp/"
     }
   ]
 }
