@@ -1,50 +1,50 @@
 {
-  "actualizado": "29/12/2026, 06:00 a. m.",
+  "actualizado": "29/12/2026, 12:00 p. m.",
   "motivacional": {
-    "texto": "Acuérdate que el que madruga, Dios lo ayuda, pero el que se toma su cafecito con fe, ¡no hay quien lo pare! Échale pichón a la vida que el sol sale para todos, mi llave.",
+    "texto": "Acuérdate, mi pana: el que se apura, se tropieza, pero el que no arranca, no llega. ¡Dale con todo hoy que el sol sale para todos y el café ya está colao!",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡Austin Reaves se la comió! Metió 40 puntos hasta estando maluco",
-      "resumen": "El chamo Austin Reaves se puso las pilas y, aunque se sentía bien mal antes del juego, sacó la casta con 40 puntos y 9 asistencias. Los Lakers le ganaron a los Grizzlies 110-98 aprovechando que Doncic",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/AP26362185053240-300x200.jpg",
+      "titulo": "¡A la banca por un mes! Kuminga se lesionó el hombro y deja a los Wolves cojeando",
+      "resumen": "¡Qué mala pata, mi gente! Jonathan Kuminga de los Timberwolves estará fuera de tres a cuatro semanas por un esguince en el hombro derecho. El golpe fue contra los Warriors cuando intentaba pasar una c",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/AP26362157956683-300x200.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/basketball/reaves-anota-40-puntos-pese-a-enfermedad/"
+      "link": "https://www.liderendeportes.com/basketball/nba/jonathan-kuminga-estara-fuera-de-accion-entre-tres-y-cuatro-semanas/"
     },
     {
-      "titulo": "¡Puro palo! La LVBP rompe récord con 498 jonrones esta temporada",
-      "resumen": "¡Nuestra pelota está que arde! En la ronda regular 2026-27 se conectaron 498 cuadrangulares, dejando atrás la marca anterior por 52 estacazos. Fue una lluvia de jonrones donde 11 peloteros sacaron 10 ",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Lenyn-Sosa-300x225.png",
+      "titulo": "¡Se prendió el avispero! Cinco equipos andan detrás de Anthony Davis",
+      "resumen": "El futuro de Anthony Davis en los Wizards está más movido que un juego de dominó. Aunque el pívot rinde fino, el equipo no quiere amarrarse con un contrato largo y ya hay cinco franquicias, entre ella",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/10/20261021_220733_0000-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/record-de-498-jonrones-en-la-temporada-de-la-lvbp/"
+      "link": "https://www.liderendeportes.com/basketball/nba/anthony-davis-es-deseado-por-cinco-franquicias/"
     },
     {
-      "titulo": "¡El 'Pupilo' Silvino Bracho mandó en el morrito con 12 salvados!",
-      "resumen": "Silvino Bracho, el orgullo de las Águilas del Zulia, se alzó como el rey de los candados con 12 juegos salvados. El maracucho de 34 años demostró que tiene la clase intacta en sus 25 salidas, dejando ",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2025/11/Silvino-Bracho-300x225.png",
+      "titulo": "¡McDaniels se puso las botas! Los Timberwolves le dieron un baile a los Nuggets",
+      "resumen": "Con 25 puntazos de Jaden McDaniels y un Rudy Gobert que bajó hasta la luna con 20 rebotes, los Timberwolves le ganaron 113-101 a Denver. A pesar de las bajas por lesiones, el equipo sacó la casta y Mc",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/AP26363233169317-300x201.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/silvino-bracho-quedo-lider-con-12-salvados/"
+      "link": "https://www.liderendeportes.com/basketball/nba/mcdaniels-toma-las-riendas-en-la-victoria-ante-nuggets/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡Puro talento! Tres generaciones de los Reyna se juntan en Caracas",
-      "resumen": "Este jueves la cosa se pone buena en San Bernardino. Tatiana, Goyo y la jovencita Mikaela Reyna se montan en la misma tarima para un show de lujo. Será una noche de flamenco, latin-pop y puras histori",
+      "titulo": "¡Puro talento! Tres generaciones de los Reyna se juntan este jueves en Caracas",
+      "resumen": "Prepárense para un choque de talento en San Bernardino. Tatiana, Goyo y la jovencita Mikaela Reyna se montarán en la misma tarima para regalarnos lo mejor del flamenco y el latin-pop. Será una velada ",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/las-tres-generaciones-reyna-celebraran-el-legado-artistico-en-la-palermera-97420-284x300.jpeg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/tres-generaciones-reyna-se-juntan-este-jueves-en-caracas/"
     },
     {
-      "titulo": "¡El cine venezolano está volando! La taquilla se triplicó en 2026",
-      "resumen": "¡Buenas noticias para nuestro séptimo arte! El cine nacional cerró el 2026 con un repunte bárbaro, superando los 170 mil espectadores. Gracias a nuevos recursos financieros y al decreto presidencial, ",
+      "titulo": "¡El cine nacional sacó la cara! El 2026 fue un año de puro éxito en taquilla",
+      "resumen": "¡Epa! Nuestro cine está volando. El 2026 cerró con un repunte histórico de más de 170 mil espectadores, triplicando lo del año pasado. Gracias a un decreto que reactivó los reales para el fondo de fin",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/1795808230885-01-300x205.jpeg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/actualidad/para-el-cnac-2026-fue-el-ano-del-repunte-del-cine-venezolano/"
     },
     {
-      "titulo": "¡A bailar en Sanare! Decretan día libre por las fiestas de Las Zaragozas",
-      "resumen": "En el estado Lara la cosa va a estar movida este 28 de diciembre. El alcalde de Sanare decretó día no laborable para que todo el mundo disfrute de Las Zaragozas. Con 900 disfraces y 14 grupos cultural",
+      "titulo": "¡A bailar en Sanare! Decretan día libre por la fiesta de Las Zaragozas",
+      "resumen": "En el estado Lara la cosa se puso buena porque el 28 de diciembre será feriado en Sanare. Todo para celebrar a Las Zaragozas con más de 900 disfraces y 14 grupos culturales. La rumba arranca tempranit",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/IMG-20261227-WA0035-300x249.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/lara/sanare-decreta-dia-no-laborable-el-28-d-por-fiesta-de-las-zaragozas/"
@@ -52,25 +52,25 @@
   ],
   "tecnologia": [
     {
-      "titulo": "¡La tecnología no juega! Una IA ahora te dice cuándo nace el muchacho",
-      "resumen": "Científicos en Chile están probando una inteligencia artificial que, con una simple ecografía, te calcula la fecha del parto con un margen de error de apenas unos días. Aunque todavía están afinando l",
-      "imagen": "https://www.infobae.com/resizer/v2/GTFPQJYYZFCZBG5OXGVYHCFW3Q.png?auth=d3117b2f25b59f1d87372157b4a4258bf871327c831a0e5f48e62b505b05a135&smart=true&width=2752&height=1536",
+      "titulo": "¡Mosca con el Android! Un virus nuevo anda robando claves y hasta te graba",
+      "resumen": "¡Mucho cuidado, familia! Descubrieron un bicho llamado TZRat que se mete en tu Android para espiar todo lo que haces. El malware puede activar la cámara, el micrófono y hasta grabarte la pantalla sin ",
+      "imagen": "https://www.infobae.com/resizer/v2/53OB5MVHMJE3TJPTZUPFSHH634.png?auth=581c2ec9141e080ee8c8c11dffbaec54bb83c3599d6338ec981c1b7bbf3cff88&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/29/como-funciona-la-ia-que-podria-anticipar-la-fecha-de-parto-tras-una-simple-ecografia/"
+      "link": "https://www.infobae.com/tecno/2026/12/29/alerta-en-android-un-malware-roba-contrasenas-y-puede-activar-la-camara-y-el-microfono/"
     },
     {
-      "titulo": "¡Qué locura! Científicos convierten plástico en vitaminas y proteínas",
-      "resumen": "Los genios del MIT se la ingeniaron para transformar la basura plástica en nutrientes como riboflavina y proteína bovina usando bacterias modificadas. La idea es aprovechar los millones de toneladas d",
-      "imagen": "https://www.infobae.com/resizer/v2/7L35S44V7NH2LMJEHETAYQ4RTA.png?auth=24eb77f5c6402e2e21efbcb2186b7d66221aea48a39d90566fd73a856faa8f0a&smart=true&width=2752&height=1536",
+      "titulo": "¡Qué nivel! Ahora puedes crear aplicaciones para iPhone usando solo el celular",
+      "resumen": "Ya no hace falta tener una computadora carísima para programar. Con la nueva función de ChatGPT y su tecnología Codex Cloud, puedes armar tus aplicaciones de iOS directamente desde el iPhone. Solo le ",
+      "imagen": "https://www.infobae.com/resizer/v2/7F4TXD6F7NFORLFBLUVF5CPOPE.png?auth=ff7e7ca0bc778e7efa2262a0c5717eec636284cf821acd6e81595ea2c1d5a28c&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/29/asi-los-cientificos-del-mit-transforman-residuos-plasticos-en-vitaminas-y-proteinas-comestibles/"
+      "link": "https://www.infobae.com/tecno/2026/12/29/ya-no-necesitas-usar-una-pc-para-crear-aplicaciones-para-ios-chatgpt-te-permite-hacerlo-desde-el-iphone/"
     },
     {
-      "titulo": "¡Pilas con tus datos! Google Chrome estrena función de privacidad",
-      "resumen": "Google Chrome lanzó un botoncito nuevo para pedirle a las páginas web que no anden vendiendo ni compartiendo tu información personal. Por ahora la cosa empezó en California, pero es un gran paso para ",
-      "imagen": "https://www.infobae.com/resizer/v2/ZMQPRPQVGNBT7PVTX47FAVUIKA.png?auth=c355950798df40e248d2192fabcd14f204498fb87b378ac2b547728ce26c8b11&smart=true&width=1920&height=1080",
+      "titulo": "¡Ponle candado a tus chats! Así evitas que Claude use tu información",
+      "resumen": "Si usas la inteligencia artificial de Claude para el trabajo o cosas personales, ponte las pilas. Ahora puedes configurar tu cuenta para que el sistema no use tus conversaciones para entrenar a la máq",
+      "imagen": "https://www.infobae.com/resizer/v2/5B772SFX2VHS3O3OIPXDIVEALA.JPG?auth=d68c407c4d2953e833a4e657bafcb59c856ccb89bebfca3183b619cb7ca48596&smart=true&width=4000&height=2665",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/29/google-chrome-incorpora-una-funcion-para-solicitar-que-las-paginas-web-no-vendan-tus-datos/"
+      "link": "https://www.infobae.com/tecno/2026/12/29/como-evitar-que-claude-utilice-tus-conversaciones-para-entrenar-su-inteligencia-artificial/"
     }
   ]
 }
