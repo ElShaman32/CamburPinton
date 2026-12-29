@@ -1,50 +1,50 @@
 {
-  "actualizado": "29/12/2026, 12:00 p. m.",
+  "actualizado": "29/12/2026, 05:00 p. m.",
   "motivacional": {
-    "texto": "Acuérdate, mi pana: el que se apura, se tropieza, pero el que no arranca, no llega. ¡Dale con todo hoy que el sol sale para todos y el café ya está colao!",
+    "texto": "Mire mi gente, el que nace pa' martillo, del cielo le caen los clavos, pero el que nace venezolano, ¡le echa pichón y convierte cualquier limoncito en la mejor limonada del mundo! ¡Pa' lante es que pa",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡A la banca por un mes! Kuminga se lesionó el hombro y deja a los Wolves cojeando",
-      "resumen": "¡Qué mala pata, mi gente! Jonathan Kuminga de los Timberwolves estará fuera de tres a cuatro semanas por un esguince en el hombro derecho. El golpe fue contra los Warriors cuando intentaba pasar una c",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/AP26362157956683-300x200.jpg",
+      "titulo": "¡Bomba en la NBA! Anthony Davis se muda a los Warriors",
+      "resumen": "¡Agárrate que esto se puso bueno! El pívot Anthony Davis dejará a todos con la boca abierta al unirse a los Golden State Warriors para la temporada 2026-27. Aunque cinco equipos le echaron el ojo, los",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/09/20260930_181726_0000-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/basketball/nba/jonathan-kuminga-estara-fuera-de-accion-entre-tres-y-cuatro-semanas/"
+      "link": "https://www.liderendeportes.com/basketball/nba/anthony-davis-jugara-con-los-warriors/"
     },
     {
-      "titulo": "¡Se prendió el avispero! Cinco equipos andan detrás de Anthony Davis",
-      "resumen": "El futuro de Anthony Davis en los Wizards está más movido que un juego de dominó. Aunque el pívot rinde fino, el equipo no quiere amarrarse con un contrato largo y ya hay cinco franquicias, entre ella",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/10/20261021_220733_0000-300x225.png",
+      "titulo": "El Carrusel Aurinegro se refuerza: Francisco Solé llega al Táchira",
+      "resumen": "El Deportivo Táchira no anda con juegos y ya amarró a su primer fichaje para el 2027. Se trata del argentino Francisco Solé, un mediocampista de 29 años que llega con el pase en la mano para poner ord",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Francisco-Sole-300x194.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/basketball/nba/anthony-davis-es-deseado-por-cinco-franquicias/"
+      "link": "https://www.liderendeportes.com/futbol/futve/tachira-anuncio-a-francisco-sole-como-refuerzo-para-2027/"
     },
     {
-      "titulo": "¡McDaniels se puso las botas! Los Timberwolves le dieron un baile a los Nuggets",
-      "resumen": "Con 25 puntazos de Jaden McDaniels y un Rudy Gobert que bajó hasta la luna con 20 rebotes, los Timberwolves le ganaron 113-101 a Denver. A pesar de las bajas por lesiones, el equipo sacó la casta y Mc",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/AP26363233169317-300x201.jpg",
+      "titulo": "¡A palo limpio! Aron Estrada es el mandamás de diciembre en la LVBP",
+      "resumen": "¡Epa, qué clase de temporada se está mandando Aron Estrada con las Águilas del Zulia! El muchacho se ganó el premio al Jugador del Mes de diciembre tras batear para un impresionante .404. Gracias a su",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/10/Aron-Estrada-2-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/basketball/nba/mcdaniels-toma-las-riendas-en-la-victoria-ante-nuggets/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/aron-estrada-es-el-jugador-del-mes/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡Puro talento! Tres generaciones de los Reyna se juntan este jueves en Caracas",
-      "resumen": "Prepárense para un choque de talento en San Bernardino. Tatiana, Goyo y la jovencita Mikaela Reyna se montarán en la misma tarima para regalarnos lo mejor del flamenco y el latin-pop. Será una velada ",
+      "titulo": "¡Puro talento! Los Reyna arman el parrandón flamenco en Caracas",
+      "resumen": "Este martes la cosa se pone buena en San Bernardino con 'Tres Generaciones Reyna'. En la quinta La Palermera se juntarán la gran Tatiana Reyna, su hijo Goyo y la jovencita Mikaela para un show que pro",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/las-tres-generaciones-reyna-celebraran-el-legado-artistico-en-la-palermera-97420-284x300.jpeg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/tres-generaciones-reyna-se-juntan-este-jueves-en-caracas/"
     },
     {
-      "titulo": "¡El cine nacional sacó la cara! El 2026 fue un año de puro éxito en taquilla",
-      "resumen": "¡Epa! Nuestro cine está volando. El 2026 cerró con un repunte histórico de más de 170 mil espectadores, triplicando lo del año pasado. Gracias a un decreto que reactivó los reales para el fondo de fin",
+      "titulo": "¡Cine venezolano pa' todo el mundo! El 2026 fue un año de récord",
+      "resumen": "¡Qué orgullo, mi gente! El cine nacional sacó pecho este 2026 triplicando la taquilla con más de 170 mil espectadores. Según el CNAC, este repunte histórico se logró gracias a nuevos decretos que inye",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/1795808230885-01-300x205.jpeg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/actualidad/para-el-cnac-2026-fue-el-ano-del-repunte-del-cine-venezolano/"
     },
     {
-      "titulo": "¡A bailar en Sanare! Decretan día libre por la fiesta de Las Zaragozas",
-      "resumen": "En el estado Lara la cosa se puso buena porque el 28 de diciembre será feriado en Sanare. Todo para celebrar a Las Zaragozas con más de 900 disfraces y 14 grupos culturales. La rumba arranca tempranit",
+      "titulo": "¡A bailar en Sanare! Decretan día libre por Las Zaragozas",
+      "resumen": "En el estado Lara la fiesta no para. El alcalde de Sanare decretó el 28 de diciembre como día no laborable para que todo el mundo disfrute de Las Zaragozas. Este año la tradición viene con todo: 900 d",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/IMG-20261227-WA0035-300x249.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/lara/sanare-decreta-dia-no-laborable-el-28-d-por-fiesta-de-las-zaragozas/"
@@ -52,25 +52,25 @@
   ],
   "tecnologia": [
     {
-      "titulo": "¡Mosca con el Android! Un virus nuevo anda robando claves y hasta te graba",
-      "resumen": "¡Mucho cuidado, familia! Descubrieron un bicho llamado TZRat que se mete en tu Android para espiar todo lo que haces. El malware puede activar la cámara, el micrófono y hasta grabarte la pantalla sin ",
-      "imagen": "https://www.infobae.com/resizer/v2/53OB5MVHMJE3TJPTZUPFSHH634.png?auth=581c2ec9141e080ee8c8c11dffbaec54bb83c3599d6338ec981c1b7bbf3cff88&smart=true&width=1920&height=1080",
+      "titulo": "¡Oído al tambor! Los Galaxy Buds ahora sirven como audífonos médicos",
+      "resumen": "Samsung se la comió con una nueva función para sus Galaxy Buds Pro en Estados Unidos. Resulta que la FDA les dio el visto bueno para que funcionen como audífonos para gente con pérdida auditiva leve, ",
+      "imagen": "https://www.infobae.com/resizer/v2/N2LGASPOXJD2NMAMDA7DC4Z3SE.png?auth=638e89d12abdd51191368275fafaadd8be795da240ed304a2a7daf6f2f8404b2&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/29/alerta-en-android-un-malware-roba-contrasenas-y-puede-activar-la-camara-y-el-microfono/"
+      "link": "https://www.infobae.com/tecno/2026/12/29/samsung-activo-en-estados-unidos-la-funcion-de-audifono-de-sus-galaxy-buds-pro-con-aval-de-la-fda/"
     },
     {
-      "titulo": "¡Qué nivel! Ahora puedes crear aplicaciones para iPhone usando solo el celular",
-      "resumen": "Ya no hace falta tener una computadora carísima para programar. Con la nueva función de ChatGPT y su tecnología Codex Cloud, puedes armar tus aplicaciones de iOS directamente desde el iPhone. Solo le ",
-      "imagen": "https://www.infobae.com/resizer/v2/7F4TXD6F7NFORLFBLUVF5CPOPE.png?auth=ff7e7ca0bc778e7efa2262a0c5717eec636284cf821acd6e81595ea2c1d5a28c&smart=true&width=1920&height=1080",
+      "titulo": "¡Elon Musk quiere ponerle Wi-Fi hasta a la Luna!",
+      "resumen": "La gente de SpaceX no se queda quieta y ya pidió permiso para lanzar 'Lunarlink', una red de 605 satélites que darán conexión en la Luna. La idea es que tanto los astronautas que estén caminando por a",
+      "imagen": "https://www.infobae.com/resizer/v2/E2LP5UYRXZBXZF3LY5DDPSVBZE.jpg?auth=1762058ab0ec6aa9015c7148cc8d93800ca5079a34106d221d252c4feecf77a1&smart=true&width=1920&height=1210",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/29/ya-no-necesitas-usar-una-pc-para-crear-aplicaciones-para-ios-chatgpt-te-permite-hacerlo-desde-el-iphone/"
+      "link": "https://www.infobae.com/tecno/2026/12/29/spacex-pide-permiso-para-lanzar-605-satelites-que-darian-conexion-en-la-luna/"
     },
     {
-      "titulo": "¡Ponle candado a tus chats! Así evitas que Claude use tu información",
-      "resumen": "Si usas la inteligencia artificial de Claude para el trabajo o cosas personales, ponte las pilas. Ahora puedes configurar tu cuenta para que el sistema no use tus conversaciones para entrenar a la máq",
-      "imagen": "https://www.infobae.com/resizer/v2/5B772SFX2VHS3O3OIPXDIVEALA.JPG?auth=d68c407c4d2953e833a4e657bafcb59c856ccb89bebfca3183b619cb7ca48596&smart=true&width=4000&height=2665",
+      "titulo": "¡Sácale el jugo al celular! Tips para tus fotos de Año Nuevo",
+      "resumen": "No hace falta ser un profesional para que las fotos del 31 queden de película. Para capturar bien los fuegos artificiales y la cena familiar, solo hay que moverle unos ajustes sencillos a la exposició",
+      "imagen": "https://www.infobae.com/resizer/v2/JHLZZWFEXRHVLNKUV3B6TB2Z6A.png?auth=8200be6f4e105ca97b248b303cca5353ac27063c098bc98ddb2e5e0ad9a6c3b6&smart=true&width=1536&height=1024",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/29/como-evitar-que-claude-utilice-tus-conversaciones-para-entrenar-su-inteligencia-artificial/"
+      "link": "https://www.infobae.com/tecno/2026/12/29/como-tomar-las-mejores-fotos-de-ano-nuevo-con-el-celular-usando-tres-configuraciones-sencillas/"
     }
   ]
 }
