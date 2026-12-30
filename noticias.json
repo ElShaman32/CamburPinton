@@ -1,50 +1,50 @@
 {
-  "actualizado": "30/12/2026, 12:00 p. m.",
+  "actualizado": "30/12/2026, 05:00 p. m.",
   "motivacional": {
-    "texto": "Mire, mi gente, póngale corazón a lo que hace, porque camarón que se duerme se lo lleva la corriente, pero el que madruga y le echa pichón, Dios lo ayuda y le regala un día bien chévere. ¡Pa' lante es",
+    "texto": "Acuérdate, mi pana, que el que madruga coge agua clara, pero el que le echa pichón con alegría y buena vibra, ¡se lleva el botín completo! Pa' lante es pa' allá, que el sol sale para todos.",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "Mac Allister anda con el corazón arrugado esperando noticias del Liverpool",
-      "resumen": "El pana Alexis Mac Allister, campeón del mundo, soltó la lengua sobre su contrato con el Liverpool. Aunque el chamo ama a su club y a la fanaticada, admitió en D-Sports Radio que anda medio triste por",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/09/Alexis-Mac-Allister-300x225.jpg",
+      "titulo": "¡Se quedaron con las ganas! La LVBP le dijo que no al Magallanes",
+      "resumen": "Miren, mi gente, la LVBP le bajó el dedo al reclamo de los Navegantes del Magallanes contra los Tiburones. Los turcos protestaron el juego de comodín diciendo que Maikel García estaba mal inscrito, pe",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/Yadier-Molina-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/futbol/futbol-europeo/alexis-mac-allister-espera-la-decision-del-liverpool-sobre-su-renovacion/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/la-lvbp-desestimo-el-reclamo-del-magallanes/"
     },
     {
-      "titulo": "Lamine Yamal le echa pichón para volver con todo al derbi de Barcelona",
-      "resumen": "El jovencito Lamine Yamal ya está dándole duro al entrenamiento este 30 de diciembre de 2026 para llegar fino al derbi contra el Espanyol. Después de estar fuera por una lesión muscular sufrida el 2 d",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Lamine-Yamal-1-300x225.webp",
+      "titulo": "El PSG sale a pescar refuerzos tras las bajas de sus estrellas",
+      "resumen": "¡Tremendo dolor de cabeza para el PSG! El equipo parisino anda buscando como loco reemplazos para Desiré Doué y Kvicha Kvaratskhelia en este mercado de enero. Los dos cracks se rompieron el ligamento ",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/10/Khvicha-Kvaratskhelia-1-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/futbol/futbol-europeo/lamine-yamal-asume-retos-con-el-fc-barcelona-y-apunta-al-derbi-con-el-espanyol/"
+      "link": "https://www.liderendeportes.com/futbol/futbol-europeo/el-psg-buscaria-en-enero-a-los-reemplazos-de-doue-y-kvaratskhelia/"
     },
     {
-      "titulo": "¡LeBron James es un roble! Triple-doble histórico a sus 41 años",
-      "resumen": "El 'King' James no cree en cuentos y a sus 41 años se mandó un triple-doble de 16 puntos, 10 rebotes y 11 asistencias. Con esta hazaña, guió a los 76ers a darle una paliza de 128-85 a los Kings de Sac",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/AP26364217398239-300x200.jpg",
+      "titulo": "¿Haaland de azulgrana? El rumor que tiene a España de cabeza",
+      "resumen": "¡Epa! El nombre de Erling Haaland vuelve a sonar fuerte para el Barcelona en el 2027. Aunque Laporta siempre ha querido al 'Androide', ahorita dicen que no es la prioridad porque Raphinha y Gavi andan",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/08/Diseno-sin-titulo-86-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/basketball/nba/triple-doble-de-lebron-james-guia-a-76ers-a-triunfo-ante-kings/"
+      "link": "https://www.liderendeportes.com/futbol/haaland-causaria-estragos-en-2027/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡Puro talento! Tres generaciones de los Reyna se juntan en Caracas",
-      "resumen": "Este martes 29 de diciembre, la quinta La Palermera en San Bernardino se viste de gala con 'Tres Generaciones Reyna'. Veremos en un solo escenario a la bailaora Tatiana Reyna, a su hijo Goyo y a su ni",
+      "titulo": "¡Puro talento! Los Reyna se juntan para un show de lujo en Caracas",
+      "resumen": "Este martes la cosa se pone buena en San Bernardino con 'Tres Generaciones Reyna'. En la quinta La Palermera se van a unir Tatiana, Goyo y la jovencita Mikaela Reyna para un espectáculo que promete de",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/las-tres-generaciones-reyna-celebraran-el-legado-artistico-en-la-palermera-97420-284x300.jpeg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/tres-generaciones-reyna-se-juntan-este-jueves-en-caracas/"
     },
     {
-      "titulo": "¡El cine venezolano está volando! La taquilla se triplicó este año",
-      "resumen": "Nuestro cine nacional cerró el 2026 con los motores a millón, superando los 170.000 espectadores. Según el Cnac, esto se logró gracias a un decreto de agosto que inyectó platica al fondo de promoción ",
+      "titulo": "¡Cine nacional pa' todo el mundo! El 2026 fue un año de récord",
+      "resumen": "¡Qué orgullo! El cine venezolano cerró el 2026 por todo lo alto, triplicando la taquilla con más de 170 mil espectadores. Gracias a un decreto que reactivó los reales para el Fonprocine, nuestro sépti",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/1795808230885-01-300x205.jpeg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/actualidad/para-el-cnac-2026-fue-el-ano-del-repunte-del-cine-venezolano/"
     },
     {
-      "titulo": "¡A bailar en Sanare! Decretan día libre por la fiesta de Las Zaragozas",
-      "resumen": "El alcalde de Sanare se puso las alpargatas y decretó el 28 de diciembre como día no laborable para celebrar a Las Zaragozas. Con 900 disfraces y 14 grupos musicales, el pueblo larense recordará la hi",
+      "titulo": "¡A bailar en Sanare! Decretan día libre por Las Zaragozas",
+      "resumen": "¡Preparen los disfraces! En el municipio Andrés Eloy Blanco de Lara, el alcalde Wilmer Granadillo decretó el 28 de diciembre como día no laborable. Todo sea para celebrar a lo grande Las Zaragozas, co",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/IMG-20261227-WA0035-300x249.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/lara/sanare-decreta-dia-no-laborable-el-28-d-por-fiesta-de-las-zaragozas/"
@@ -52,25 +52,25 @@
   ],
   "tecnologia": [
     {
-      "titulo": "Google jubila al Camera Coach: el asistente de fotos se va de los Pixel",
-      "resumen": "Google decidió retirar el 31 de enero de 2027 al Camera Coach, ese asistente con inteligencia artificial de los Pixel 10 y 11. Según explicaron a medios especializados, la herramienta tuvo un uso limi",
-      "imagen": "https://www.infobae.com/resizer/v2/WYXQ24RF6BASTDEDD5K2INPT6E.png?auth=f656169618b34c0a8a09ace27472384490d681c869b3cfe343ab25d2c1870ba4&smart=true&width=1200&height=700",
+      "titulo": "¡Unos chamos brillantes! SpaceX les soltó 100 mil verdes por un hallazgo",
+      "resumen": "¡Vaya puntería! Dos estudiantes de Viena se ganaron 100.000 dólares de SpaceX por encontrar un hueco de seguridad en las antenas de Starlink. Los panas compraron unas antenas usadas, las revisaron y ¡",
+      "imagen": "https://www.infobae.com/resizer/v2/I7KRSL752VCFXIZL4K42E6ALHM.png?auth=845ac30ad0465b3c1a58862352acbcbec296c3551099c5ce63771af6da27128e&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/30/google-eliminara-camera-coach-el-asistente-de-ia-para-sacar-fotos-de-los-pixel-10-y-11/"
+      "link": "https://www.infobae.com/tecno/2026/12/30/spacex-paga-100000-dolares-a-dos-estudiantes-de-viena-por-descubrir-un-grave-fallo-en-las-antenas-de-starlink/"
     },
     {
-      "titulo": "Microsoft advierte: Una IA más inteligente no garantiza una vida mejor",
-      "resumen": "Satya Nadella, el mero mero de Microsoft, soltó una reflexión importante: que la inteligencia artificial sea más potente no significa que la sociedad vaya a mejorar automáticamente. El jefe pide que e",
-      "imagen": "https://www.infobae.com/resizer/v2/GA3RPZOFPBEQ3LQMBB7E7TALZY.jpg?auth=821ad76188611c2eb1b994f9dbbaa26944060e00ef259c80b64774f57389ff43&smart=true&width=7035&height=4690",
+      "titulo": "¡Pillados! Dicen que la IA de Elon Musk aprendió 'copiándose' de otra",
+      "resumen": "¡Se armó el zaperoco tecnológico! Dicen que Grok, la inteligencia artificial de Elon Musk, fue entrenada usando a Claude de la empresa Anthropic sin permiso. Según el New York Times, los ingenieros de",
+      "imagen": "https://www.infobae.com/resizer/v2/MKXPGT2XJBAWHLDLTYNYPLX6WM.JPG?auth=da12a102955de8de2cb450870d5996b7bf20774a18e90362ea09e014d989416c&smart=true&width=3000&height=2000",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/30/microsoft-advierte-que-crear-una-ia-mas-inteligente-no-garantiza-una-sociedad-mejor/"
+      "link": "https://www.infobae.com/tecno/2026/12/30/grok-la-ia-de-elon-musk-habria-sido-entrenada-con-claude-sin-autorizacion-de-anthropic/"
     },
     {
-      "titulo": "¡Qué fino! Gemini de Google funcionará en tu celular hasta sin internet",
-      "resumen": "Google está cocinando una función para que puedas hablar con su inteligencia artificial, Gemini, aunque no tengas ni un poquito de señal o datos. Descubrieron en el código de la app para Android que u",
-      "imagen": "https://www.infobae.com/resizer/v2/SGBURPFDUVANLDJYWCICUYHUOE.jpg?auth=5f36b0a52673a3ae0fd3c4d6986517bc5f4408a36d57fb1f25a5f27ca3d0fccc&smart=true&width=1920&height=1081",
+      "titulo": "¡Pónganse las pilas! En Argentina buscan gente que sepa de IA",
+      "resumen": "Si estás buscando chamba en Argentina, más vale que sepas de Inteligencia Artificial. En el 2026, las ofertas de trabajo que piden saber de IA se multiplicaron por diez. Según los estudios de la CAPE,",
+      "imagen": "https://www.infobae.com/resizer/v2/X5FMJ77IRRD5JBU3AD2OU5W7ZE.png?auth=6f73642c14a830d7adef2292f156ead4642af8b4e6a0f9b74b7d9d5b2f327b44&smart=true&width=2752&height=1536",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/30/gemini-podria-responder-tus-preguntas-sin-conexion-a-internet-la-novedad-que-prepara-google/"
+      "link": "https://www.infobae.com/tecno/2026/12/30/buscar-trabajo-en-argentina-se-multiplican-por-diez-los-pedidos-de-personal-que-sepa-de-ia/"
     }
   ]
 }
