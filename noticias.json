@@ -1,50 +1,50 @@
 {
-  "actualizado": "29/12/2026, 05:00 p. m.",
+  "actualizado": "30/12/2026, 06:00 a. m.",
   "motivacional": {
-    "texto": "Mire mi gente, el que nace pa' martillo, del cielo le caen los clavos, pero el que nace venezolano, ¡le echa pichón y convierte cualquier limoncito en la mejor limonada del mundo! ¡Pa' lante es que pa",
+    "texto": "Acuérdate, mi pana, que el que madruga Dios lo ayuda, pero el que tiene fe y le echa pichón, ¡no hay cerro que lo detenga! ¡Dale que tú puedes!",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡Bomba en la NBA! Anthony Davis se muda a los Warriors",
-      "resumen": "¡Agárrate que esto se puso bueno! El pívot Anthony Davis dejará a todos con la boca abierta al unirse a los Golden State Warriors para la temporada 2026-27. Aunque cinco equipos le echaron el ojo, los",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/09/20260930_181726_0000-300x225.png",
+      "titulo": "¡Pa' encima! Los Tiburones sellaron su pase al Round Robin",
+      "resumen": "Los escualos hicieron la tarea ante su gente y despacharon al Magallanes 4-2 en la Serie de Comodín. Con Simon Muzziotti encendido como el MVP y un pitcheo de lujo de Nabill Crismat, La Guaira aseguró",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Rafael-Marchan-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/basketball/nba/anthony-davis-jugara-con-los-warriors/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/tiburones-amarro-el-ultimo-cupo-al-round-robin/"
     },
     {
-      "titulo": "El Carrusel Aurinegro se refuerza: Francisco Solé llega al Táchira",
-      "resumen": "El Deportivo Táchira no anda con juegos y ya amarró a su primer fichaje para el 2027. Se trata del argentino Francisco Solé, un mediocampista de 29 años que llega con el pase en la mano para poner ord",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Francisco-Sole-300x194.jpg",
+      "titulo": "Wemby y Giannis mandan en los votos pal' Juego de Estrellas",
+      "resumen": "El espigado Victor Wembanyama y el \"Greek Freak\" Giannis Antetokounmpo van volando bajito para ser capitanes en el All-Star. La NBA soltó los primeros números y estos dos cracks lideran sus conferenci",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/Diseno-sin-titulo-22-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/futbol/futve/tachira-anuncio-a-francisco-sole-como-refuerzo-para-2027/"
+      "link": "https://www.liderendeportes.com/basketball/nba/wemby-y-giannis-comandan-las-votaciones-al-juego-de-las-estrellas/"
     },
     {
-      "titulo": "¡A palo limpio! Aron Estrada es el mandamás de diciembre en la LVBP",
-      "resumen": "¡Epa, qué clase de temporada se está mandando Aron Estrada con las Águilas del Zulia! El muchacho se ganó el premio al Jugador del Mes de diciembre tras batear para un impresionante .404. Gracias a su",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/10/Aron-Estrada-2-300x225.png",
+      "titulo": "¡Puro nivel! Maikel García es el criollo 53 en jugar este año",
+      "resumen": "Con la entrada de Maikel García al lineup de los Tiburones, ya son 53 los caballos de Grandes Ligas que han sudado la camiseta en nuestra liga este año. El de La Sabana se unió a la fiesta en el Unive",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2024/01/Maikel-Garcia-1-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/lvbp/aron-estrada-es-el-jugador-del-mes/"
+      "link": "https://www.liderendeportes.com/baseball/lvbp/maikel-garcia-elevo-a-53-cifra-de-bigleaguers-lvbp/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡Puro talento! Los Reyna arman el parrandón flamenco en Caracas",
-      "resumen": "Este martes la cosa se pone buena en San Bernardino con 'Tres Generaciones Reyna'. En la quinta La Palermera se juntarán la gran Tatiana Reyna, su hijo Goyo y la jovencita Mikaela para un show que pro",
+      "titulo": "¡Qué molleja de talento! Los Reyna se juntan en Caracas",
+      "resumen": "La quinta La Palermera se viste de gala con Tatiana, Goyo y Mikaela Reyna. Tres generaciones de una misma sangre derrochando arte, baile y sabor en San Bernardino. Será una noche íntima con vista al Á",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/las-tres-generaciones-reyna-celebraran-el-legado-artistico-en-la-palermera-97420-284x300.jpeg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/tres-generaciones-reyna-se-juntan-este-jueves-en-caracas/"
     },
     {
-      "titulo": "¡Cine venezolano pa' todo el mundo! El 2026 fue un año de récord",
-      "resumen": "¡Qué orgullo, mi gente! El cine nacional sacó pecho este 2026 triplicando la taquilla con más de 170 mil espectadores. Según el CNAC, este repunte histórico se logró gracias a nuevos decretos que inye",
+      "titulo": "¡El cine venezolano está volando! Triplicamos la taquilla",
+      "resumen": "Nuestro cine sacó pecho este año y triplicó la taquilla con más de 170 mil espectadores. Gracias a nuevos empujes financieros, el CNAC celebra que la gente volvió a las salas a ver lo nuestro. Se vien",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/1795808230885-01-300x205.jpeg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/actualidad/para-el-cnac-2026-fue-el-ano-del-repunte-del-cine-venezolano/"
     },
     {
-      "titulo": "¡A bailar en Sanare! Decretan día libre por Las Zaragozas",
-      "resumen": "En el estado Lara la fiesta no para. El alcalde de Sanare decretó el 28 de diciembre como día no laborable para que todo el mundo disfrute de Las Zaragozas. Este año la tradición viene con todo: 900 d",
+      "titulo": "¡A gozar en Sanare! Decretan feriado por Las Zaragozas",
+      "resumen": "En el estado Lara la cosa se pone buena este 28 de diciembre. El alcalde de Sanare decretó día libre para que todo el mundo disfrute de los 900 disfraces y la música de Las Zaragozas. Es una tradición",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/IMG-20261227-WA0035-300x249.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/lara/sanare-decreta-dia-no-laborable-el-28-d-por-fiesta-de-las-zaragozas/"
@@ -52,25 +52,25 @@
   ],
   "tecnologia": [
     {
-      "titulo": "¡Oído al tambor! Los Galaxy Buds ahora sirven como audífonos médicos",
-      "resumen": "Samsung se la comió con una nueva función para sus Galaxy Buds Pro en Estados Unidos. Resulta que la FDA les dio el visto bueno para que funcionen como audífonos para gente con pérdida auditiva leve, ",
-      "imagen": "https://www.infobae.com/resizer/v2/N2LGASPOXJD2NMAMDA7DC4Z3SE.png?auth=638e89d12abdd51191368275fafaadd8be795da240ed304a2a7daf6f2f8404b2&smart=true&width=1920&height=1080",
+      "titulo": "¡Ponte al día! El nuevo iOS 27.3 te pone la vida facilita",
+      "resumen": "Apple soltó la actualización 27.3 y ahora Siri está más \"pilas\" que nunca. Te ayuda a organizar las fotos de los viajes y a limpiar el correo sin tanto protocolo. Además, trae un Safari inteligente y ",
+      "imagen": "https://www.infobae.com/resizer/v2/TSDZAK3IJNETLF7CVKINRP2Y6M.png?auth=58bd69c229dfdd7d784a16685abaac529e975ed09d6ad752a177fe18bb49aa04&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/29/samsung-activo-en-estados-unidos-la-funcion-de-audifono-de-sus-galaxy-buds-pro-con-aval-de-la-fda/"
+      "link": "https://www.infobae.com/tecno/2026/12/30/como-aprovechar-ios-273-para-ordenar-fotos-leer-paginas-largas-y-cuidar-tu-salud-sin-complicarte/"
     },
     {
-      "titulo": "¡Elon Musk quiere ponerle Wi-Fi hasta a la Luna!",
-      "resumen": "La gente de SpaceX no se queda quieta y ya pidió permiso para lanzar 'Lunarlink', una red de 605 satélites que darán conexión en la Luna. La idea es que tanto los astronautas que estén caminando por a",
-      "imagen": "https://www.infobae.com/resizer/v2/E2LP5UYRXZBXZF3LY5DDPSVBZE.jpg?auth=1762058ab0ec6aa9015c7148cc8d93800ca5079a34106d221d252c4feecf77a1&smart=true&width=1920&height=1210",
+      "titulo": "¡Pokémon le ganó el mandado a Zelda en la Nintendo Switch 2!",
+      "resumen": "En Japón la cosa está clara: Pokémon Pokopia es el rey de las descargas este 2026. El juego de los monstruitos dejó atrás hasta al mismísimo remake de Zelda Ocarina of Time en la eShop. Parece que la ",
+      "imagen": "https://www.infobae.com/resizer/v2/ARTQM35VANBHFOKFB2JT4AE4NE.JPG?auth=63f3e3d6bcf194a775e8c2167a8aee1b7b2773cd20f7805bbffb5781758b1f6a&smart=true&width=5152&height=2898",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/29/spacex-pide-permiso-para-lanzar-605-satelites-que-darian-conexion-en-la-luna/"
+      "link": "https://www.infobae.com/tecno/2026/12/30/este-juego-supero-a-zelda-como-el-mas-descargado-de-nintendo-switch-2-en-2026/"
     },
     {
-      "titulo": "¡Sácale el jugo al celular! Tips para tus fotos de Año Nuevo",
-      "resumen": "No hace falta ser un profesional para que las fotos del 31 queden de película. Para capturar bien los fuegos artificiales y la cena familiar, solo hay que moverle unos ajustes sencillos a la exposició",
-      "imagen": "https://www.infobae.com/resizer/v2/JHLZZWFEXRHVLNKUV3B6TB2Z6A.png?auth=8200be6f4e105ca97b248b303cca5353ac27063c098bc98ddb2e5e0ad9a6c3b6&smart=true&width=1536&height=1024",
+      "titulo": "¡Ciencia de la buena! Una IA de Oxford te cuida el corazón",
+      "resumen": "Científicos de Oxford se la comieron con una inteligencia artificial que detecta inflamaciones en el corazón años antes de un infarto. La herramienta analiza tomografías de rutina y pilla lo que el oj",
+      "imagen": "https://www.infobae.com/resizer/v2/HOQOHDMDWVDM3A4QSAOT3FWFXA.png?auth=799d9a349a7cb06b7d77e123dd307e119e01dcfdcf2542c540edc7cdfa3832ef&smart=true&width=2752&height=1536",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/29/como-tomar-las-mejores-fotos-de-ano-nuevo-con-el-celular-usando-tres-configuraciones-sencillas/"
+      "link": "https://www.infobae.com/tecno/2026/12/30/oxford-desarrolla-herramienta-de-ia-que-detecta-inflamacion-del-corazon-antes-de-que-provoque-un-infarto/"
     }
   ]
 }
