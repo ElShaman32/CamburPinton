@@ -1,50 +1,50 @@
 {
-  "actualizado": "30/12/2026, 05:00 p. m.",
+  "actualizado": "31/12/2026, 06:00 a. m.",
   "motivacional": {
-    "texto": "Acuérdate, mi pana, que el que madruga coge agua clara, pero el que le echa pichón con alegría y buena vibra, ¡se lleva el botín completo! Pa' lante es pa' allá, que el sol sale para todos.",
+    "texto": "¡Epa, mi gente! Recuerden que el que madruga, Dios lo ayuda, pero el que lo hace con una sonrisa y un guayoyo en mano, ¡no hay quien lo pare! Pa' lante es pa' allá, porque camarón que se duerme, no di",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡Se quedaron con las ganas! La LVBP le dijo que no al Magallanes",
-      "resumen": "Miren, mi gente, la LVBP le bajó el dedo al reclamo de los Navegantes del Magallanes contra los Tiburones. Los turcos protestaron el juego de comodín diciendo que Maikel García estaba mal inscrito, pe",
+      "titulo": "¡Elián Centeno está mandando en las tablas de Argentina!",
+      "resumen": "El pivot caraqueño Elián Centeno cerró el 2026 volando bajito en la liga argentina con el club Regatas de Corrientes. Por segunda semana seguida se metió en el Quinteto Ideal tras promediar 9.5 puntos",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Elian-Centeno-300x225.jpg",
+      "fuente": "Lider",
+      "link": "https://www.liderendeportes.com/basketball/venezolanos-en-el-exterior/elian-centeno-cerro-el-ano-por-todo-lo-alto-en-argentina/"
+    },
+    {
+      "titulo": "¡El Arsenal no suelta la punta y cierra el año mandando en la Premier!",
+      "resumen": "Los \"Gunners\" terminaron el 2026 por todo lo alto tras remontarle al Fulham 2-1 en un partido que estuvo para alquilar balcón. Con goles de Hincapié y Tzolis, el Arsenal supo darle la vuelta a un marc",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/10/Diseno-sin-titulo-2-300x225.png",
+      "fuente": "Lider",
+      "link": "https://www.liderendeportes.com/futbol/futbol-europeo/el-arsenal-remonto-para-seguir-en-lo-mas-alto-de-la-premier/"
+    },
+    {
+      "titulo": "¡Se quedaron con las ganas! La LVBP le dijo que no al reclamo del Magallanes",
+      "resumen": "La directiva de la LVBP le echó tierrita a la protesta que montaron los Navegantes del Magallanes contra los Tiburones de La Guaira. Los turcos se quejaron por la inscripción de Maikel García en el ro",
       "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/Yadier-Molina-300x225.png",
       "fuente": "Lider",
       "link": "https://www.liderendeportes.com/baseball/lvbp/la-lvbp-desestimo-el-reclamo-del-magallanes/"
-    },
-    {
-      "titulo": "El PSG sale a pescar refuerzos tras las bajas de sus estrellas",
-      "resumen": "¡Tremendo dolor de cabeza para el PSG! El equipo parisino anda buscando como loco reemplazos para Desiré Doué y Kvicha Kvaratskhelia en este mercado de enero. Los dos cracks se rompieron el ligamento ",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/10/Khvicha-Kvaratskhelia-1-300x225.jpg",
-      "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/futbol/futbol-europeo/el-psg-buscaria-en-enero-a-los-reemplazos-de-doue-y-kvaratskhelia/"
-    },
-    {
-      "titulo": "¿Haaland de azulgrana? El rumor que tiene a España de cabeza",
-      "resumen": "¡Epa! El nombre de Erling Haaland vuelve a sonar fuerte para el Barcelona en el 2027. Aunque Laporta siempre ha querido al 'Androide', ahorita dicen que no es la prioridad porque Raphinha y Gavi andan",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/08/Diseno-sin-titulo-86-300x225.png",
-      "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/futbol/haaland-causaria-estragos-en-2027/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡Puro talento! Los Reyna se juntan para un show de lujo en Caracas",
-      "resumen": "Este martes la cosa se pone buena en San Bernardino con 'Tres Generaciones Reyna'. En la quinta La Palermera se van a unir Tatiana, Goyo y la jovencita Mikaela Reyna para un espectáculo que promete de",
+      "titulo": "¡Puro sabor y casta! Tres generaciones de los Reyna se juntan en Caracas",
+      "resumen": "Este martes la quinta La Palermera en San Bernardino se va a poner buena con el show \"Tres Generaciones Reyna\". Veremos en un mismo escenario a la bailaora Tatiana Reyna, a su hijo Goyo y a la jovenci",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/las-tres-generaciones-reyna-celebraran-el-legado-artistico-en-la-palermera-97420-284x300.jpeg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/tres-generaciones-reyna-se-juntan-este-jueves-en-caracas/"
     },
     {
-      "titulo": "¡Cine nacional pa' todo el mundo! El 2026 fue un año de récord",
-      "resumen": "¡Qué orgullo! El cine venezolano cerró el 2026 por todo lo alto, triplicando la taquilla con más de 170 mil espectadores. Gracias a un decreto que reactivó los reales para el Fonprocine, nuestro sépti",
+      "titulo": "¡El cine venezolano está en su mejor momento! La taquilla se triplicó en 2026",
+      "resumen": "¡Qué orgullo, mi gente! Nuestro cine cerró el año con más de 170 mil espectadores, triplicando lo que se hizo el año pasado. Según el Cnac, esto se logró gracias a nuevos decretos que devolvieron los ",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/1795808230885-01-300x205.jpeg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/actualidad/para-el-cnac-2026-fue-el-ano-del-repunte-del-cine-venezolano/"
     },
     {
-      "titulo": "¡A bailar en Sanare! Decretan día libre por Las Zaragozas",
-      "resumen": "¡Preparen los disfraces! En el municipio Andrés Eloy Blanco de Lara, el alcalde Wilmer Granadillo decretó el 28 de diciembre como día no laborable. Todo sea para celebrar a lo grande Las Zaragozas, co",
+      "titulo": "¡A bailar en Sanare! Decretan día libre por la fiesta de Las Zaragozas",
+      "resumen": "En el municipio Andrés Eloy Blanco de Lara se armó la gozadera porque el alcalde decretó el 28 de diciembre como día no laborable. Todo esto para celebrar a lo grande la tradición de Las Zaragozas, qu",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/IMG-20261227-WA0035-300x249.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/lara/sanare-decreta-dia-no-laborable-el-28-d-por-fiesta-de-las-zaragozas/"
@@ -52,25 +52,25 @@
   ],
   "tecnologia": [
     {
-      "titulo": "¡Unos chamos brillantes! SpaceX les soltó 100 mil verdes por un hallazgo",
-      "resumen": "¡Vaya puntería! Dos estudiantes de Viena se ganaron 100.000 dólares de SpaceX por encontrar un hueco de seguridad en las antenas de Starlink. Los panas compraron unas antenas usadas, las revisaron y ¡",
-      "imagen": "https://www.infobae.com/resizer/v2/I7KRSL752VCFXIZL4K42E6ALHM.png?auth=845ac30ad0465b3c1a58862352acbcbec296c3551099c5ce63771af6da27128e&smart=true&width=1920&height=1080",
+      "titulo": "¡Como el juego de Pac-Man! Crean cápsulas para limpiar el agua sucia",
+      "resumen": "Científicos de Chicago y Nueva York se inspiraron en el famoso Pac-Man para crear unas cápsulas huecas que atrapan mugre en el agua. El invento usa la turbulencia de los líquidos para capturar partícu",
+      "imagen": "https://www.infobae.com/resizer/v2/TTPA6E3T2NDYVF3Y22LIFBFL7M.png?auth=655d9d8bc1afc5bf0b987261b0b8d43d0a4a0e66ef0a149b48b266e2676d0f25&smart=true&width=2752&height=1536",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/30/spacex-paga-100000-dolares-a-dos-estudiantes-de-viena-por-descubrir-un-grave-fallo-en-las-antenas-de-starlink/"
+      "link": "https://www.infobae.com/tecno/2026/12/31/como-son-las-capsulas-inspiradas-en-pac-man-que-podrian-limpiar-agua-contaminada/"
     },
     {
-      "titulo": "¡Pillados! Dicen que la IA de Elon Musk aprendió 'copiándose' de otra",
-      "resumen": "¡Se armó el zaperoco tecnológico! Dicen que Grok, la inteligencia artificial de Elon Musk, fue entrenada usando a Claude de la empresa Anthropic sin permiso. Según el New York Times, los ingenieros de",
-      "imagen": "https://www.infobae.com/resizer/v2/MKXPGT2XJBAWHLDLTYNYPLX6WM.JPG?auth=da12a102955de8de2cb450870d5996b7bf20774a18e90362ea09e014d989416c&smart=true&width=3000&height=2000",
+      "titulo": "¡Un anillo que te avisa cuando estás estresado! La tecnología se puso las pilas",
+      "resumen": "Investigadores de la USC inventaron un anillo que usa luz infrarroja para detectar si estás pasando un mal rato antes de que tú mismo te des cuenta. A diferencia de los relojes viejos, este aparato mi",
+      "imagen": "https://www.infobae.com/resizer/v2/W2XCLRWIRZDWTCULJBQUELPO7E.jpeg?auth=27639cd06415b1edfc7d4a042bc759a5af11647197deb380230acecf7b9c1b4f&smart=true&width=2720&height=1530",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/30/grok-la-ia-de-elon-musk-habria-sido-entrenada-con-claude-sin-autorizacion-de-anthropic/"
+      "link": "https://www.infobae.com/tecno/2026/12/31/desarrollan-un-anillo-con-luz-infrarroja-que-podria-identificar-senales-de-estres/"
     },
     {
-      "titulo": "¡Pónganse las pilas! En Argentina buscan gente que sepa de IA",
-      "resumen": "Si estás buscando chamba en Argentina, más vale que sepas de Inteligencia Artificial. En el 2026, las ofertas de trabajo que piden saber de IA se multiplicaron por diez. Según los estudios de la CAPE,",
-      "imagen": "https://www.infobae.com/resizer/v2/X5FMJ77IRRD5JBU3AD2OU5W7ZE.png?auth=6f73642c14a830d7adef2292f156ead4642af8b4e6a0f9b74b7d9d5b2f327b44&smart=true&width=2752&height=1536",
+      "titulo": "¡Zapatos inteligentes! Ahora tus pies te dirán cómo anda tu circulación",
+      "resumen": "En Corea del Sur diseñaron unos zapatos que, mientras caminas, chequean cómo está la sangre en tus piernas. El sistema aprovecha la presión del talón para ver el color de la piel y calcular cuánto tar",
+      "imagen": "https://www.infobae.com/resizer/v2/DFFPRUPUKJFX5DPJQIYF6O6VI4.png?auth=47adbae94cec0683820f06faf3e0e61d12fe72ae0fce8f298c5d980c66b87b87&smart=true&width=2752&height=1536",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2026/12/30/buscar-trabajo-en-argentina-se-multiplican-por-diez-los-pedidos-de-personal-que-sepa-de-ia/"
+      "link": "https://www.infobae.com/tecno/2026/12/31/crean-un-zapato-inteligente-que-podria-detectar-problemas-circulatorios-al-caminar-como-funciona/"
     }
   ]
 }
