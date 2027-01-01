@@ -1,50 +1,50 @@
 {
-  "actualizado": "01/01/2027, 12:00 p. m.",
+  "actualizado": "01/01/2027, 05:00 p. m.",
   "motivacional": {
-    "texto": "Acuérdate, mi pana: el que madruga, Dios lo ayuda, pero el que le echa pichón con una sonrisa, ¡ese es el que llega lejos y disfruta el camino! ¡Dale que tú puedes!",
+    "texto": "Acuérdate, mi pana: el que no arriesga no gana, y el que se queda sentado esperando que el mango caiga solo, se queda con las ganas. ¡Échale pichón que hoy es tu día!",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡Jamal Murray se la comió! Los Nuggets mandaron a la lona a los Timberwolves",
-      "resumen": "¡Epa, mi gente! Jamal Murray se puso la capa de héroe y anotó 32 puntos para que Denver le ganara 123-114 a Minnesota. Aunque Jokic andaba medio enredado con las faltas, igual se mandó su doble-doble.",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Diseno-sin-titulo-57-300x225.png",
+      "titulo": "¡Los Saints van con todo! Spencer Rattler busca prender los motores ante Atlanta",
+      "resumen": "Los Saints de Nueva Orleans llegan a Atlanta con las pilas puestas tras dos victorias seguidas, tratando de cerrar la temporada con la frente en alto. Mientras tanto, los Falcons andan de capa caída c",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2027/01/AP26365768115485-300x200.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/basketball/nba/jamal-murray-lidera-el-triunfo-de-los-denver-nuggets-ante-los-minnesota/"
+      "link": "https://www.liderendeportes.com/mas-deportes/spencer-rattler-busca-mantener-en-marcha-el-ataque-de-saints/"
     },
     {
-      "titulo": "¡Sin ratón! El Barcelona arrancó el 2027 dándole duro al entrenamiento",
-      "resumen": "Los panas del Barça no perdieron tiempo y, apenas pasó el Año Nuevo, Hansi Flick los puso a sudar la gota gorda en la Ciutat Esportiva. Nada de distracciones ni fiestas largas, porque el derbi contra ",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/08/Diseno-sin-titulo-68-300x225.png",
+      "titulo": "¡Qué nivel! Lando Norris recibe tremendo reconocimiento del Rey tras ganar la F1",
+      "resumen": "El piloto de McLaren, Lando Norris, anda volando bajito pero con clase, porque lo nombraron Miembro de la Orden del Imperio Británico. Después de coronarse en la F1 en 2025, el chamo entró en la lista",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/10/Lando-Norris-1-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/futbol/futbol-europeo/el-barcelona-realizo-su-primer-entrenamiento-de-2027/"
+      "link": "https://www.liderendeportes.com/mas-deportes/motor/lando-norris-y-otros-deportistas-reciben-honores-de-ano-nuevo-del-reino-unido/"
     },
     {
-      "titulo": "¿Andy Pettitte al Salón de la Fama? El debate está que arde para el 2026",
-      "resumen": "Se armó la polémica con Andy Pettitte y su posible entrada al templo de los inmortales. El hombre lanzó 18 años y fue tremendo caballo, pero algunos dicen que le faltó ese 'extra' para ser una leyenda",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2027/01/wsbfw8idi2glbrjtzxqb-300x169.jpeg",
+      "titulo": "¡Mala racha para el chamo! Endrick se lesiona y va directo al quirófano",
+      "resumen": "El Real Madrid confirmó una noticia que nos dejó fríos: el delantero Endrick sufrió una fractura en la base del primer metatarsiano del pie izquierdo. El chamo de 20 años se lastimó entrenando y ahora",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/Endrick-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/baseball/baseball-grandes-ligas/los-argumentos-de-andy-pettitte-para-el-salon-de-la-fama/"
+      "link": "https://www.liderendeportes.com/futbol/futbol-europeo/endrick-nueva-baja-para-el-real-madrid/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡Tremendo rumbón! VTV recibe el 2027 con la Billo's y la Dimensión Latina",
-      "resumen": "¡Preparen las uvas! VTV botará la casa por la ventana este 31 de diciembre con un especial de lujo. Desde las 8:00 pm, la Dimensión Latina, la Billo’s Caracas Boys y los Cardenales del Éxito pondrán a",
+      "titulo": "¡A bailar se ha dicho! VTV recibe el 2027 con puro sabor venezolano",
+      "resumen": "Prepárense para las uvas porque VTV viene con todo para despedir el 2026. El programa Campanadas VTV arranca a las 8:00 pm con un cartel de lujo: la Dimensión Latina, la Billo’s Caracas Boys y los Car",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/Estudio-2-VTV-300x200.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/actualidad/vtv-recibira-2027-en-vivo-con-la-dimension-latina-billos-y-cardenales-del-exito/"
     },
     {
-      "titulo": "¡Puro talento! Los Reyna se juntan en San Bernardino para un show de lujo",
-      "resumen": "Este martes la cosa es en La Palermera con las tres generaciones de los Reyna. Tatiana, Goyo y la jovencita Mikaela se montarán en la misma tarima para regalarnos una noche de flamenco y pop latino co",
+      "titulo": "¡Puro talento en familia! Los Reyna se juntan en San Bernardino este martes",
+      "resumen": "La quinta La Palermera se va a llenar de arte con Tres Generaciones Reyna. En una misma tarima veremos a la bailaora Tatiana Reyna, a su hijo Goyo y a su nieta Mikaela. Será una velada íntima con sabo",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/las-tres-generaciones-reyna-celebraran-el-legado-artistico-en-la-palermera-97420-284x300.jpeg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/tres-generaciones-reyna-se-juntan-este-jueves-en-caracas/"
     },
     {
-      "titulo": "¡El cine venezolano está volando! Más de 170 mil personas fueron a las salas",
-      "resumen": "¡Qué buena noticia! El cine nacional cerró el 2026 por todo lo alto, triplicando la cantidad de gente que fue a ver nuestras películas. Gracias a nuevos incentivos y al empuje del CNAC, más de 170.000",
+      "titulo": "¡El cine nacional está mandando! Más de 170 mil personas fueron a las salas en 2026",
+      "resumen": "El cine venezolano cerró el 2026 por todo lo alto, triplicando la taquilla del año pasado. Gracias al impulso del Decreto Presidencial N° 5.391, el Fonprocine recuperó fuerza y la gente respondió yend",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/1795808230885-01-300x205.jpeg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/actualidad/para-el-cnac-2026-fue-el-ano-del-repunte-del-cine-venezolano/"
@@ -52,25 +52,25 @@
   ],
   "tecnologia": [
     {
-      "titulo": "¡Tremendo susto! Ciberataque puso a correr a los hospitales en el Reino Unido",
-      "resumen": "Los hackers no perdonan ni en Navidad. El grupo Circle Health Group tuvo que apagar sus computadoras tras un ataque cibernético que afectó a más de 50 hospitales privados. Ahorita están investigando q",
-      "imagen": "https://www.infobae.com/resizer/v2/3I2SN5YYWJGRVKUCOCEKG6DE4U.png?auth=204cac083c099e304fb0d9b3e7f67d29475bb01701d653fe275394b6c63eef23&smart=true&width=2720&height=1530",
+      "titulo": "¡Qué locura! Ahora puedes jugar GTA: San Andreas en un Nintendo 3DS",
+      "resumen": "Un desarrollador independiente se lanzó una jugada maestra y logró que el clásico GTA: San Andreas corra en una New Nintendo 3DS. No es nada oficial de Rockstar, pero el port funciona de maravilla, us",
+      "imagen": "https://www.infobae.com/resizer/v2/V63FMTWHQVE7NCOL6DIJ2TSMNY.png?auth=2d36800d73f2ab868ca5e3a81231cafbd359918fa0319473086a26bf2a5a0721&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2027/01/01/un-ciberataque-dejo-sin-sistemas-al-mayor-grupo-de-hospitales-privados-del-reino-unido/"
+      "link": "https://www.infobae.com/tecno/2027/01/01/gta-san-andreas-se-puede-ejecutar-en-un-nintendo-3ds-gracias-a-un-port-no-oficial/"
     },
     {
-      "titulo": "¿Se te cierran las apps en el Samsung? No te paniquees, aquí está la solución",
-      "resumen": "Si tu Samsung anda echando broma y las aplicaciones se cierran solas, ¡tranquilo! No hace falta que borres todo el teléfono. Samsung dice que primero revises el internet o si tienes la memoria full. H",
-      "imagen": "https://www.infobae.com/resizer/v2/J2PDXLHHXVEU5C46KJHUAAIW7Q.JPG?auth=e5bcbe3c60bcbea43a8bfa9b07a0199a60872ef4671f94e8adad381a00885127&smart=true&width=6000&height=4000",
+      "titulo": "¡Vayan ahorrando! Estos son los juegazos que vienen para PS5 en 2027",
+      "resumen": "Si eres fanático de la PlayStation, prepárate porque el 2027 viene cargado. Ya se asoman títulos como God of War: Laufey, Tomb Raider: Legacy of Atlantis y hasta el esperado Kingdom Hearts IV. Aunque ",
+      "imagen": "https://www.infobae.com/resizer/v2/UH6L7JADPNBQRJODVN2UQBLINA.webp?auth=46cec6ff38cbcab6389785a03e3024ce3dc03d9f780e21c674c0cb6bcdde6c2d&smart=true&width=1200&height=630",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2027/01/01/como-arreglar-las-apps-que-se-cierran-en-un-samsung-galaxy-sin-restablecer-el-telefono/"
+      "link": "https://www.infobae.com/tecno/2027/01/01/juegos-de-ps5-en-2027-20-estrenos-que-ya-estan-confirmados/"
     },
     {
-      "titulo": "¡Ojo con la IA! Los grandes de la tecnología aceptan que los vigilen",
-      "resumen": "OpenAI, Meta y otros duros de la inteligencia artificial contrataron a auditores externos para que revisen si sus sistemas son seguros. La idea es cumplir con un trato que hicieron con la Casa Blanca ",
-      "imagen": "https://www.infobae.com/resizer/v2/LH3BDYO6CNBH5MMB7GGGN3DU6M.png?auth=d45b476ad554b664326dcc308934e0f8321c6992b62a46c5a7bc0d047d7c3d11&smart=true&width=1920&height=1080",
+      "titulo": "¡Ni Pelé se atrevió a tanto! Los robots de Elon Musk ya juegan fútbol",
+      "resumen": "Tesla mostró un video donde dos robots Optimus se echan una partida de fútbol como si nada. Las unidades A y B corrieron, defendieron y hasta patearon al arco en grama artificial. Al final, el Optimus",
+      "imagen": "https://www.infobae.com/resizer/v2/STQCKEHUANBQFDFUGJMYKQOMFU.png?auth=e7320893c67794c847f03b4842e6f89fa3bb1e45ef6e8c1b38cff33564e047b9&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2027/01/01/openai-meta-y-anthropic-contratan-auditores-externos-para-revisar-la-seguridad-de-sus-modelos-de-inteligencia-artificial/"
+      "link": "https://www.infobae.com/tecno/2027/01/01/dos-robots-optimus-de-elon-musk-ya-juegan-futbol-como-si-fueran-humanos/"
     }
   ]
 }
