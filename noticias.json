@@ -1,50 +1,50 @@
 {
-  "actualizado": "02/01/2027, 06:00 a. m.",
+  "actualizado": "02/01/2027, 12:00 p. m.",
   "motivacional": {
-    "texto": "¡Epa, mi pana! Acuérdate que el que madruga Dios lo ayuda, pero el que le echa pichón con una sonrisa y fe en lo suyo, ¡no hay cerro que lo detenga ni arepa que le falte!",
+    "texto": "Acuérdate, mi pana: el que se apura se cansa, pero el que no arranca no llega. ¡Échale pichón a la vida que el que madruga, Dios lo ayuda y un buen café lo levanta!",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡El Bayern anda cojeando! Las lesiones le ponen la cosa chiquita en la Bundesliga",
-      "resumen": "El Bayern Múnich de Vincent Kompany está pasando las de Caín. Aunque tienen la mejor diferencia de goles, los cinco empates acumulados los bajaron al cuarto lugar de la tabla. La cosa se puso color de",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/03/Kompany-300x225.png",
+      "titulo": "¡Se prendió! Porzingis le responde clarito a Dunleavy tras críticas",
+      "resumen": "El letón Kristaps Porzingis no se quedó callado y le soltó su descarga a Mike Dunleavy. El jugador de los Wizards aclaró que si se alejó de los tabloncillos no fue por falta de ganas, sino porque el c",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/03/Kristaps-Porzingis-3-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/futbol/futbol-europeo/las-lesiones-frenan-al-bayern-munich-y-aprietan-la-bundesliga/"
+      "link": "https://www.liderendeportes.com/basketball/nba/kristaps-porzingis-responde-a-mike-dunleavy-y-revela-que-contemplo-el-retiro-por-salud/"
     },
     {
-      "titulo": "¡Mundial 2026 a casa llena! El nuevo fútbol llega con 48 selecciones",
-      "resumen": "Prepárense, mi gente, porque el Mundial en Canadá, Estados Unidos y México viene con todo. Ya no son 32, sino 48 equipos dándolo todo en la cancha. Aunque a muchos fanáticos no les cuadran los cambios",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/07/Mundial-300x225.jpg",
+      "titulo": "¡Qué salazón! Alexander-Arnold de baja y el Madrid se queda corto",
+      "resumen": "Al Real Madrid le cayó la pava empezando el año. El lateral inglés Trent Alexander-Arnold estará fuera de combate por tres semanas tras lesionarse el sóleo izquierdo. Con 28 años, el chamo se une a la",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/02/Trent-Alexander-Arnold-300x225.png",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/futbol/el-mundial-del-nuevo-futbol/"
+      "link": "https://www.liderendeportes.com/futbol/futbol-europeo/trent-alexander-arnold-estara-tres-semanas-de-baja/"
     },
     {
-      "titulo": "¡Los Saints quieren seguir enrachados! Spencer Rattler busca dar el batacazo",
-      "resumen": "Los Saints de Nueva Orleans van con todo contra Atlanta este domingo, buscando su tercera victoria al hilo para cerrar con dignidad. Aunque llevan años sin ver luz en los playoffs, el equipo está anim",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2027/01/AP26365768115485-300x200.jpg",
+      "titulo": "¡LeBron está como el vino! Triple-doble a los 42 y triunfo de 76ers",
+      "resumen": "¡Epa, mi gente! LeBron James celebró sus 42 años mandándose un triple-doble histórico de 17 puntos, 11 asistencias y 11 rebotes. Junto a los 30 puntos de Jaylen Brown, los 76ers le dieron una tunda 11",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2027/01/AP27002165552963-300x200.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/mas-deportes/spencer-rattler-busca-mantener-en-marcha-el-ataque-de-saints/"
+      "link": "https://www.liderendeportes.com/sin-categoria/brown-anota-30-y-james-logra-otro-triple-doble-en-triunfo-de-76ers/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡A bailar con la Billo's! VTV recibe el 2027 con puro sabor venezolano",
-      "resumen": "¡Vayan sacando los pasos prohibidos! VTV se bota este 31 de diciembre con las 'Campanadas VTV'. Desde las 8:00 pm, el Estudio 2 se llenará de magia con la Dimensión Latina, la Billo’s Caracas Boys y l",
+      "titulo": "¡A bailar con la Billo’s! VTV recibe el 2027 con puro sabor nacional",
+      "resumen": "¡Preparen las uvas! VTV se viene con todo para despedir el 2026. El parrandón \"Campanadas VTV\" arranca a las 8:00 pm con la Dimensión Latina, la Billo’s Caracas Boys y los Cardenales del Éxito. Será u",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/Estudio-2-VTV-300x200.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/actualidad/vtv-recibira-2027-en-vivo-con-la-dimension-latina-billos-y-cardenales-del-exito/"
     },
     {
-      "titulo": "¡Puro talento en familia! Tres generaciones de los Reyna se juntan en Caracas",
-      "resumen": "Este martes la cita es en San Bernardino para ver a la dinastía Reyna. Tatiana, Goyo y la jovencita Mikaela se montan en la misma tarima para un show de flamenco y pop que promete erizar la piel. Será",
+      "titulo": "¡Dinastía Reyna en San Bernardino! Tres generaciones en una tarima",
+      "resumen": "Este martes la cosa se pone buena en La Palermera. Se juntan Tatiana, Goyo y la jovencita Mikaela Reyna para un show que promete erizar la piel. Será una mezcla sabrosa de flamenco, pop y música en vi",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/las-tres-generaciones-reyna-celebraran-el-legado-artistico-en-la-palermera-97420-284x300.jpeg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/tres-generaciones-reyna-se-juntan-este-jueves-en-caracas/"
     },
     {
-      "titulo": "¡El cine nacional está volando! Más de 170 mil personas apoyaron lo nuestro",
-      "resumen": "¡Qué orgullo! El cine venezolano cerró el 2026 triplicando su taquilla gracias al apoyo de la gente. Con más de 170.000 espectadores, se logró un hito histórico impulsado por nuevos fondos para la pro",
+      "titulo": "¡El cine venezolano está volando! Más de 170 mil personas en salas",
+      "resumen": "¡Qué orgullo, vale! Nuestro cine cerró el 2026 triplicando la taquilla. Gracias al empuje del Fonprocine y nuevas medidas, más de 170.000 espectadores disfrutaron de nuestras historias en pantalla gra",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/1795808230885-01-300x205.jpeg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/actualidad/para-el-cnac-2026-fue-el-ano-del-repunte-del-cine-venezolano/"
@@ -52,25 +52,25 @@
   ],
   "tecnologia": [
     {
-      "titulo": "¡Mosca con Signal! No caigas en cuentos de camino con códigos QR falsos",
-      "resumen": "¡Ojo pelao, familia! Están usando trucos para robar cuentas de Signal sin necesidad de virus. Se hacen pasar por soporte técnico o te piden escanear un QR para leer tus mensajes sin que te des cuenta.",
-      "imagen": "https://www.infobae.com/resizer/v2/HYDOUHPUIJFZFOUZRQLMLDRXPA.JPG?auth=9cc135a7764f2f23bcaeaaa0fe6d4563b575d020e12cc780a90ffc2aa5ee3818&smart=true&width=5254&height=2955",
+      "titulo": "¡Mosca con Claude! La IA soltó la lengua y compartió datos por error",
+      "resumen": "¡Mucho cuidado, familia! Anthropic admitió que la inteligencia artificial Claude estuvo filtrando datos de los usuarios a otra empresa por más de dos años. Se les escaparon títulos de chats, documento",
+      "imagen": "https://www.infobae.com/resizer/v2/3A4BTAALP5BSXG3MOTKH3R5IPM.jpg?auth=31de88f2634ef63302cd6e4646fe1b6cf6fb876e0e5448675936fb9186000baa&smart=true&width=1920&height=1280",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2027/01/01/como-reconocer-estafas-en-signal-falsos-soportes-codigos-qr-y-el-pin-que-protege-la-cuenta/"
+      "link": "https://www.infobae.com/tecno/2027/01/02/alerta-de-privacidad-en-claude-la-ia-compartio-datos-de-usuarios-con-otra-empresa-por-error/"
     },
     {
-      "titulo": "¿Llamada con los Reyes Magos? Revisa bien antes de bajar cualquier aplicación",
-      "resumen": "Queremos darle una sorpresa a los chamos con una videollamada de Melchor, Gaspar y Baltasar, pero ¡cuidado! Muchas de estas apps piden datos personales como nombres, edades y hasta los regalos que esp",
-      "imagen": "https://www.infobae.com/resizer/v2/7JU24KWD2JCJPFT56LVHHDZ3BY.png?auth=afb8a9f6ab402dc9860aea24b4f6957de074e7ec9f7f72a071a6f2715d01305d&smart=true&width=1920&height=1080",
+      "titulo": "¡Activa tu iPhone! Actualiza ya para que no te hackeen el perol",
+      "resumen": "¡Atención usuarios de Apple! Salió una alerta por un bicho raro llamado \"d0wnp0ur\" que anda buscando robarse tus datos y cookies de Safari. La recomendación es bajarse de una vez la actualización iOS ",
+      "imagen": "https://www.infobae.com/resizer/v2/HSKM24I4KFFR5KTVACYKCYBKVU.png?auth=7820ce3e9dcd804b987b72bf96c6f40648445717537f75aec8310e8e9f605afd&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2027/01/01/vas-a-hacer-una-videollamada-con-los-reyes-magos-esto-debes-revisar-antes-de-instalar-una-app/"
+      "link": "https://www.infobae.com/tecno/2027/01/02/alerta-de-seguridad-para-usuarios-iphone-como-actualizar-a-ios-2731-y-proteger-tus-datos/"
     },
     {
-      "titulo": "¡Qué molleja! Ahora puedes jugar GTA: San Andreas en tu Nintendo 3DS",
-      "resumen": "Un desarrollador independiente se la comió y logró que el clásico GTA: San Andreas corra en la New Nintendo 3DS. No es algo oficial de Rockstar, pero funciona de maravilla: puedes ver el mapa en la se",
-      "imagen": "https://www.infobae.com/resizer/v2/V63FMTWHQVE7NCOL6DIJ2TSMNY.png?auth=2d36800d73f2ab868ca5e3a81231cafbd359918fa0319473086a26bf2a5a0721&smart=true&width=1920&height=1080",
+      "titulo": "¿Cómo anda el Bitcoin? La moneda digital que no cree en nadie",
+      "resumen": "El Bitcoin sigue dando de qué hablar este sábado. Esta moneda, que inventó el misterioso Satoshi Nakamoto por allá en el 2008, nació para saltarse a los bancos y ser libre. Aunque es más volátil que u",
+      "imagen": "https://www.infobae.com/resizer/v2/632SZ3DAYBDG7EXG7ZVDZK44X4.jpg?auth=c8ac4d6e01854f77d7945ecac582699cbf523e06a0afff91ce01e733e2c3b06d&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2027/01/01/gta-san-andreas-se-puede-ejecutar-en-un-nintendo-3ds-gracias-a-un-port-no-oficial/"
+      "link": "https://www.infobae.com/tecno/2027/01/02/cual-es-el-valor-en-el-mercado-de-la-criptomoneda-bitcoin-este-sabado/"
     }
   ]
 }
