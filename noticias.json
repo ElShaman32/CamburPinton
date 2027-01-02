@@ -1,50 +1,50 @@
 {
-  "actualizado": "02/01/2027, 12:00 p. m.",
+  "actualizado": "02/01/2027, 05:00 p. m.",
   "motivacional": {
-    "texto": "Acuérdate, mi pana: el que se apura se cansa, pero el que no arranca no llega. ¡Échale pichón a la vida que el que madruga, Dios lo ayuda y un buen café lo levanta!",
+    "texto": "¡Epa, mi pana! Acuérdate que el que madruga, Dios lo ayuda, pero el que le echa pichón con alegría y su arepa bien rellena, ¡no hay obstáculo que lo detenga!",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡Se prendió! Porzingis le responde clarito a Dunleavy tras críticas",
-      "resumen": "El letón Kristaps Porzingis no se quedó callado y le soltó su descarga a Mike Dunleavy. El jugador de los Wizards aclaró que si se alejó de los tabloncillos no fue por falta de ganas, sino porque el c",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/03/Kristaps-Porzingis-3-300x225.jpg",
+      "titulo": "¡Se les acabó la guachafita! La Lazio perdió el invicto en Italia",
+      "resumen": "¡Epa, mi gente! La Lazio andaba volando, pero la Fiorentina les dio un parao con un 5-2 contundente gracias a un triplete de Mateo Pellegrino. Mientras tanto, el Atlético de Madrid le ganó al Rayo y e",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2027/01/WhatsApp-Image-2027-01-02-at-2.30.57-PM-300x225.jpeg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/basketball/nba/kristaps-porzingis-responde-a-mike-dunleavy-y-revela-que-contemplo-el-retiro-por-salud/"
+      "link": "https://www.liderendeportes.com/futbol/futbol-europeo/la-lazio-sufrio-su-primera-caida-en-la-serie-a/"
     },
     {
-      "titulo": "¡Qué salazón! Alexander-Arnold de baja y el Madrid se queda corto",
-      "resumen": "Al Real Madrid le cayó la pava empezando el año. El lateral inglés Trent Alexander-Arnold estará fuera de combate por tres semanas tras lesionarse el sóleo izquierdo. Con 28 años, el chamo se une a la",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/02/Trent-Alexander-Arnold-300x225.png",
+      "titulo": "¡Rafa Benítez vuelve al ruedo! El Ipswich lo fichó para salvarse del foso",
+      "resumen": "El veterano Rafa Benítez regresa a la Premier League para ver si saca al Ipswich de la zona de descenso. El técnico de 66 años ya está listo para tomar el mando y tratar de enderezar el barco antes de",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2025/10/Rafa-Benitez-300x225.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/futbol/futbol-europeo/trent-alexander-arnold-estara-tres-semanas-de-baja/"
+      "link": "https://www.liderendeportes.com/sin-categoria/rafa-benitez-regresara-a-la-premier/"
     },
     {
-      "titulo": "¡LeBron está como el vino! Triple-doble a los 42 y triunfo de 76ers",
-      "resumen": "¡Epa, mi gente! LeBron James celebró sus 42 años mandándose un triple-doble histórico de 17 puntos, 11 asistencias y 11 rebotes. Junto a los 30 puntos de Jaylen Brown, los 76ers le dieron una tunda 11",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2027/01/AP27002165552963-300x200.jpg",
+      "titulo": "¡El Brighton anda imparable! Le dieron un baile al Manchester United",
+      "resumen": "¡Qué clase de juego se mandó el Brighton! Le ganaron 4-2 al Manchester United en un partido que estuvo de infarto en el Amex Stadium. Aunque el United intentó reaccionar dos veces, Diego Gómez y Pasca",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2027/01/AP27002542179473-300x204.jpg",
       "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/sin-categoria/brown-anota-30-y-james-logra-otro-triple-doble-en-triunfo-de-76ers/"
+      "link": "https://www.liderendeportes.com/futbol/futbol-europeo/brighton-vence-al-man-united-y-sube-al-segundo-puesto-en-la-liga-premier/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡A bailar con la Billo’s! VTV recibe el 2027 con puro sabor nacional",
-      "resumen": "¡Preparen las uvas! VTV se viene con todo para despedir el 2026. El parrandón \"Campanadas VTV\" arranca a las 8:00 pm con la Dimensión Latina, la Billo’s Caracas Boys y los Cardenales del Éxito. Será u",
+      "titulo": "¡Parranda de la buena! VTV recibe el 2027 con la Billo’s y Dimensión Latina",
+      "resumen": "¡Preparen las uvas! VTV se viene con todo para despedir el año. Van a tener un rumbón en vivo titulado 'Campanadas VTV' con la Dimensión Latina, la Billo’s Caracas Boys y los Cardenales del Éxito. La ",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/Estudio-2-VTV-300x200.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/actualidad/vtv-recibira-2027-en-vivo-con-la-dimension-latina-billos-y-cardenales-del-exito/"
     },
     {
-      "titulo": "¡Dinastía Reyna en San Bernardino! Tres generaciones en una tarima",
-      "resumen": "Este martes la cosa se pone buena en La Palermera. Se juntan Tatiana, Goyo y la jovencita Mikaela Reyna para un show que promete erizar la piel. Será una mezcla sabrosa de flamenco, pop y música en vi",
+      "titulo": "¡Puro talento! Tres generaciones de los Reyna se juntan en San Bernardino",
+      "resumen": "¡Atención, amantes del arte! La Quinta La Palermera se vestirá de gala con 'Tres Generaciones Reyna'. Veremos en tarima a la bailaora Tatiana, a su hijo Goyo y a la joven Mikaela Reyna. Será una noche",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/las-tres-generaciones-reyna-celebraran-el-legado-artistico-en-la-palermera-97420-284x300.jpeg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/tres-generaciones-reyna-se-juntan-este-jueves-en-caracas/"
     },
     {
-      "titulo": "¡El cine venezolano está volando! Más de 170 mil personas en salas",
-      "resumen": "¡Qué orgullo, vale! Nuestro cine cerró el 2026 triplicando la taquilla. Gracias al empuje del Fonprocine y nuevas medidas, más de 170.000 espectadores disfrutaron de nuestras historias en pantalla gra",
+      "titulo": "¡El cine nacional sacó la cara! El 2026 fue un año de récord en taquilla",
+      "resumen": "¡Qué buena noticia! El cine venezolano cerró el 2026 por todo lo alto, triplicando la cantidad de gente que fue a las salas con más de 170 mil espectadores. Gracias al Decreto Presidencial que reactiv",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/1795808230885-01-300x205.jpeg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/actualidad/para-el-cnac-2026-fue-el-ano-del-repunte-del-cine-venezolano/"
@@ -52,25 +52,25 @@
   ],
   "tecnologia": [
     {
-      "titulo": "¡Mosca con Claude! La IA soltó la lengua y compartió datos por error",
-      "resumen": "¡Mucho cuidado, familia! Anthropic admitió que la inteligencia artificial Claude estuvo filtrando datos de los usuarios a otra empresa por más de dos años. Se les escaparon títulos de chats, documento",
-      "imagen": "https://www.infobae.com/resizer/v2/3A4BTAALP5BSXG3MOTKH3R5IPM.jpg?auth=31de88f2634ef63302cd6e4646fe1b6cf6fb876e0e5448675936fb9186000baa&smart=true&width=1920&height=1280",
+      "titulo": "¡No te quedes sin carga! Así pones el porcentaje de batería en tu celular",
+      "resumen": "¿Vives con el Jesús en la boca porque no sabes cuánta pila te queda? ¡Tranquilo! Ya sea que tengas un iPhone, un Galaxy o un Pixel, activar el porcentaje de batería es pan comido desde la configuració",
+      "imagen": "https://www.infobae.com/resizer/v2/WRBYA3NB2FELVNPJLPA2STL6AM.jpg?auth=ac0323fa5a2177c0a53ab255c84459b51d5764bec72a0a59655b5bc484e7051f&smart=true&width=1920&height=1432",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2027/01/02/alerta-de-privacidad-en-claude-la-ia-compartio-datos-de-usuarios-con-otra-empresa-por-error/"
+      "link": "https://www.infobae.com/tecno/2027/01/02/como-mostrar-el-porcentaje-de-bateria-en-iphone-galaxy-y-pixel/"
     },
     {
-      "titulo": "¡Activa tu iPhone! Actualiza ya para que no te hackeen el perol",
-      "resumen": "¡Atención usuarios de Apple! Salió una alerta por un bicho raro llamado \"d0wnp0ur\" que anda buscando robarse tus datos y cookies de Safari. La recomendación es bajarse de una vez la actualización iOS ",
-      "imagen": "https://www.infobae.com/resizer/v2/HSKM24I4KFFR5KTVACYKCYBKVU.png?auth=7820ce3e9dcd804b987b72bf96c6f40648445717537f75aec8310e8e9f605afd&smart=true&width=1920&height=1080",
+      "titulo": "¡Gmail se puso las pilas! Ahora los ajustes en Android son más facilitos",
+      "resumen": "Si usas Gmail en tu Android, te cuento que la cosa cambió para mejor. Ahora los ajustes vienen organizados en seis categorías y te abren de una vez la cuenta que tengas activa, sin dar tantas vueltas.",
+      "imagen": "https://www.infobae.com/resizer/v2/TQWZ3G7OQZH6XDYAJXF67GZOSE.jpg?auth=b8ff455b09489ef7ba72bc34b1ddfff9e1abcae7e99718aa4910b0280ca0f0d8&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2027/01/02/alerta-de-seguridad-para-usuarios-iphone-como-actualizar-a-ios-2731-y-proteger-tus-datos/"
+      "link": "https://www.infobae.com/tecno/2027/01/02/cambian-los-ajustes-de-gmail-en-android-ahora-son-seis-categorias-y-se-abren-en-la-cuenta-activa/"
     },
     {
-      "titulo": "¿Cómo anda el Bitcoin? La moneda digital que no cree en nadie",
-      "resumen": "El Bitcoin sigue dando de qué hablar este sábado. Esta moneda, que inventó el misterioso Satoshi Nakamoto por allá en el 2008, nació para saltarse a los bancos y ser libre. Aunque es más volátil que u",
-      "imagen": "https://www.infobae.com/resizer/v2/632SZ3DAYBDG7EXG7ZVDZK44X4.jpg?auth=c8ac4d6e01854f77d7945ecac582699cbf523e06a0afff91ce01e733e2c3b06d&smart=true&width=1920&height=1080",
+      "titulo": "¡Aprovecha que es de gratis! Steam soltó cuatro juegazos para tu PC",
+      "resumen": "¡Epa, gamer! Si quieres jugar algo nuevo sin gastar ni un medio, Steam arrancó el año regalando cuatro títulos. Tienes desde disparos tipo paintball hasta un simulador de limpieza de escenas de crímen",
+      "imagen": "https://www.infobae.com/resizer/v2/UZRHHLCVDNBSRI2XGO2LOLVGUQ.png?auth=db1aaceb9ea4b71607f83077716647c9f8d7b1ee3becf15c9225b876ae9dcbd9&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2027/01/02/cual-es-el-valor-en-el-mercado-de-la-criptomoneda-bitcoin-este-sabado/"
+      "link": "https://www.infobae.com/tecno/2027/01/02/los-juegos-gratis-ocultos-en-steam-que-valen-la-pena-descargar-hoy-en-pc/"
     }
   ]
 }
