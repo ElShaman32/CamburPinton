@@ -1,50 +1,50 @@
 {
-  "actualizado": "01/01/2027, 05:00 p. m.",
+  "actualizado": "02/01/2027, 06:00 a. m.",
   "motivacional": {
-    "texto": "Acuérdate, mi pana: el que no arriesga no gana, y el que se queda sentado esperando que el mango caiga solo, se queda con las ganas. ¡Échale pichón que hoy es tu día!",
+    "texto": "¡Epa, mi pana! Acuérdate que el que madruga Dios lo ayuda, pero el que le echa pichón con una sonrisa y fe en lo suyo, ¡no hay cerro que lo detenga ni arepa que le falte!",
     "autor": "Cambur Pintón"
   },
   "deportes": [
     {
-      "titulo": "¡Los Saints van con todo! Spencer Rattler busca prender los motores ante Atlanta",
-      "resumen": "Los Saints de Nueva Orleans llegan a Atlanta con las pilas puestas tras dos victorias seguidas, tratando de cerrar la temporada con la frente en alto. Mientras tanto, los Falcons andan de capa caída c",
+      "titulo": "¡El Bayern anda cojeando! Las lesiones le ponen la cosa chiquita en la Bundesliga",
+      "resumen": "El Bayern Múnich de Vincent Kompany está pasando las de Caín. Aunque tienen la mejor diferencia de goles, los cinco empates acumulados los bajaron al cuarto lugar de la tabla. La cosa se puso color de",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/03/Kompany-300x225.png",
+      "fuente": "Lider",
+      "link": "https://www.liderendeportes.com/futbol/futbol-europeo/las-lesiones-frenan-al-bayern-munich-y-aprietan-la-bundesliga/"
+    },
+    {
+      "titulo": "¡Mundial 2026 a casa llena! El nuevo fútbol llega con 48 selecciones",
+      "resumen": "Prepárense, mi gente, porque el Mundial en Canadá, Estados Unidos y México viene con todo. Ya no son 32, sino 48 equipos dándolo todo en la cancha. Aunque a muchos fanáticos no les cuadran los cambios",
+      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/07/Mundial-300x225.jpg",
+      "fuente": "Lider",
+      "link": "https://www.liderendeportes.com/futbol/el-mundial-del-nuevo-futbol/"
+    },
+    {
+      "titulo": "¡Los Saints quieren seguir enrachados! Spencer Rattler busca dar el batacazo",
+      "resumen": "Los Saints de Nueva Orleans van con todo contra Atlanta este domingo, buscando su tercera victoria al hilo para cerrar con dignidad. Aunque llevan años sin ver luz en los playoffs, el equipo está anim",
       "imagen": "https://www.liderendeportes.com/wp-content/uploads/2027/01/AP26365768115485-300x200.jpg",
       "fuente": "Lider",
       "link": "https://www.liderendeportes.com/mas-deportes/spencer-rattler-busca-mantener-en-marcha-el-ataque-de-saints/"
-    },
-    {
-      "titulo": "¡Qué nivel! Lando Norris recibe tremendo reconocimiento del Rey tras ganar la F1",
-      "resumen": "El piloto de McLaren, Lando Norris, anda volando bajito pero con clase, porque lo nombraron Miembro de la Orden del Imperio Británico. Después de coronarse en la F1 en 2025, el chamo entró en la lista",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/10/Lando-Norris-1-300x225.png",
-      "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/mas-deportes/motor/lando-norris-y-otros-deportistas-reciben-honores-de-ano-nuevo-del-reino-unido/"
-    },
-    {
-      "titulo": "¡Mala racha para el chamo! Endrick se lesiona y va directo al quirófano",
-      "resumen": "El Real Madrid confirmó una noticia que nos dejó fríos: el delantero Endrick sufrió una fractura en la base del primer metatarsiano del pie izquierdo. El chamo de 20 años se lastimó entrenando y ahora",
-      "imagen": "https://www.liderendeportes.com/wp-content/uploads/2026/11/Endrick-300x225.jpg",
-      "fuente": "Lider",
-      "link": "https://www.liderendeportes.com/futbol/futbol-europeo/endrick-nueva-baja-para-el-real-madrid/"
     }
   ],
   "espectaculos": [
     {
-      "titulo": "¡A bailar se ha dicho! VTV recibe el 2027 con puro sabor venezolano",
-      "resumen": "Prepárense para las uvas porque VTV viene con todo para despedir el 2026. El programa Campanadas VTV arranca a las 8:00 pm con un cartel de lujo: la Dimensión Latina, la Billo’s Caracas Boys y los Car",
+      "titulo": "¡A bailar con la Billo's! VTV recibe el 2027 con puro sabor venezolano",
+      "resumen": "¡Vayan sacando los pasos prohibidos! VTV se bota este 31 de diciembre con las 'Campanadas VTV'. Desde las 8:00 pm, el Estudio 2 se llenará de magia con la Dimensión Latina, la Billo’s Caracas Boys y l",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/Estudio-2-VTV-300x200.jpg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/actualidad/vtv-recibira-2027-en-vivo-con-la-dimension-latina-billos-y-cardenales-del-exito/"
     },
     {
-      "titulo": "¡Puro talento en familia! Los Reyna se juntan en San Bernardino este martes",
-      "resumen": "La quinta La Palermera se va a llenar de arte con Tres Generaciones Reyna. En una misma tarima veremos a la bailaora Tatiana Reyna, a su hijo Goyo y a su nieta Mikaela. Será una velada íntima con sabo",
+      "titulo": "¡Puro talento en familia! Tres generaciones de los Reyna se juntan en Caracas",
+      "resumen": "Este martes la cita es en San Bernardino para ver a la dinastía Reyna. Tatiana, Goyo y la jovencita Mikaela se montan en la misma tarima para un show de flamenco y pop que promete erizar la piel. Será",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/las-tres-generaciones-reyna-celebraran-el-legado-artistico-en-la-palermera-97420-284x300.jpeg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/cultura/tres-generaciones-reyna-se-juntan-este-jueves-en-caracas/"
     },
     {
-      "titulo": "¡El cine nacional está mandando! Más de 170 mil personas fueron a las salas en 2026",
-      "resumen": "El cine venezolano cerró el 2026 por todo lo alto, triplicando la taquilla del año pasado. Gracias al impulso del Decreto Presidencial N° 5.391, el Fonprocine recuperó fuerza y la gente respondió yend",
+      "titulo": "¡El cine nacional está volando! Más de 170 mil personas apoyaron lo nuestro",
+      "resumen": "¡Qué orgullo! El cine venezolano cerró el 2026 triplicando su taquilla gracias al apoyo de la gente. Con más de 170.000 espectadores, se logró un hito histórico impulsado por nuevos fondos para la pro",
       "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/1795808230885-01-300x205.jpeg",
       "fuente": "Ultimas Noticias",
       "link": "https://ultimasnoticias.com.ve/actualidad/para-el-cnac-2026-fue-el-ano-del-repunte-del-cine-venezolano/"
@@ -52,25 +52,25 @@
   ],
   "tecnologia": [
     {
-      "titulo": "¡Qué locura! Ahora puedes jugar GTA: San Andreas en un Nintendo 3DS",
-      "resumen": "Un desarrollador independiente se lanzó una jugada maestra y logró que el clásico GTA: San Andreas corra en una New Nintendo 3DS. No es nada oficial de Rockstar, pero el port funciona de maravilla, us",
+      "titulo": "¡Mosca con Signal! No caigas en cuentos de camino con códigos QR falsos",
+      "resumen": "¡Ojo pelao, familia! Están usando trucos para robar cuentas de Signal sin necesidad de virus. Se hacen pasar por soporte técnico o te piden escanear un QR para leer tus mensajes sin que te des cuenta.",
+      "imagen": "https://www.infobae.com/resizer/v2/HYDOUHPUIJFZFOUZRQLMLDRXPA.JPG?auth=9cc135a7764f2f23bcaeaaa0fe6d4563b575d020e12cc780a90ffc2aa5ee3818&smart=true&width=5254&height=2955",
+      "fuente": "Infobae",
+      "link": "https://www.infobae.com/tecno/2027/01/01/como-reconocer-estafas-en-signal-falsos-soportes-codigos-qr-y-el-pin-que-protege-la-cuenta/"
+    },
+    {
+      "titulo": "¿Llamada con los Reyes Magos? Revisa bien antes de bajar cualquier aplicación",
+      "resumen": "Queremos darle una sorpresa a los chamos con una videollamada de Melchor, Gaspar y Baltasar, pero ¡cuidado! Muchas de estas apps piden datos personales como nombres, edades y hasta los regalos que esp",
+      "imagen": "https://www.infobae.com/resizer/v2/7JU24KWD2JCJPFT56LVHHDZ3BY.png?auth=afb8a9f6ab402dc9860aea24b4f6957de074e7ec9f7f72a071a6f2715d01305d&smart=true&width=1920&height=1080",
+      "fuente": "Infobae",
+      "link": "https://www.infobae.com/tecno/2027/01/01/vas-a-hacer-una-videollamada-con-los-reyes-magos-esto-debes-revisar-antes-de-instalar-una-app/"
+    },
+    {
+      "titulo": "¡Qué molleja! Ahora puedes jugar GTA: San Andreas en tu Nintendo 3DS",
+      "resumen": "Un desarrollador independiente se la comió y logró que el clásico GTA: San Andreas corra en la New Nintendo 3DS. No es algo oficial de Rockstar, pero funciona de maravilla: puedes ver el mapa en la se",
       "imagen": "https://www.infobae.com/resizer/v2/V63FMTWHQVE7NCOL6DIJ2TSMNY.png?auth=2d36800d73f2ab868ca5e3a81231cafbd359918fa0319473086a26bf2a5a0721&smart=true&width=1920&height=1080",
       "fuente": "Infobae",
       "link": "https://www.infobae.com/tecno/2027/01/01/gta-san-andreas-se-puede-ejecutar-en-un-nintendo-3ds-gracias-a-un-port-no-oficial/"
-    },
-    {
-      "titulo": "¡Vayan ahorrando! Estos son los juegazos que vienen para PS5 en 2027",
-      "resumen": "Si eres fanático de la PlayStation, prepárate porque el 2027 viene cargado. Ya se asoman títulos como God of War: Laufey, Tomb Raider: Legacy of Atlantis y hasta el esperado Kingdom Hearts IV. Aunque ",
-      "imagen": "https://www.infobae.com/resizer/v2/UH6L7JADPNBQRJODVN2UQBLINA.webp?auth=46cec6ff38cbcab6389785a03e3024ce3dc03d9f780e21c674c0cb6bcdde6c2d&smart=true&width=1200&height=630",
-      "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2027/01/01/juegos-de-ps5-en-2027-20-estrenos-que-ya-estan-confirmados/"
-    },
-    {
-      "titulo": "¡Ni Pelé se atrevió a tanto! Los robots de Elon Musk ya juegan fútbol",
-      "resumen": "Tesla mostró un video donde dos robots Optimus se echan una partida de fútbol como si nada. Las unidades A y B corrieron, defendieron y hasta patearon al arco en grama artificial. Al final, el Optimus",
-      "imagen": "https://www.infobae.com/resizer/v2/STQCKEHUANBQFDFUGJMYKQOMFU.png?auth=e7320893c67794c847f03b4842e6f89fa3bb1e45ef6e8c1b38cff33564e047b9&smart=true&width=1920&height=1080",
-      "fuente": "Infobae",
-      "link": "https://www.infobae.com/tecno/2027/01/01/dos-robots-optimus-de-elon-musk-ya-juegan-futbol-como-si-fueran-humanos/"
     }
   ]
 }
